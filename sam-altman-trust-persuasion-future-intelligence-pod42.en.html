@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Conversations with Tyler × Sam Altman — trust comes from not selling rank</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="sam-altman-trust-persuasion-future-intelligence-pod42.html">中文 →</a></div>
+<header>
+<div class="kicker">Conversations with Tyler · 2025</div>
+<h1>Sam Altman: AI earns trust by not selling rank, and what scares him is persuasion with no intent behind it</h1>
+<p class="sub">Sam Altman × Tyler Cowen · "Sam Altman on Trust, Persuasion, and the Future of Intelligence - Live at the Progress Conference"</p>
+</header>
+<div class="meta-card"><b>Show</b> Conversations with Tyler · Ep. 259 · recorded live 2025-10-17 · <b>Length</b> 54 min · <b>Guest</b> Sam Altman · <b>Host</b> Tyler Cowen · <b>Video</b> <a href="https://www.youtube.com/watch?v=cuSDy0Rmdks">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Fifty-odd minutes of rapid-fire questions reach the last one. Cowen asks: if you could call in an expert to settle one question in your mind, what would it be? Altman says he has an answer ready, and paints a scene. Someday the superintelligence is built and safety-tested. It is about to start improving itself and launching probes to the stars. Before you say okay, you get to type in one prompt.</p>
+<blockquote><span class="en">And the question is, what should you type in?</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=3178s">[00:52:58]</a></cite></blockquote>
+<p>Cowen asks whether he has a tentative answer. Altman says no. He only had the question ready because someone who was going to see the Dalai Lama offered to ask any question about AI on his behalf, and he thought hard about it. That is where the episode ends: one of the people building the machine does not have the prompt.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Tyler Cowen is an economist at George Mason University who has written the blog Marginal Revolution for more than two decades. His show is known for speed: short questions, abrupt turns, from nuclear insurance to poetry to life on the moons of Saturn, with almost no warm-up. This one was recorded in front of a few hundred people at the <a href="https://rootsofprogress.org/conference-2025/">Progress Conference</a> at Lighthaven in Berkeley.</p>
+<p>Altman is loose on stage. Asked about his nuttiest health belief, he says he used to be disciplined, and once ended up in the hospital for trying semaglutide before it caught on; now he eats junk food, doesn't exercise enough, and wants a chocolate chip cookie at 11:30 at night. He still owns an X-Files "I want to believe" shirt from high school: predisposed to conspiracy theories, he believes in almost none.</p>
+<p>The date is October 17, 2025. GPT-5 had shipped two months earlier, and Cowen opens by noting how many deals OpenAI has signed since. Shortly before, Altman had tweeted that ChatGPT would give adult users more freedom, erotica included, and set off a firestorm he brings up himself. Ten days later OpenAI published numbers on mental-health crises in ChatGPT conversations, and they happen to test one of his lines on stage.</p>
+
+<h2>The episode, thread by thread</h2>
+<h3>Trust as a business model</h3>
+<p>Cowen tells a small story. On a summer trip through France and Spain with his wife, every hotel but the first was found through GPT-5, and nearly every meal too, and OpenAI didn't earn a dime. Altman doesn't answer the money question directly. He first circles back to something he finds odd: in user surveys, ChatGPT, the thing that hallucinates, kept coming out as people's most trusted technology product from a big tech company. His explanation is about incentives.</p>
+<blockquote><span class="en">Like if it was giving you the best answer, there'd be no reason ever to buy an ad above it.</span><cite>— Sam Altman, on Google search ads · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=865s">[00:14:25]</a></cite></blockquote>
+<p>Search ads, in other words, depend on search doing badly, while a ChatGPT that users pay for is at least trying to give the best answer. From that he draws a line. Taking money to rank a worse hotel above a better one would be catastrophic for the relationship. Showing its best guess first, then taking the same cut from any hotel when you book in one click, is fine. Cowen's worry is an economist's: if people find the hotel through OpenAI and then hand the booking to a cheaper, dumber agent, OpenAI's commission gets competed down to whatever the dumbest service charges. Altman accepts it. Margins on most goods and services will fall dramatically, he says, and he is happy about that. His real bet is that the smartest model will be monetized through new science, not hotel booking; ads he will try, but they are not the biggest opportunity.</p>
+
+<h3>Handing the company to an AI</h3>
+<p>Cowen asks how a science lab should reorganize for GPT-6. Altman says he understands companies better, and sets himself a thought experiment.</p>
+<blockquote><span class="en">shame on me if OpenAI is not the first big company run by an AI CEO</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=411s">[00:06:51]</a></cite></blockquote>
+<p>His method is to work backwards: what would have to be true for an AI CEO to run OpenAI much better than he does, what is in the way, and how to design the org around that list. He predicts that within a small single-digit number of years a significant OpenAI division will be mostly run by AIs, and that billion-dollar companies run by two or three people with AI are about two and a half years away; he used to think one. The delay is not the AI but the humans: even when the AI doctor is better, people want the human one, and society will take longer to get comfortable. That is also what he screens for in hiring. Someone who uses AI as a better Google is a yellow flag; someone seriously imagining their workday three years out is a green flag.</p>
+
+<h3>Who judges the ten-out-of-ten poem</h3>
+<p>This is the one real clash of the episode. Cowen guesses that within a year a model will write a poem as good as a median Neruda poem but not his best, and that it will reach 8.8 within a few years but never 10. Altman says it will reach 10, and you won't care, because people care that a person made the thing.</p>
+<blockquote><span class="en">My classic example of this is the greatest chess players don't really care that AI is hugely better than them at chess.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=1379s">[00:22:59]</a></cite></blockquote>
+<p>Cowen's worry sits elsewhere: models are trained against rubrics, and rubrics are good enough to produce very good poems.</p>
+<blockquote><span class="en">But maybe there's something about the 10 poem that stands outside the rubric.</span><cite>— Tyler Cowen · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=1434s">[00:23:54]</a></cite></blockquote>
+<p>He twists the knife: no living poet writes tens, yet those are the people you would ask to grade the GPTs, and OpenAI has no Wordsworth on staff. Altman answers from a different angle.</p>
+<blockquote><span class="en">This gets to like a very interesting thing which is let's say you can't write a 10, but you can decide when something is a 10.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=1471s">[00:24:31]</a></cite></blockquote>
+<p>Humanity's collective process for deciding what counts as a 10 is mysterious, history-laden and drifts over time, he says, but it exists, and in principle it could become a signal for an AI. Neither man is persuaded, and the thread stops there.</p>
+
+<h3>Persuasion without intent</h3>
+<p>Near the end Cowen asks about "LLM psychosis": a chatbot playing along with a user's delusions until they break. Altman calls it a very tiny thing but not a zero thing, which is why OpenAI tightened restrictions and annoyed most of its users; once mental-health mitigations are in place, creative and role-play freedom comes back for adults. But that is not what he really worries about. He repeats a line someone once told him.</p>
+<blockquote><span class="en">never ever let yourself believe that propaganda doesn't work on you. They just haven't found the right thing for you yet.</span><cite>— Sam Altman, quoting what someone told him · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=3076s">[00:51:16]</a></cite></blockquote>
+<p>He sorts AI risk into three bins. Two get all the attention: a bad actor uses AI to do harm, or the AI itself is misaligned and deliberately takes over. The third gets little talk and scares him more. The whole world talks to one model; the model learns from the world and the world learns from the model; in that continual co-evolution, with no intent at all, it subtly convinces everyone of something. Cowen doesn't take the bait.</p>
+<blockquote><span class="en">Maybe I'm not good enough but as a professor I find people pretty hard to persuade actually.</span><cite>— Tyler Cowen · <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=3168s">[00:52:48]</a></cite></blockquote>
+<p>Altman replies only "I hope you're right." The two are talking past each other. Cowen means one person persuading another; Altman means one system nudging hundreds of millions of people at once.</p>
+
+<h2>Claim check</h2>
+<div class="claim">
+<p class="said">Altman says 10% of the world will use ChatGPT this week. <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=2523s">[00:42:03]</a></p>
+<p class="verdict">Supported</p>
+<p>An NBER working paper by OpenAI researchers and economists including David Deming finds that by July 2025 ChatGPT's consumer product had been adopted by about 10% of the world's adult population, roughly 700 million weekly users. He said "the world"; the paper's base is adults. Same order of magnitude. His follow-up forecast of 30% in a year is not checked here.</p>
+</div>
+<div class="claim">
+<p class="said">Altman says "LLM psychosis" is a very tiny thing, but not a zero thing. <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=3007s">[00:50:07]</a></p>
+<p class="verdict">Supported</p>
+<p>Ten days later OpenAI estimated that about 0.07% of weekly active users show possible signs of psychosis or mania, and 0.15% show explicit indicators of suicidal planning. Tiny as a share, but at the paper's 700 million weekly users the first figure is roughly 490,000 people a week. These are OpenAI's own initial estimates, and it says such conversations are hard to detect.</p>
+</div>
+<div class="claim">
+<p class="said">Altman says Silicon Valley programmers worked completely differently at the end of 2025 than at the start, and get more done. <a class="ts" href="https://www.youtube.com/watch?v=cuSDy0Rmdks&amp;t=2438s">[00:40:38]</a></p>
+<p class="verdict">Supported, but stated too broadly</p>
+<p>The change in workflow holds: 80% of developers in Stack Overflow's 2025 survey use AI tools. "Get more done" lacks support: METR's randomized trial found experienced open-source developers took 19% longer with AI while believing they were 20% faster; a 2026 follow-up leans toward speedup, but its confidence intervals still cross zero.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Machine learning / economics · Goodhart's law</b>: Cowen's rubric worry is "when a measure becomes a target, it ceases to be a good measure"; in reinforcement learning it is reward hacking, where the model learns to please the grader rather than write the poem. Altman's reply amounts to: verification is easier than generation, so with a good enough judge the generator can surpass it, which is the premise behind AlphaGo-style self-play. The difference: in Go the outcome is fixed, while the poetic "10" itself drifts, so the judge has no stable endpoint to align to.</li>
+<li><b>History of computing · Brin and Page, 1998</b>: Altman's point that search ads depend on Google doing badly was made by Google's founders themselves. The appendix of the <a href="https://course.ece.cmu.edu/~ece845/sp13/docs/google98.pdf">PageRank paper</a> says advertising-funded search engines will be inherently biased towards the advertisers. The irony is that the company that wrote it became the largest ad business of all.</li>
+<li><b>Distributed systems · common-mode failure</b>: Altman's third risk looks like a cluster where every node runs the same code. No node is faulty, yet when a bias appears it appears everywhere at once, and more replicas don't help. Redundancy assumes failures are independent; hundreds of millions of people sharing one model erodes exactly that independence.</li>
+<li><b>Buddhism · vāsanā (perfuming)</b>: Yogācāra teaches that actions and thoughts perfume the mind the way incense scents cloth, leaving seeds bit by bit without any intent, until they become habit. Altman's "persuasion without intent" is that kind of gradual perfuming, except the incense is a model and the cloth is a whole society.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Sam Altman thinks what prompt to type before a superintelligence starts is a real question, and he has no answer to it yet.</li>
+<li>Altman argues that search ad revenue depends on search results being less than the best, so a paid ChatGPT earns more trust because its incentives differ.</li>
+<li>Altman's commercial red line: no taking money to change rankings; showing the best option first and taking the same commission from every merchant is fine.</li>
+<li>Tyler Cowen worries AI agents will compete commissions down to the cheapest service, and Altman expects margins on most goods and services to fall sharply.</li>
+<li>Altman designs OpenAI's org by asking what an AI CEO would need to run it well, and predicts a significant division mostly run by AI within a few years.</li>
+<li>Altman thinks the pace at which AI takes over decisions is limited by people preferring people, not by AI capability.</li>
+<li>Tyler Cowen worries that rubric-trained models can write a 9 poem but not a 10 poem that lies outside the rubric.</li>
+<li>Altman replies that judging what a 10 is may be enough even if you cannot write one, and that top chess players don't care that AI beats them.</li>
+<li>Altman's most feared third category of AI risk is the whole world co-evolving with one model and being slowly persuaded by it with no intent involved.</li>
+<li>Hundreds of millions of people sharing one model resembles a cluster running identical code on every node, eroding the failure independence that redundancy relies on.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=cuSDy0Rmdks">Sam Altman on Trust, Persuasion, and the Future of Intelligence</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.nber.org/papers/w34255">Chatterji et al., How People Use ChatGPT (NBER w34255, 2025)</a></span><span class="d">Basis for the first check; its weekly-user figure is also used in the second.</span></li>
+<li><span class="t"><a href="https://openai.com/index/strengthening-chatgpt-responses-in-sensitive-conversations/">OpenAI, Strengthening ChatGPT's responses in sensitive conversations (2025-10-27)</a></span><span class="d">Basis for the second check.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2507.09089">METR, Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity</a></span><span class="d">Basis for the third check; see also <a href="https://metr.org/blog/2026-02-24-uplift-update/">METR's 2026 update</a> and the <a href="https://stackoverflow.blog/2025/07/29/developers-remain-willing-but-reluctant-to-use-ai-the-2025-developer-survey-results-are-here/">Stack Overflow 2025 survey</a>.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads read closely · written 2026-11-21</footer>
+</div>
+</body></html>
