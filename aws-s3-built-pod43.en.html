@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Pragmatic Engineer × Mai-Lan Tomsen Bukovec — Saying you are strongly consistent vs. knowing it</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="aws-s3-built-pod43.html">中文 →</a></div>
+<header>
+<div class="kicker">The Pragmatic Engineer · 2026</div>
+<h1>Saying you're strongly consistent is one thing; knowing it is another</h1>
+<p class="sub">Mai-Lan Tomsen Bukovec × Gergely Orosz · "How AWS S3 is built"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Pragmatic Engineer · 2026-01-21 · <b>Length</b> 78 min · <b>Guest</b> Mai-Lan Tomsen Bukovec (VP of Data and Analytics, AWS) · <b>Host</b> Gergely Orosz · <b>Video</b> <a href="https://www.youtube.com/watch?v=5vL6aCvgQXU">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>About forty minutes in, Gergely Orosz mentions a side project of his: the server's disk filled up and it started throwing errors. For him, he says, that was a big deal, because it was the first time in three years.</p>
+<p>Mai-Lan Tomsen Bukovec's reply changes the scale of the conversation:</p>
+<blockquote><span class="en">"At any given moment in this conversation that you and I have had just today, we're having servers fail because servers fail."</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=2341s">[00:39:01]</a></cite></blockquote>
+<p>She runs tens of millions of hard drives across millions of servers, spread over 120 availability zones in 38 regions. Stack the drives one on another, she says, and they reach the International Space Station and most of the way back. At that size a dead machine is not an incident; it is weather. The episode is really about how you build something that feels like "it just works" in a place where the weather is always bad.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Mai-Lan joined AWS in 2010 and started on S3 in 2013, so by the time of recording she had been running it for thirteen years. She was once a Peace Corps forestry volunteer, and says that is why she reaches for the natural world for metaphors; in this episode she calls S3 a "living breathing" organism. Asked for a book recommendation at the end, she skips computer science entirely and points listeners to a book on supporting native bees.</p>
+<p>Host Gergely Orosz was an engineering manager at Uber before writing The Pragmatic Engineer newsletter full-time; the podcast grew out of it. We covered <a href="gergely-orosz-tech-s-entry-level-crisis-pod19.en.html">an episode where he was the guest</a>. His signature move: when someone finishes describing an elegant design, he asks where the catch is. For this one he also crowdsourced questions from his audience, and S3's durability was one of them.</p>
+<p>The episode was recorded shortly after AWS re:Invent in December 2025. Mai-Lan keeps saying "last week": S3 Vectors had just gone <a href="https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-s3-vectors-generally-available/">generally available</a>, and she mentions the maximum object size had just gone from 5 TB to 50 TB. Her opening numbers: over 500 trillion objects, hundreds of exabytes, hundreds of millions of transactions per second. On the same show, Martin Kleppmann talked about rebuilding the second edition of <em>Designing Data-Intensive Applications</em> on object storage (<a href="designing-data-intensive-applications-martin-kleppmann-pod17.en.html">our write-up</a>). This episode is the view from inside that foundation.</p>
+
+<h2>The episode, in depth</h2>
+<h3>From "they'll just refresh" to strong consistency on every request</h3>
+<p>When S3 launched in 2006 it chose eventual consistency. Mai-Lan explains that a write was never acknowledged until the data was actually stored; what could lag was a listing. The choice was about availability. The customers were mostly e-commerce sites storing images, PDFs and backups:</p>
+<blockquote><span class="en">"When a human was interacting with an e-commerce site and an image happened to not show up exactly at the moment where you put the data into storage, it was okay because a human would just refresh."</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=332s">[00:05:32]</a></cite></blockquote>
+<p>Then she walks through a timeline. From 2013 to 2015, companies like Netflix and Pinterest put Hadoop on top of S3 and built the first "data lakes"; from 2015 to 2020 enterprises followed, S3 filled up with Parquet files, and then came the Iceberg table format. She never draws the line between the two, but the timeline draws it for her: the reader changed from a human who refreshes to a program that doesn't.</p>
+<p>She is specific about where the inconsistency lived. Every S3 request goes through the index subsystem, which holds object metadata: name, tags, creation time. The index's storage layer is replicated across availability zones with a quorum algorithm, so reads and writes always overlap. But in front of it sits a large cache, and a request routed at random could hit a cache node still holding an old value. The December 2020 fix had two parts. One is a new data structure she calls a "replicated journal": nodes chained together, each write flowing through them in sequence, each node learning the write's sequence number, so a later read through the cache can retrieve that number and tell whether it is stale. The other is a new cache coherency protocol that tolerates some of its servers failing.</p>
+<p>Gergely asks about the catch, as expected. Mai-Lan concedes there is a real hardware cost, that the team debated whether to pass it to customers, and that they decided not to. Nor would it be limited to certain bucket types: every request, the same guarantee.</p>
+
+<h3>Between saying and knowing, there is math</h3>
+<p>At this point she turns, unprompted, to something Gergely hadn't asked about:</p>
+<blockquote><span class="en">"It's one thing to say that you're strongly consistent on every request. It's another thing to know it."</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1731s">[00:28:51]</a></cite></blockquote>
+<p>Her answer is automated reasoning, meaning formal methods. She says the team built a proof for the consistency model and wired it into check-ins on the index subsystem: anyone changing a consistency-relevant code path gets re-verified that consistency hasn't regressed. The same approach covers cross-region replication and API correctness. Her reason fits in one line:</p>
+<blockquote><span class="en">"At a certain scale math has to save you, right? Because at a certain scale you can't do all the combinatorics of every single edge case."</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1996s">[00:33:16]</a></cite></blockquote>
+<p>Gergely pushes: what does a proof inside S3 actually look like, are servers and networks the primitives? She doesn't go further than "a proof across all the different combinatorics," and promises papers for the show notes. So this stretch explains the why thoroughly and the what barely at all. The "proof on every check-in" claim gets checked against AWS's own publications in the fact-check below.</p>
+
+<h3>Failure is normal; failing together is the threat</h3>
+<p>Back to "servers fail." Right after saying it, Mai-Lan explains that one failure is not the danger:</p>
+<blockquote><span class="en">"If you're thinking about availability at any scale, it's the correlated failure that'll get you."</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=2424s">[00:40:24]</a></cite></blockquote>
+<p>A quorum survives one node failing, but if the replicas share a rack or a zone they go down together and the whole failure allowance is spent at once. So S3 spreads replicas across fault domains. She stresses that this serves two goals at the same time: it keeps data from being lost, and it keeps data readable when an entire zone is down. She also describes crash consistency, the requirement that the system always returns to a consistent state after any fail-stop failure. The cache's failure allowance is handled by sizing capacity from metrics in advance, so customers never feel it.</p>
+<p>Durability lives in the storage layer. Behind a single regional endpoint sit more than 200 microservices, and a good share of them do two things: audit and repair. The auditors inspect every byte across the fleet and hand anything that needs fixing to the repair systems.</p>
+<p>Underneath it all is a tenet she and her engineers repeat constantly, "scale is to your advantage":</p>
+<blockquote><span class="en">"It has to be constructed so that the bigger you get, the better your performance gets. The bigger S3 gets, the more decorrelated the workloads are that run in S3."</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=3588s">[00:59:48]</a></cite></blockquote>
+<p>The new S3 Vectors was built to the same rule. Vectors are not held in memory but on the S3 fleet. Offline, the system precomputes clusters of similar vectors, "vector neighborhoods," and each new vector is added to one or more of them. A query first finds the nearest neighborhoods and loads only those into fast memory for the nearest-neighbor search. Her numbers: warm queries at 100 milliseconds or less, up to two billion vectors per index. It's "not database fast," she admits, but it's fast.</p>
+<p>On culture, she cites two Amazon engineering tenets, "respect what came before" and "be technically fearless," and says they are meant to pull against each other. S3 engineers live inside that tension daily: on one side, designs that have worked for many years; on the other, tables, vectors and conditional writes.</p>
+
+<h2>Fact-check</h2>
+<div class="claim">
+<p class="said">Mai-Lan: strong consistency applies to every request at no extra charge. Gergely adds that latency didn't meaningfully change; she doesn't push back. <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1656s">[00:27:36]</a></p>
+<p class="verdict">Supported</p>
+<p>AWS's December 2020 <a href="https://aws.amazon.com/about-aws/whats-new/2020/12/amazon-s3-now-delivers-strong-read-after-write-consistency-automatically-for-all-applications/">announcement</a> states it applies to any storage request "without changes to performance or availability" and "at no additional cost." All of that is AWS's own word; we found no independent latency comparison. And Werner Vogels writes that the old design served stale reads only "in extremely rare circumstances," so what changed most was the promise, not everyday behavior.</p>
+</div>
+<div class="claim">
+<p class="said">The consistency model was proved, and every check-in is re-proved with formal methods to show it hasn't regressed. <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1920s">[00:32:00]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Vogels lists integration tests, deductive proofs of the cache coherence <strong>algorithm</strong>, model checking of the design, and model checking extended to runnable code. AWS's write-up on the ShardStore storage node says what runs continuously on each change is property-based testing and model checking, which gives "nearly all of the benefits" of formal proof. What runs on every check-in is automated checking, not a full proof of production code.</p>
+</div>
+<div class="claim">
+<p class="said">Gergely asks whether S3 can say what its actual durability was over the past week, month or year; Mai-Lan answers "Yes." <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=2316s">[00:38:36]</a></p>
+<p class="verdict">Insufficient evidence</p>
+<p>AWS's FAQ says S3 is <strong>designed</strong> for eleven nines, as a function of drive failure rates and repair speed; the <a href="https://aws.amazon.com/s3/sla/">SLA</a> covers only monthly uptime and never mentions durability. No measured figure has been published. Gergely's instinct is right: even at the design target, 500 trillion objects implies roughly 5,000 expected losses a year.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · Chain replication</b>: The "replicated journal," with writes flowing in order through chained nodes, is structurally close to van Renesse and Schneider's 2004 <a href="https://www.cs.cornell.edu/home/rvr/papers/OSDI04.pdf">chain replication</a>. The difference: in chain replication the chain serves reads and writes itself, while S3 uses the chain to hand sequence numbers to the cache in front, so the cache can judge its own staleness.</li>
+<li><b>Insurance · Risk pooling</b>: "Scale is to your advantage" is an insurer's arithmetic. Ten thousand independent policies produce a nearly predictable total payout; the less correlated S3's workloads, the easier capacity is to provision ahead of time. But pooling holds only under independence. 2008 was a pile of mortgages assumed uncorrelated that defaulted together. "Correlated failure will get you" is the other face of the same premise: the benefit of scale rests entirely on independence, and once things correlate, scale magnifies the loss.</li>
+<li><b>Safety science · Perrow's "normal accidents"</b>: In <em>Normal Accidents</em> (1984), sociologist Charles Perrow argued that in tightly coupled, interactively complex systems, accidents are inevitable. S3's answer is to cut fault domains apart and keep each microservice doing one or two things, attacking both conditions, coupling and complexity, at once.</li>
+<li><b>Molecular biology · DNA repair</b>: Tomas Lindahl shared the 2015 Nobel Prize in Chemistry for showing that DNA decays spontaneously all the time and cells are constantly repairing it. That is the logic of S3's auditors and repairers: don't expect nothing to break, just repair faster than things break. The difference is that life needs a little unrepaired error in order to evolve; S3 wants to miss not a single byte.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>S3 chose eventual consistency in 2006 for availability, because its main readers then were humans who would simply refresh the page.</li>
+<li>Mai-Lan Tomsen Bukovec's timeline shows that as data lakes rose, S3's readers shifted from humans who refresh to programs like Hadoop and Iceberg.</li>
+<li>S3's stale reads came from the cache in front of the index subsystem: the storage layer's quorum guaranteed overlap, but the cache sat outside it.</li>
+<li>S3's strong consistency rests on a "replicated journal" that chains nodes and numbers every write, plus a cache coherency protocol that tolerates some servers failing.</li>
+<li>The AWS team debated passing strong consistency's extra hardware cost to customers and decided to make it free and apply it to every request.</li>
+<li>Mai-Lan Tomsen Bukovec argues that at S3's scale, edge-case combinations cannot be tested exhaustively, so correctness has to come from formal methods.</li>
+<li>At S3's scale a single server failure is routine; the real danger is correlated failure, where replicas in one rack or zone fail together.</li>
+<li>Spreading replicas across fault domains serves durability and availability at once, and many of S3's 200-plus microservices exist only to audit and repair.</li>
+<li>S3's design tenet "scale is to your advantage" means a bigger system should have less correlated workloads and better, not worse, performance.</li>
+<li>"Bigger is steadier" is the same arithmetic as insurance risk pooling: it needs independent units, and once they correlate, scale magnifies the loss.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=5vL6aCvgQXU">How AWS S3 is built · The Pragmatic Engineer</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.allthingsdistributed.com/2021/04/s3-strong-consistency.html">Werner Vogels, Diving Deep on S3 Consistency (2021)</a></span><span class="d">Basis for the first two checks: when the old design was inconsistent, and which verification methods were used.</span></li>
+<li><span class="t"><a href="https://aws.amazon.com/blogs/storage/how-automated-reasoning-helps-us-innovate-at-s3-scale/">Bornholt &amp; Warfield, How automated reasoning helps Amazon S3 innovate at scale (2021)</a></span><span class="d">Basis for the second check: what kind of automated checking runs continuously.</span></li>
+<li><span class="t"><a href="https://aws.amazon.com/s3/faqs/">Amazon S3 FAQs</a></span><span class="d">Basis for the third check: eleven nines is a design figure, and what it depends on.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, the main threads read closely · written 2026-11-22</footer>
+</div>
+</body></html>

@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Pragmatic Engineer × Mai-Lan Tomsen Bukovec — 说自己强一致，和知道自己强一致</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="aws-s3-built-pod43.en.html">English →</a></div>
+<header>
+<div class="kicker">The Pragmatic Engineer · 2026</div>
+<h1>说自己强一致是一回事，知道自己强一致是另一回事</h1>
+<p class="sub">Mai-Lan Tomsen Bukovec × Gergely Orosz ·《How AWS S3 is built》</p>
+</header>
+<div class="meta-card"><b>节目</b> The Pragmatic Engineer · 2026-01-21 · <b>时长</b> 78 分钟 · <b>嘉宾</b> Mai-Lan Tomsen Bukovec（AWS 数据与分析副总裁） · <b>主持</b> Gergely Orosz · <b>原片</b> <a href="https://www.youtube.com/watch?v=5vL6aCvgQXU">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>节目进行到四十分钟左右，Gergely Orosz 说起自己的一个小项目：服务器的磁盘写满了，开始报错。他说这对他是件大事，因为三年里这是头一回。</p>
+<p>Mai-Lan Tomsen Bukovec 的回答把尺度一下拉开了：</p>
+<blockquote><span class="en">"At any given moment in this conversation that you and I have had just today, we're having servers fail because servers fail."</span><span class="zh">就在你我今天聊天的这会儿，我们一直有服务器在坏。服务器就是会坏的。</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=2341s">[00:39:01]</a></cite></blockquote>
+<p>她管着的是数千万块硬盘、几百万台服务器，分布在 38 个区域（region）的 120 个可用区（availability zone）里。按她的说法，把这些硬盘一块块摞起来，能摞到国际空间站再差不多摞回来。在这个尺度上，「一台机器坏了」不再是事故，而是天气。这期节目真正讲的，就是在天气永远不好的地方，怎么造出一个让人觉得「它就是能用」的东西。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Mai-Lan 2010 年进 AWS，2013 年开始做 S3，到录节目时已经管了它十三年。她年轻时在和平队（Peace Corps）做过林业志愿者，她说自己因此常从自然界找比喻，这期里就把 S3 叫作一个「活的、会呼吸的」有机体。节目最后请她推荐一本书，她没推荐任何计算机书，推荐的是一本讲怎么保护本地野蜂的书。</p>
+<p>主持人 Gergely Orosz 当过 Uber 的工程经理，后来专职写技术通讯 The Pragmatic Engineer，这档播客是通讯的延伸。本站写过他<a href="gergely-orosz-tech-s-entry-level-crisis-pod19.html">当嘉宾的那一期</a>。他做访谈有个固定动作：对方讲完一个漂亮的设计，他总要追问一句「代价在哪」。这期他事先还在网上征集过听众最想问 S3 的问题，S3 的耐久性（durability）就是其中之一。</p>
+<p>节目录于 2025 年 12 月 re:Invent 大会之后不久。Mai-Lan 几次提到「上周」：S3 Vectors 刚刚<a href="https://aws.amazon.com/about-aws/whats-new/2025/12/amazon-s3-vectors-generally-available/">正式发布</a>；她还提到单个对象的上限刚从 5TB 提到 50TB。她开场报的数字是五百多万亿个对象、几百 EB 数据、每秒几亿次请求。同一档节目里，Martin Kleppmann 聊过他把《数据密集型应用系统设计》第二版的地基换成了对象存储，<a href="designing-data-intensive-applications-martin-kleppmann-pod17.html">本站写过那一期</a>。这一期正好是从地基里面往外看。</p>
+
+<h2>这期聊透</h2>
+<h3>从「刷新一下就好」到每个请求都强一致</h3>
+<p>S3 在 2006 年上线时选的是最终一致（eventual consistency）。Mai-Lan 解释说，写入确认时数据一定已经存下来了，只是马上去列目录可能还看不到它。当时这么选，是为了可用性（availability）。那时候的用户主要是电商网站，存的是图片、PDF 和备份：</p>
+<blockquote><span class="en">"When a human was interacting with an e-commerce site and an image happened to not show up exactly at the moment where you put the data into storage, it was okay because a human would just refresh."</span><span class="zh">屏幕前是人在逛电商网站，图片刚传上去那一刻没显示出来也无妨，人会自己刷新一下。</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=332s">[00:05:32]</a></cite></blockquote>
+<p>接下来她讲的是一条时间线。2013 到 2015 年，Netflix、Pinterest 这类公司把 Hadoop 搭在 S3 上，做出了最早的「数据湖」；2015 到 2020 年，大企业跟进，S3 里开始堆满 Parquet 文件，后来又有了 Iceberg 表格式。她没有把这两件事连起来说，但时间线已经说明了问题：读数据的从会刷新的人，变成了不会刷新的程序。</p>
+<p>不一致出在哪，她讲得很具体。S3 的每一个请求都要先经过索引子系统，对象的名字、标签、创建时间都存在那里。索引的存储层跨可用区做多副本，用的是法定人数（quorum）算法，读写一定会有交集。但存储层前面还有一大层缓存，请求随机路由到哪台缓存，那台缓存可能还停在旧值上。2020 年 12 月的改法有两块：一块是她称为「复制日志」（replicated journal）的新数据结构，把节点串成链，写入按顺序流过每个节点，每个节点都记下这次写入的序号，之后经缓存的读取就能拿到序号，判断自己旧没旧；另一块是一套新的缓存一致性协议，允许其中一部分服务器失败。</p>
+<p>Gergely 果然追问代价。Mai-Lan 承认这要多花硬件钱，团队为此专门争论过要不要转嫁给客户，最后决定不转嫁，而且不搞「只对某类桶生效」，每个请求都一样。</p>
+
+<h3>「说」和「知道」之间，隔着数学</h3>
+<p>讲到这里，她自己转向了一个 Gergely 没问的话题：</p>
+<blockquote><span class="en">"It's one thing to say that you're strongly consistent on every request. It's another thing to know it."</span><span class="zh">说自己每个请求都强一致是一回事，真正知道自己做到了，是另一回事。</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1731s">[00:28:51]</a></cite></blockquote>
+<p>她的答案是自动推理（automated reasoning），也就是形式化方法。她说团队为一致性模型做了证明，并把它接进了索引子系统的代码提交流程：谁改了跟一致性相关的代码路径，提交时都要重新验证一致性没有退化。同样的办法也用在跨区域复制和 API 的正确性上。理由只有一句：</p>
+<blockquote><span class="en">"At a certain scale math has to save you, right? Because at a certain scale you can't do all the combinatorics of every single edge case."</span><span class="zh">到了一定规模，只能靠数学来救你。因为到了那个规模，你不可能把每个边界情况的组合都试一遍。</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1996s">[00:33:16]</a></cite></blockquote>
+<p>Gergely 接着问：一个 S3 里的证明大概长什么样，建模的是服务器和网络吗？她没有往下讲，只说是对所有组合做的证明，并答应把几篇论文放进节目说明。所以这一段里，「为什么要做」讲得很透，「做的是什么」几乎没讲。至于「每次提交都证明」这个说法，下文「说法核查」里会对照 AWS 自己发表的材料。</p>
+
+<h3>坏是常态，要防的是一起坏</h3>
+<p>回到开头那句「服务器就是会坏的」。Mai-Lan 紧接着说，单台坏不可怕：</p>
+<blockquote><span class="en">"If you're thinking about availability at any scale, it's the correlated failure that'll get you."</span><span class="zh">不管多大的规模，只要你在乎可用性，真正能把你撂倒的是相关故障。</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=2424s">[00:40:24]</a></cite></blockquote>
+<p>法定人数允许一个节点失败，可如果几个副本放在同一个机架、同一个可用区，它们会一起倒下，容错余量（failure allowance）就一次用光了。所以 S3 的副本要散到不同的故障域里。她特别指出，这样做同时服务两个目标：数据不丢靠它，整个可用区挂掉时数据还读得到，也靠它。她还讲了崩溃一致性（crash consistency）：系统在任何一次停机式故障之后，都必须能回到一个一致的状态。缓存的容错余量则是事先按指标算好容量，让客户根本感觉不到。</p>
+<p>耐久性落在存储层。一个区域的入口背后有两百多个微服务，相当一部分专门做两件事：审计和修复。审计服务会把整个机群的每一个字节都检查一遍，发现要修的地方，就交给修复服务。</p>
+<p>这一切背后有一条她和工程师们挂在嘴边的信条，「规模站在你这边」（scale is to your advantage）：</p>
+<blockquote><span class="en">"It has to be constructed so that the bigger you get, the better your performance gets. The bigger S3 gets, the more decorrelated the workloads are that run in S3."</span><span class="zh">系统必须造成越大越好用的样子。S3 越大，跑在上面的各种负载彼此就越不相关。</span><cite>— Mai-Lan Tomsen Bukovec · <a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=3588s">[00:59:48]</a></cite></blockquote>
+<p>新发布的 S3 Vectors 也是照这条规矩造的。向量不放在内存里，而是放在 S3 的机群上；系统离线预先把相近的向量聚成一个个「邻域」，新向量写进来时归入一个或几个邻域。查询时先找最近的几个邻域，只把这些邻域装进快速内存里做最近邻搜索。她给的数字是热查询一百毫秒以内，每个索引最多二十亿个向量。她也坦白，这比不上数据库，但已经很快了。</p>
+<p>聊到团队文化，她提了 Amazon 的两条工程信条：「尊重前人做过的」（respect what came before）和「技术上无所畏惧」（be technically fearless）。她说这两条本来就互相拉扯，S3 的工程师每天就活在这股拉扯里。一边是用了很多年、一直行之有效的老设计，一边是表、向量、条件写入这些新东西。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Mai-Lan 说强一致对每个请求生效、不加价；Gergely 补了一句，延迟也没有明显变化，她没有反驳。<a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1656s">[00:27:36]</a></p>
+<p class="verdict">有据</p>
+<p>AWS 2020 年 12 月的<a href="https://aws.amazon.com/about-aws/whats-new/2020/12/amazon-s3-now-delivers-strong-read-after-write-consistency-automatically-for-all-applications/">发布公告</a>写明「不改变性能和可用性、不额外收费」，适用于任何存储请求。要注意的是，这些说法都来自 AWS 自己，我们没有找到独立的延迟对比测量。另外，Werner Vogels 的博客说，旧设计只在「极少数情况下」才会读到旧值，所以变化最大的是承诺本身，而不是日常的体验。</p>
+</div>
+<div class="claim">
+<p class="said">一致性模型做了证明，而且每次提交代码都用形式化方法重新证明没有退化。<a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=1920s">[00:32:00]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>Vogels 列出的手段是：集成测试，对缓存一致性<strong>算法</strong>的演绎证明，对设计的模型检查，再把模型检查延伸到可运行的代码。AWS 讲存储节点 ShardStore 的文章也说，持续跑在每次改动上的是基于属性的测试和模型检查，只能拿到形式证明的「几乎全部好处」。真正每次提交都在跑的是自动化检查，不是对生产代码的完整证明。</p>
+</div>
+<div class="claim">
+<p class="said">Gergely 问 S3 能否回答「过去一周、一个月、一年的实际耐久性是多少」，Mai-Lan 答「能」。<a class="ts" href="https://www.youtube.com/watch?v=5vL6aCvgQXU&amp;t=2316s">[00:38:36]</a></p>
+<p class="verdict">证据不足</p>
+<p>AWS 的 FAQ 说 S3 的耐久性是<strong>按设计</strong>做到 11 个 9，取决于硬盘故障率和修复速度；<a href="https://aws.amazon.com/s3/sla/">SLA</a> 只赔月度可用时间，完全不提耐久性。实测数字从未公开。Gergely 的直觉没错：就算达到设计值，五百万亿个对象每年的期望丢失量也约有五千个。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>分布式系统 · 链式复制</b>：Mai-Lan 描述的「复制日志」，写入按顺序流过串起来的节点，结构上很像 van Renesse 和 Schneider 2004 年的<a href="https://www.cs.cornell.edu/home/rvr/papers/OSDI04.pdf">链式复制（chain replication）</a>。不同的是，链式复制本身就负责读写，而 S3 用这条链给前面的缓存提供序号，让缓存自己判断有没有过时。</li>
+<li><b>保险学 · 风险池</b>：「规模站在你这边」和保险公司的算术是同一个结构。一万份互不相关的保单，赔付总额几乎可以预测；负载彼此越不相关，S3 越容易提前备好容量。但风险池只在独立的前提下成立，2008 年的次贷就是一大堆以为互不相关、结果一起违约的房贷。所以她说「相关故障才会撂倒你」，说的是同一个前提的另一面：规模带来的好处，全靠不相关；一旦相关，规模反而把损失放大。</li>
+<li><b>系统安全 · Perrow 的「正常事故」</b>：社会学家 Charles Perrow 在 1984 年的《Normal Accidents》里说，耦合紧、相互作用复杂的系统，事故是必然的。S3 的回答是把故障域切开，再让每个微服务只做一两件事，相当于同时去拆紧耦合和复杂性这两个条件。</li>
+<li><b>分子生物学 · DNA 修复</b>：Tomas Lindahl 因为证明 DNA 每天都在自发损坏、细胞一直在修，拿了 2015 年的诺贝尔化学奖。这和 S3 的审计、修复服务是一个思路：不指望不坏，只要求修得比坏得快。不像的地方在于，生命需要一点漏修来演化，S3 一个字节也不想漏。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>S3 在 2006 年选择最终一致，是为了可用性，因为当时读数据的主要是会自己刷新页面的人。</li>
+<li>Mai-Lan Tomsen Bukovec 讲的时间线显示，数据湖兴起后，读 S3 的从会刷新的人变成了 Hadoop、Iceberg 这类程序。</li>
+<li>S3 读到旧值的根源在索引子系统前面的缓存：存储层用法定人数保证读写有交集，缓存不在其中。</li>
+<li>S3 的强一致靠两样东西：把节点串成链、给每次写入编序号的「复制日志」，加上一套允许部分服务器失败的缓存一致性协议。</li>
+<li>AWS 团队争论过强一致的额外硬件成本要不要转嫁，最后决定免费，并且对每个请求都生效。</li>
+<li>Mai-Lan Tomsen Bukovec 认为，到了 S3 的规模，边界情况的组合无法穷举测试，只能靠形式化方法来保证正确。</li>
+<li>在 S3 的规模上单台服务器故障是常态，真正危险的是同一机架或同一可用区里的副本一起失效的相关故障。</li>
+<li>把副本散到不同故障域，同时服务耐久性和可用性；两百多个微服务里有不少专门做审计和修复。</li>
+<li>S3 的设计信条是「规模站在你这边」：系统越大，负载越不相关，性能应该越好，而不是越差。</li>
+<li>「越大越稳」和保险的风险池是同一种算术，前提都是各个单元互不相关，一旦相关，规模反而放大损失。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=5vL6aCvgQXU">How AWS S3 is built · The Pragmatic Engineer</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://www.allthingsdistributed.com/2021/04/s3-strong-consistency.html">Werner Vogels, Diving Deep on S3 Consistency (2021)</a></span><span class="d">前两条核查的依据：旧设计何时不一致，以及用了哪些验证手段。</span></li>
+<li><span class="t"><a href="https://aws.amazon.com/blogs/storage/how-automated-reasoning-helps-us-innovate-at-s3-scale/">Bornholt &amp; Warfield, How automated reasoning helps Amazon S3 innovate at scale (2021)</a></span><span class="d">第二条核查的依据：持续运行的是哪一类自动化检查。</span></li>
+<li><span class="t"><a href="https://aws.amazon.com/s3/faqs/">Amazon S3 FAQs</a></span><span class="d">第三条核查的依据：11 个 9 是设计值，以及它取决于什么。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-11-22</footer>
+</div>
+</body></html>
