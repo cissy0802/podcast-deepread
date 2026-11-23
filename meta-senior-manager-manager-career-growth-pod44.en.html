@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Stefan Mai — Every level up, one fewer lever</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="meta-senior-manager-manager-career-growth-pod44.html">中文 →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2025</div>
+<h1>Stefan Mai: every level up, you lose a lever; organizations turn zero-sum when they stop winning</h1>
+<p class="sub">Stefan Mai × Ryan Peterman · "Meta Senior Manager (M2): Manager Career Growth, PIPs, Amazon vs Meta"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Peterman Pod · 2025-08-15 · <b>Length</b> 91 min · <b>Guest</b> Stefan Mai · <b>Host</b> Ryan Peterman · <b>Video</b> <a href="https://www.youtube.com/watch?v=wUrvXN-yiyo">YouTube</a></div>
+
+<h2>The Moment</h2>
+<p>Stefan Mai was running an org of thirty or forty people at Meta when he noticed that two teams, sitting in very different parts of the company, had overlapping responsibilities. To him it looked like a gift: let them run side by side, see who wins, and the company keeps the better result for the price of doubling the resources. He pitched the idea to his director, who answered:</p>
+<blockquote><span class="en">"Stefan, you could not be more naive. Let me tell you what's going to happen."</span><cite>— Mai, recalling his director · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=1905s">[00:31:45]</a></cite></blockquote>
+<p>The director predicted that the two teams would find ways to undercut each other that had nothing to do with their actual goal, that the noise and friction would dwarf any gain from the competition, and that both might end up worse off than a single team would have been. He was, Mai says, absolutely right.</p>
+<p>The anecdote is the whole episode in miniature. Mai is an engineer by training, inclined to treat an organization as a system you can run a controlled experiment on. What he spends ninety minutes describing are the parts of that system that refuse to follow the experimental design: people have their own objectives, rank changes what a person is able to do, and a performance process is something people must believe in before it works.</p>
+
+<h2>Who's Talking, and When</h2>
+<p>Mai describes himself as one of those engineers "not very focused on school," drifting through consulting and startups without finding technical depth. In 2012 he leapt at an offer from Amazon and joined its fledgling advertising group, building self-service ads for vendors. In his first week, at six in the evening, his manager gathered the team in a conference room, announced a new product, and said they would work nights and weekends until October: a six-to-eight-month death march. He later moved to machine learning in supply chain, then left for Facebook's Integrity org, working on child safety and counter-terrorism. In three and a half years at Meta he had seven different managers, roughly one every six months, and was eventually promoted to senior manager (M2). By the time of this episode he had left big tech to build Hello Interview, an interview-prep company; the host credits him with more than five hundred interviews conducted in big tech.</p>
+<p>Ryan Peterman is also ex-Meta. His show takes no sponsors, and his method is to climb the ladder one rung at a time: what got you promoted, what separates each level, what you regret. The episode went up in August 2025, a year when tightening performance management at big tech was a running story, and a line from Mai made the cold open: companies are ruthless right now with performance.</p>
+
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>M1 / M2</b>: Meta's management levels. An M1 manages engineers directly; an M2 manages managers. Amazon's front-line manager title is SDM.</li>
+<li><b>PSC</b>: Meta's twice-yearly performance review, which ends in a rating.</li>
+<li><b>Calibration</b>: managers meeting to put their ratings on a common scale.</li>
+<li><b>PIP</b>: a performance improvement plan, a deadline plus targets; missing them usually means leaving.</li>
+<li><b>Skip-level</b>: a manager talking directly with their reports' reports.</li>
+</ul></div>
+
+<h2>The Deep Read</h2>
+<h3>1. Every level up, one fewer lever</h3>
+<p>When Mai moved from engineer to manager at Amazon, he felt he was already doing the job and pushed hard for the title. Looking back, he says they should not have given in: for the first year he was failing in ways he didn't fully see, and it took about eighteen months to find his footing. He thinks the move from managing engineers to managing managers repeats that gap. Many line managers assume it is the same pattern with one more layer. His answer is yes and no: the jump is nowhere near as steep as the first one, but if you treat managers the way you treat engineers, you will fail very quickly.</p>
+<p>Why? His central claim is that <strong>the higher you go, the less a manager can do for their direct reports</strong>. A line manager can still write code or join a design discussion. One level up, that option disappears:</p>
+<blockquote><span class="en">"If you're a senior leader and one of your managers is underperforming, what are your options? You can't step in and go and do their job for them."</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=2346s">[00:39:06]</a></cite></blockquote>
+<p>You can offer insights, but offer too many and the person feels you are doing their job, or feels branded as underperforming. So the options grow more binary as you climb. His example: if Mark has an SVP who is not making the cut, he lets them go rather than launching a coaching program.</p>
+<p>With fewer levers, each small move weighs more. Mai sketches the classic mistake of someone newly in the M2 seat: they eagerly set up skip-levels and ask everyone what they think of their manager, Jim. A week later Jim walks in to complain that you asked Jan leading questions and now she thinks he isn't supportive. Then Jan arrives to say you have much better insights than Jim and could you help with her career directly.</p>
+<blockquote><span class="en">"And so in that moment, you've just disintermediated Jim. You've demotivated Jan and you've created a host of problems that you now have to solve."</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=3062s">[00:51:02]</a></cite></blockquote>
+<p>He adds something blunter: in a stack of managers, people are quietly competing. When an org stops growing, the path upward for a leaf-node manager is often to take their own boss's seat. The usual form of this "mutiny" is griping in skip-levels: Jim doesn't help me, Jim doesn't understand my career, Jim keeps changing the roadmap.</p>
+
+<h3>2. Zero-sum starts when the winning stops</h3>
+<p>Mai generalizes the two-team story. People's objectives in an organization are many: money, positions, influence, interesting problems, particular colleagues. Very rarely is the top goal to make the company more valuable. To land a good project, people form coalitions, "cookie-lick" it by posting first that they own it, or try to show that rival candidates aren't capable.</p>
+<p>Peterman pressed the point: these are zero-sum behaviors, so are they worse in a stagnant org? Mai agreed at once:</p>
+<blockquote><span class="en">"The zero sum mentality usually happens when the winning starts to slow down."</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=2211s">[00:36:51]</a></cite></blockquote>
+<p>His wry example: when the business isn't doing well, suddenly the team's test coverage is what really matters. So, in his view, a leader's first job is to keep the team positioned to win. That is also why he made so much of storytelling earlier in the episode. Every few months he would retell what the team had done: we started with two people and a garbage on-call, fixed it, and used the freed bandwidth to crush it. A manager gets to define what winning is, he says, and when a team feels it is winning, bickering and zero-sum thinking mostly fade; when it doesn't, those problems fester.</p>
+
+<h3>3. Amazon and Meta: two ways to grow</h3>
+<p>The "Amazon vs Meta" in the title is less about which is better than about two ways of scaling. Amazon's resembles building on APIs: each team owns two or three metrics (an early Amazon technology leader, he says, called them "fitness functions"), boundaries are hard, and you can hold another team to an SLA or page them when they miss it. Each piece is dependable, so the stack can grow tall; the cost is that a lot of value falls into the seams between teams, and when the company needs to turn, teams stay fixed on their old metrics and leadership has to spin up a new team. Meta did the opposite: code owned communally, engineers moving between projects, soft team boundaries. So Meta needed leaders who understood people and could build alignment without boxes to draw.</p>
+<blockquote><span class="en">"I think probably on average, I'd say Meta Engineers were a bit stronger, but they weren't as disciplined."</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=3417s">[00:56:57]</a></cite></blockquote>
+<p>To explain why Amazon is the way it is, Mai brings in Kent Beck's 3X framework: Explore, Expand, Extract. In <a href="https://newsletter.kentbeck.com/p/canon-3x-exploreexpandextract">Beck's own essay</a>, an idea grows along an S-curve. Explore runs many cheap experiments with tiny teams, and the risk is that nobody cares. Expand attacks the next growth bottleneck, and the risk is failing to scale. Extract optimizes safely while growing and cuts costs, and the risk is not being able to sustain it. Beck's point is that each phase needs its own approach to finance, teams and risk, and that using the wrong phase's playbook can kill the idea. Mai puts Amazon at the Extract end: every layer of management dives into the details of the layer below, which keeps every 1% of revenue and cost under watch but stifles the ability to open new ground. He describes Extract more sharply than Beck: in the best case a one or two percent improvement, with catastrophic risk always looming. That asymmetry of risk and payoff is Mai's addition, not in Beck's essay.</p>
+
+<h3>4. A performance system has to be believed</h3>
+<p>On performance, Mai's position is the least comfortable and the most interesting. He confirms that companies of scale have low-performer quotas, because reviews always inflate: at PSC time an ordinary half is written up as world-shaking, and not everyone can be above average. A manager's worst moment is spending the half telling the team they kicked ass, then getting word from the director that someone has to land in the bottom bucket and going back to tell one person otherwise. His advice is to set expectations early with anyone at risk, so that nobody is surprised.</p>
+<p>On PIPs, his answer is cold, but not only cold:</p>
+<blockquote><span class="en">"I think PIPs are first and foremost a legal paper trail, but in order to maintain credibility of that legal paper trail, people have to make it through it."</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=4136s">[01:08:56]</a></cite></blockquote>
+<p>At Amazon, he says, HR mainly wanted the boxes checked; at the Meta of a few years ago, HR wanted every avenue exhausted before anyone was let go. And he tells people on a PIP that most managers hate firing people, so yours may genuinely be rooting for you, even if the outcome isn't entirely up to them.</p>
+<p>He also once timed what managers spent preparing for PSC and came to roughly $15,000 per engineer. The obvious reaction is that this is wasteful. His is the opposite:</p>
+<blockquote><span class="en">"But I think it's easy to miss the forest for the trees there that the integrity of the performance review process is the whole ballgame."</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=3647s">[01:00:47]</a></cite></blockquote>
+<p>Even if it were a ceremony that decided nothing behind the scenes, he says, it would have to be believable, or people would stop performing. The two companies differ at the top: Meta was willing to bet heavily on its upper quintile with discretionary equity, and some people in his org cleared twice what their peers did, while Amazon, out of frugality and a commitment to evenness, rarely did that.</p>
+
+<h2>Claim Check</h2>
+<div class="claim">
+<p class="said">Mai: low-performer quotas at large companies usually run between 7% and 15%, sometimes as high as 20%. <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=4030s">[01:07:10]</a></p>
+<p class="verdict">Supported</p>
+<p>According to a Meta internal memo seen by Business Insider, the 2025 midyear cycle asked orgs of 150 or more to rate 15–20% of staff "below expectations," up from 12–15% the year before; at the end of 2022 the cap went from 7–12% to as much as 16.5%. That nearly matches his range. These are rating quotas, not firing quotas, and the memo is known only through press reports; Meta declined to comment.</p>
+</div>
+<div class="claim">
+<p class="said">Mai: in span-of-control reductions, such as Amazon's recent push to raise its IC-to-manager ratio, managers are first on the chopping block. <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=2492s">[00:41:32]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Andy Jassy's September 2024 letter did ask each major org to raise its ratio of individual contributors to managers by at least 15% by the end of Q1 2025. But when Amazon said in March 2025 that it had hit the goal, it said there were many ways to do so "without eliminating roles," and reports described merged teams and demoted managers. What many managers lost was the seat, not necessarily the job.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Labor economics · Tournament theory</b>: Lazear and Rosen (1981) modeled promotion as a tournament where pay depends on rank, not absolute output. Lazear's 1989 "Pay Equality and Industrial Politics" added that rank contests invite sabotage, and compressing pay differences reduces such politics. Amazon's flatter pay and Meta's willingness to give stars twice their peers' pay sit at the two ends of that trade-off. The difference: the model's prize pool is fixed, while Mai's point is that growth makes the pool bigger.</li>
+<li><b>Software architecture · Conway's law</b>: Melvin Conway observed in 1968 that a system's structure copies the communication structure of the organization that designs it. Mai's Amazon runs the law in reverse: carve teams into cleanly bounded services and the org grows into a set of APIs. Value lost in the seams between teams is the same disease as distributed transactions across services.</li>
+<li><b>Economics · Goodhart's law</b>: when a measure becomes a target, it stops being a good measure. Amazon's two or three metrics per team, and test coverage suddenly mattering when the winning stops, are two organizational symptoms of it.</li>
+<li><b>Reinforcement learning · Explore vs exploit</b>: in a multi-armed bandit, an agent splits its pulls between trying new arms and cashing in on known ones. Beck's 3X is the same trade-off stretched into phases over time, with the extra problem that an organization rarely changes its playbook when it changes phase.</li>
+</ul></div>
+
+<h2>Ten Takeaways</h2>
+<ol class="takeaways">
+<li>Stefan Mai's director predicted that two teams competing on the same work would lose more to infighting than they gained from competition, and that is what happened.</li>
+<li>Stefan Mai argues that the higher a manager sits, the fewer tools they have for their direct reports, until little remains but keeping or replacing them.</li>
+<li>A new senior manager who uses skip-levels to fish for a line manager's flaws undermines that manager, demotivates the employee and creates a mess.</li>
+<li>Stefan Mai says that when an org stops growing, a lower manager's path up is often to take their boss's seat, so stacked managers are quietly competing.</li>
+<li>Stefan Mai sees zero-sum behavior emerging as winning slows, so a leader's first job is to keep the team positioned to win.</li>
+<li>Amazon scaled by giving each team two or three metrics and composing teams like APIs, reliable but rigid; Meta's soft boundaries needed leaders who understood people.</li>
+<li>Kent Beck's 3X framework splits a product's growth into Explore, Expand and Extract, each needing its own approach to teams, finance and risk.</li>
+<li>Stefan Mai holds that performance reviews always inflate, so large companies set low-performer quotas, and managers should warn at-risk people early.</li>
+<li>Stefan Mai calls a PIP first a legal paper trail, but one that only stays credible if some people actually make it through.</li>
+<li>Stefan Mai estimated Meta's review process at about $15,000 per engineer and argues the credibility of the system is worth that price.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=wUrvXN-yiyo">Meta Senior Manager (M2): Manager Career Growth, PIPs, Amazon vs Meta | Stefan Mai</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.businessinsider.com/internal-memo-meta-increases-employees-rated-below-expectations-2025-5">Business Insider: Meta targets more 'underperformers' in midyear reviews, memo says (2025-05)</a></span><span class="d">Basis for the first claim check.</span></li>
+<li><span class="t"><a href="https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio">Andy Jassy: Strengthening our culture and teams (2024-09-16)</a></span><span class="d">Basis for the second claim check: the text of the ratio target.</span></li>
+<li><span class="t"><a href="https://www.entrepreneur.com/business-news/amazon-ceo-andy-jassy-says-he-wants-fewer-middle-managers/489048">Entrepreneur: Amazon reaches its manager-ratio goal (2025-03)</a></span><span class="d">Basis for the second claim check: Amazon's account of meeting the goal.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads read closely · written 2026-11-23</footer>
+</div>
+</body></html>

@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Stefan Mai — 往上走一级，手里的杠杆就少一根</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="meta-senior-manager-manager-career-growth-pod44.en.html">English →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2025</div>
+<h1>Stefan Mai：往上走一级，手里的杠杆就少一根；组织变成零和，是从不再赢开始的</h1>
+<p class="sub">Stefan Mai × Ryan Peterman ·《Meta Senior Manager (M2): Manager Career Growth, PIPs, Amazon vs Meta》</p>
+</header>
+<div class="meta-card"><b>节目</b> The Peterman Pod · 2025-08-15 · <b>时长</b> 91 分钟 · <b>嘉宾</b> Stefan Mai · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=wUrvXN-yiyo">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>Stefan Mai 当时在 Meta 带着一个三四十人的组织。他发现手下有两个团队，分属两个相隔很远的部门，做的事却有一块重叠。他觉得这是个难得的机会：不如让两边并行做下去，看谁做得好，公司拿走更好的那个结果，代价无非是多花一倍的资源。他把这个想法讲给自己的总监听，总监的回答是：</p>
+<blockquote><span class="en">"Stefan, you could not be more naive. Let me tell you what's going to happen."</span><span class="zh">Stefan，你真是天真到家了。我来告诉你接下来会发生什么。</span><cite>— Mai 转述他当年的总监 · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=1905s">[00:31:45]</a></cite></blockquote>
+<p>总监预言，两个团队会想方设法互相拆台，而这些动作和它们要完成的目标毫无关系；内耗产生的噪音和摩擦，会远远超过竞争带来的那点好处，最后两边可能都不如只派一个团队。Mai 说，总监完全说对了。</p>
+<p>这个小故事几乎是整期节目的缩影。Mai 是工程师出身，习惯把组织看成一个可以做对照实验的系统；这期他花了一个半小时讲的，正是系统里那些不服从实验设计的部分：人有自己的目标，层级会改变人能做什么，绩效制度本身也是一种需要被人相信的东西。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Stefan Mai 自称是那种「不怎么上心念书」的工程师，早年做咨询、混创业公司，总觉得没摸到技术的深处。2012 年他抓住机会进了亚马逊，加入刚起步的广告部门，做商家自助投放。入职第一周的某个傍晚六点，经理把全组叫进会议室，宣布了一个新产品，说要连续加班到十月把它做出来，一场六到八个月的「死亡行军」就此开始。后来他转去供应链做机器学习，又跳到 Facebook，做儿童安全和反恐的「诚信」（Integrity）团队。在 Meta 的三年半里，他换过七任经理，平均半年一任，最后升到了高级经理（M2）。节目录制时，他已经离开大厂，创办了面试辅导公司 Hello Interview，按主持人的说法，他在大厂面过五百多场试。</p>
+<p>主持人 Ryan Peterman 也出身 Meta，这档节目没有赞助，固定的问法是一级一级追问：凭什么升、每一级差在哪、回头看后不后悔。节目上线于 2025 年 8 月，那一年大厂的绩效收紧成了热门话题，Mai 在节目里的一句话被剪进了片头：公司现在对绩效非常无情。</p>
+
+<h2>术语表 · Glossary</h2>
+<div class="glossary"><ul>
+<li><b>M1 / M2</b>：Meta 的管理职级。M1 是直接带工程师的一线经理，M2 是带经理的高级经理。亚马逊的一线经理叫 SDM。</li>
+<li><b>PSC</b>：Meta 每半年一次的绩效评估，最后落成一个评级。</li>
+<li><b>校准会（calibration）</b>：多位经理坐在一起，把各自给出的评级拉到同一把尺子上。</li>
+<li><b>PIP</b>：绩效改进计划（performance improvement plan）。给员工定一段期限和目标，达不到通常就要离开。</li>
+<li><b>越级沟通（skip-level）</b>：经理绕过中间一层，直接和下属的下属谈话。</li>
+</ul></div>
+
+<h2>这期聊透</h2>
+<h3>一、往上走一级，手里的杠杆就少一根</h3>
+<p>Mai 当年从工程师转经理时，自认为已经在干经理的活，硬要来了头衔，回头看是「给早了」。他说头一年他其实处处在失败，只是自己没意识到，到第十八个月左右才找到感觉。从带人到带经理，他认为又是一次同样的落差：很多一线经理以为，带经理不过是在自己下面再加一层，套路一样。他的回答是，难度跳跃没有第一次那么大，但如果真把带经理当成带工程师，会很快失败。</p>
+<p>失败从哪来？他的核心论点是，<strong>层级越高，经理对直接下属能施加的影响越少</strong>。一线经理至少还能亲自写代码、参与设计；到了带经理这一层，这条路就断了：</p>
+<blockquote><span class="en">"If you're a senior leader and one of your managers is underperforming, what are your options? You can't step in and go and do their job for them."</span><span class="zh">如果你是高层，手下有个经理干得不好，你能怎么办？你不可能冲进去替他把活干了。</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=2346s">[00:39:06]</a></cite></blockquote>
+<p>你可以给点建议，但给多了，对方会觉得你在抢他的活，或者觉得自己被看成了差生。所以越往上，手段越接近二选一：要么留，要么换。他举的例子是，Zuckerberg 手下的高级副总裁如果不达标，他会直接让人走，而不是去辅导。</p>
+<p>手段少了，每个小动作的分量就重了。Mai 讲了一个新晋 M2 常犯的错：他兴冲冲地找所有隔级下属谈话，问他们对自己的经理 Jim 有什么不满。一周后 Jim 找上门，说你问了 Jan 一堆引导性的问题，现在她觉得我不够支持她；接着 Jan 也来了，说你比 Jim 有见地多了，以后能不能直接帮我规划职业。</p>
+<blockquote><span class="en">"And so in that moment, you've just disintermediated Jim. You've demotivated Jan and you've created a host of problems that you now have to solve."</span><span class="zh">就在那一刻，你把 Jim 架空了，让 Jan 泄了气，还给自己弄出了一堆得收拾的烂摊子。</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=3062s">[00:51:02]</a></cite></blockquote>
+<p>他还说了一句更不客气的话：经理层层叠起来的时候，彼此其实在竞争。组织不再扩张时，叶子节点上的经理往上走的路，往往就是取代自己的上级。这种「哗变」最常见的形态，是在越级会上不停抱怨：Jim 不帮我，Jim 不懂我的职业，Jim 老改路线图。</p>
+
+<h3>二、零和是从不再赢开始的</h3>
+<p>开场那个双团队的故事，Mai 给了一个更一般的解释：人在组织里的目标五花八门，有人要钱，有人要位置和影响力，有人只想做有意思的问题，很少有人的首要目标是让公司市值更高。为了抢到一个好项目，有人会拉帮结派，有人会抢先发帖宣布「这个我在做」（他管这叫舔饼干，cookie licking：先舔一口，别人就不会拿了），也有人会去证明竞争者不行。</p>
+<p>Peterman 在这里追问：这些都是零和行为，是不是在增长停滞的组织里才更多？Mai 很爽快地认了：</p>
+<blockquote><span class="en">"The zero sum mentality usually happens when the winning starts to slow down."</span><span class="zh">零和心态，通常是在赢的势头慢下来的时候冒出来的。</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=2211s">[00:36:51]</a></cite></blockquote>
+<p>他接着举了个讽刺的例子：生意不好的时候，大家开始说「但我们的测试覆盖率很棒，这才要紧」。所以在他看来，领导者的第一要务是让团队处在赢的位置上。这也解释了他在节目前半段为什么那么看重讲故事。每隔几个月，他会把团队做成的事串起来讲一遍：我们从两个人起步，值班一塌糊涂，后来把它修好了，腾出手来大干了一场。他说经理有权定义什么叫赢，团队一旦觉得自己在赢，人际摩擦、零和心态这些问题大多会自然消退；反过来，它们会一直溃烂下去。</p>
+
+<h3>三、亚马逊和 Meta：两种长大的方式</h3>
+<p>这期标题里的「亚马逊对 Meta」，Mai 讲的不是谁好谁坏，而是两家公司用了两种不同的办法扩张。亚马逊的做法像搭一套 API：每个团队只对两三个指标负责（他说早年有位技术高管把这叫做「适应度函数」，fitness function），团队之间的边界划得很硬，可以设 SLA，对方不达标可以直接呼叫值班。好处是每一块都可靠，能搭得很高；代价是大量价值掉进了团队之间的缝里，需要转向时，各团队只盯着自己的老指标，领导层只能另起一个新团队。Meta 则正相反，代码大家共有，工程师在项目之间流动，团队边界很软，所以 Meta 需要的领导者，得懂人、会在没有框框的地方做软性对齐。</p>
+<blockquote><span class="en">"I think probably on average, I'd say Meta Engineers were a bit stronger, but they weren't as disciplined."</span><span class="zh">平均来看，我会说 Meta 的工程师要强一点，但没那么守纪律。</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=3417s">[00:56:57]</a></cite></blockquote>
+<p>为了说明亚马逊为什么是现在这个样子，Mai 搬出了 Kent Beck 的 3X 框架：探索（Explore）、扩张（Expand）、榨取（Extract）。Beck 在<a href="https://newsletter.kentbeck.com/p/canon-3x-exploreexpandextract">自己的文章</a>里把一个想法的成长画成一条 S 曲线：探索期用极小的团队做大量便宜的实验，风险是根本没人感兴趣；扩张期专攻下一个增长瓶颈，风险是撑不住规模；榨取期在增长中稳妥地优化、压成本，风险是难以为继。他的要点是，每一阶段需要各自的财务、团队和风险管理方式，拿错阶段的打法会杀死这个想法。Mai 把亚马逊放在榨取一端：每层经理都要钻到下一层的细节里，这能确保每 1% 的收入和成本都被盯住，却压抑了开新局的能力。他对榨取期的描述比 Beck 更尖锐：最好的结果只是一两个点的改进，头顶却始终悬着灾难性的风险。这层风险收益的不对称是 Mai 自己加的，Beck 原文里没有。</p>
+
+<h3>四、绩效制度要的是可信</h3>
+<p>到了绩效这一段，Mai 的立场最不讨好，也最有意思。他承认大公司都有低绩效配额，理由是评估一定会通胀：每到 PSC，平平无奇的半年都被写成了惊天动地，而平均水平不可能人人优秀。经理最怕的场景是，整个半年一直告诉团队「你们干得漂亮」，期末却接到总监的指示，必须有人进最低那一档，只好回头对其中一个人改口。他的建议是提前让可能落进下档的人有所预期，别让任何一方意外。</p>
+<p>关于 PIP，他的回答既冷又不全是冷：</p>
+<blockquote><span class="en">"I think PIPs are first and foremost a legal paper trail, but in order to maintain credibility of that legal paper trail, people have to make it through it."</span><span class="zh">我认为 PIP 首先是一份法律上的书面记录，但要让这份记录站得住，就得有人真能通过它。</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=4136s">[01:08:56]</a></cite></blockquote>
+<p>他说亚马逊的 HR 主要确认流程的格子都打了勾，早几年的 Meta 则要穷尽一切办法才肯放人。他也提醒处在 PIP 里的人，大多数经理不喜欢开除人，你的经理可能真心盼着你过关，只是能不能过，不全由他说了算。</p>
+<p>他还做过一个估算：把经理们准备 PSC 的时间一项项记下来，摊到每个工程师头上，大约是一万五千美元。最直接的反应是这太浪费了，他的看法正相反：</p>
+<blockquote><span class="en">"But I think it's easy to miss the forest for the trees there that the integrity of the performance review process is the whole ballgame."</span><span class="zh">但这样想容易只见树木不见森林：绩效评估流程是否公正可信，才是全部的关键。</span><cite>— Stefan Mai · <a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=3647s">[01:00:47]</a></cite></blockquote>
+<p>他甚至说，哪怕它只是一场幕后什么也不决定的仪式，也必须让人信它，否则没人会好好干。两家的差别落在高端：Meta 愿意用额外股票重押前五分之一的人，他手下有人因此拿到同侪两倍的收入；亚马逊则出于节俭和对公平的执着，很少这样做。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Mai：大公司的低绩效配额通常在 7% 到 15% 之间，有时高达 20%。<a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=4030s">[01:07:10]</a></p>
+<p class="verdict">有据</p>
+<p>据 Business Insider 看到的 Meta 内部备忘录，2025 年中期评估要求 150 人以上的组织把 15% 到 20% 的人评为「低于预期」，前一年是 12% 到 15%；2022 年底则从 7% 到 12% 提到最多 16.5%。这和他给的区间几乎重合。要注意这是评级配额，不是开除配额，备忘录本身也只是媒体转述，Meta 没有回应。</p>
+</div>
+<div class="claim">
+<p class="said">Mai：公司缩减管理幅度时，比如亚马逊最近提高工程师和经理的人数比，经理是第一批被砍的。<a class="ts" href="https://www.youtube.com/watch?v=wUrvXN-yiyo&amp;t=2492s">[00:41:32]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>Jassy 2024 年 9 月的公开信确实要求各大部门在 2025 年一季度末把个人贡献者与经理的比例提高至少 15%。但亚马逊 2025 年 3 月宣布达标时说，有很多办法做到这一点而「不裁撤岗位」，报道里的手段是合并团队、让部分经理降级。丢掉的多是经理的位置，不一定是饭碗。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>劳动经济学 · 锦标赛理论</b>：Lazear 和 Rosen 1981 年把晋升建模成锦标赛：奖励看名次，不看绝对产出。Lazear 1989 年又指出名次之争会诱发拆台，压缩薪酬差距能减少这种「办公室政治」。亚马逊薪酬更平、Meta 敢给尖子两倍收入，恰好站在这个权衡的两端。不像的是，模型里奖池固定，而 Mai 的观点是增长会把奖池做大。</li>
+<li><b>软件架构 · 康威定律</b>：Melvin Conway 1968 年说，系统的结构会复制设计它的组织的沟通结构。Mai 描述的亚马逊是反着用这条定律：先把团队切成边界清晰的服务，组织就长成了一套 API；价值掉进团队缝里，和跨服务事务难做是同一个病。</li>
+<li><b>经济学 · 古德哈特定律</b>：一个指标一旦成为目标，就不再是好指标。亚马逊的「两三个指标」和赢不了时改口夸测试覆盖率，是这条定律在组织里的两种症状。</li>
+<li><b>强化学习 · 探索与利用</b>：多臂老虎机问题里，智能体要在试新选项和吃老本之间分配次数。Beck 的 3X 是同一个权衡，只不过它把权衡拉成了时间上的几个阶段，而且一个组织很难在换阶段时换掉自己的打法。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Stefan Mai 的总监预言，让两个团队并行竞争做同一件事，内耗会超过竞争的收益，结果真是如此。</li>
+<li>Stefan Mai 认为，经理层级越高，对直接下属能用的手段越少，最后几乎只剩留下或换掉两种。</li>
+<li>新晋高级经理在越级谈话里打听下属经理的不足，会同时架空这位经理、打击员工，还给自己制造麻烦。</li>
+<li>Stefan Mai 说，组织停止增长时，下层经理往上走的路往往是取代自己的上级，层层经理之间其实在竞争。</li>
+<li>Stefan Mai 认为零和心态在赢的势头放缓时出现，所以领导者的第一要务是让团队处在赢的位置上。</li>
+<li>亚马逊靠给每个团队定两三个指标、像搭 API 一样扩张，可靠但僵硬；Meta 团队边界很软，更依赖懂人的领导者。</li>
+<li>Kent Beck 的 3X 框架把产品成长分成探索、扩张、榨取三段，每段需要不同的团队、财务和风险管理方式。</li>
+<li>Stefan Mai 认为绩效评估一定会通胀，所以大公司都设低绩效配额，经理最好提前让可能落档的人有所预期。</li>
+<li>Stefan Mai 说 PIP 首先是法律上的书面记录，但要让记录站得住，就必须有人真能通过它。</li>
+<li>Stefan Mai 估算 Meta 每个工程师的绩效评估成本约一万五千美元，但他认为制度的可信度值这个价。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=wUrvXN-yiyo">Meta Senior Manager (M2): Manager Career Growth, PIPs, Amazon vs Meta | Stefan Mai</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://www.businessinsider.com/internal-memo-meta-increases-employees-rated-below-expectations-2025-5">Business Insider: Meta targets more 'underperformers' in midyear reviews, memo says (2025-05)</a></span><span class="d">第一条核查的依据。</span></li>
+<li><span class="t"><a href="https://www.aboutamazon.com/news/company-news/ceo-andy-jassy-latest-update-on-amazon-return-to-office-manager-team-ratio">Andy Jassy: Strengthening our culture and teams (2024-09-16)</a></span><span class="d">第二条核查的依据：比例目标的原文。</span></li>
+<li><span class="t"><a href="https://www.entrepreneur.com/business-news/amazon-ceo-andy-jassy-says-he-wants-fewer-middle-managers/489048">Entrepreneur: Amazon reaches its manager-ratio goal (2025-03)</a></span><span class="d">第二条核查的依据：亚马逊宣布达标的说法。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-11-23</footer>
+</div>
+</body></html>
