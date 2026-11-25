@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>A Life Engineered × Kun Chen — A career spent chasing chaos, and a theory that pushes every engineer up into the manager&#39;s chair</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="engineers-winning-ai-era-pod46.html">中文 →</a></div>
+<header>
+<div class="kicker">A Life Engineered · 2026</div>
+<h1>A career spent chasing chaos, and a theory that pushes every engineer up into the manager's chair</h1>
+<p class="sub">Kun Chen × Steve Huynh · "The 2% of Engineers Winning the AI Era (Ex-Meta L8)"</p>
+</header>
+<div class="meta-card"><b>Show</b> A Life Engineered · 2026-04-27 · <b>Length</b> 97 min · <b>Guest</b> Kun Chen · <b>Host</b> Steve Huynh · <b>Video</b> <a href="https://www.youtube.com/watch?v=q3ca41YIZjc">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Kun Chen was an E6 on Facebook's games team when the team started growing fast and his manager asked whether he wanted to lead part of it. He said yes on the spot; it felt like the obvious next step. Then the VP over the group booked a one-on-one with him and asked a single question: why do you want to be a manager?</p>
+<p>Kun gave the usual reasons. He wanted bigger impact, bigger scope, the chance to lead a group doing what one person can't. The VP's reply has stayed with him.</p>
+<blockquote><span class="en">And I said a bunch of things and then at the end he told me those are all red flags. You should not be a manager.</span><cite>— Kun Chen · <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=1797s">[00:29:57]</a></cite></blockquote>
+<p>It gets better. Kun went back to his manager, who badly needed the headcount and simply coached him on the "right" answers. Kun returned and recited them. The VP saw exactly what had happened, said he didn't believe in overnight conversions, and gave him the shot anyway, because he had watched how Kun worked.</p>
+<p>Two years later Kun reached the VP's conclusion on his own and went back to being an individual contributor (IC). That detour, seen through from day one, is the experience he keeps returning to when he talks about AI.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Before he was ten, Kun Chen was playing with Photoshop on a work laptop his mother left at home. His elementary-school programming camp had no computers, so the kids wrote BASIC on whiteboards and paper and the teacher compiled and ran it for them. As a teenager he sold cheat software for an MMO called Dragon Raja, which did much of its game logic on the client and let the server trust the results. He went on to work on Bing at Microsoft, reached E7 building Facebook's games platform, then returned to Microsoft at partner level to build a games platform on MSN from scratch. The video title says "Ex-Meta L8"; in the conversation he says E7.</p>
+<p>The host, Steve Huynh, is a former Amazon principal engineer whose channel is about big-tech career paths; his favorite question is how you got from one level to the next. The first hour runs on that track. Only the last half hour turns to AI.</p>
+<p>The episode came out at the end of April 2026. Kun had just left big tech to work as a solo builder. Steve says he spent January and February in a funk, convinced AI would eventually take over everything he had done in his career, before he started leaning into Claude Code and Codex. Around the same time, the press reported a string of Amazon incidents tied to AI-assisted changes, which the two get to later.</p>
+
+<h2>The episode, in depth</h2>
+
+<h3>A monthly check-up, and panic when things go smoothly</h3>
+<p>Kun opens with a self-test. Most people, he says, only realize they've stopped growing when the promotion doesn't come, and that's a badly lagging indicator. In his last year at Microsoft he used a different one.</p>
+<blockquote><span class="en">The way I could tell I was not growing was by asking myself, "What did I do this month that I couldn't do last month?"</span><cite>— Kun Chen · <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=0s">[00:00:00]</a></cite></blockquote>
+<p>When he couldn't answer for a few months running, he left for Facebook. Every later turn was the same move: from news search to games, from IC to manager, from Facebook back to Microsoft to build something from zero. He calls it the pattern he repeated most. He adds that switching companies isn't the only fix; asking your manager for a stretch assignment works too.</p>
+<p>Behind the test is an unusual temperament. When Steve asks how he sniffs out bigger opportunities, Kun says that once a project runs smoothly, he starts to panic.</p>
+<blockquote><span class="en">Because I think when things are going very smoothly and you feel like oh, it will just keep going whether I'm here or not, then I'm not adding value, right? Then why am I here?</span><cite>— Kun Chen · <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=2721s">[00:45:21]</a></cite></blockquote>
+<p>Steve jokes that normal people in chaos try to grind toward calm water, and Kun runs the other way. Kun concedes he does try to tame the chaos; taming it is the fun part. The thread lands on concrete advice for mid-level engineers: the moment you're bored and no longer learning, move.</p>
+
+<h3>Two years as a manager, and learning to let go</h3>
+<p>Kun ended up agreeing with that VP. Bigger problems and wider influence are available to ICs too, he says; the real job of a manager is supporting others, growing the team, and recruiting the right people. What wore him down was repetition: about 70% of every week's calendar was booked with one-on-ones and recurring meetings, the same every week.</p>
+<p>The decision came when he was offered more. He was doing well, with internal survey scores above average, so leadership asked him to take on a larger org. Suddenly he could see every week of the next ten years.</p>
+<blockquote><span class="en">So, I suddenly felt like, "Oh, if I can predict what I'm going to do for the next 10 years, that's not the kind of state I want to be in."</span><cite>— Kun Chen · <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=2191s">[00:36:31]</a></cite></blockquote>
+<p>He went back to IC on the same team. Many people fear that going back looks like failure; his experience was the opposite. On the same team people already trust you, so your influence carries straight over. Steve chimes in that this is the spotlight effect: we assume others watch us far more closely than they do.</p>
+<p>The most durable lesson was what Kun calls learning to lose control. Leading a team means the codebase is no longer yours to shape by hand; it may be ugly, and you live with it. Working with AI agents is the same, he says. Re-prompting until every generated line looks the way you want is micromanagement. The better move is to write down principles all the agents follow, and steer by direction rather than by hand.</p>
+
+<h3>A wrong assumption, and the promotion that followed</h3>
+<p>Kun's jump from senior to staff (E6 at Facebook) came from rescuing a platform that was designed wrong at first. Messenger's basketball game was a hit, so the team built the whole games platform around high scores and leaderboards, barely consulted game developers, and launched before Christmas. After the holidays the retention numbers were dismal. Only then did they ask developers, who pointed out that a turn-based game like Words With Friends has no high score. The team ripped out the assumption, let developers decide what activity was worth posting into a thread, and the platform took off. Along the way Kun flew out to studios and took part in product decisions. Since then, he says, he has believed that titles don't matter; what matters is what the project most needs right now.</p>
+
+<h3>The 2%, and the chair that keeps moving up</h3>
+<p>On AI, Kun's argument comes from conversations with many CTOs in his last job. Nearly all their developers use AI, he says, yet company-wide productivity is up only 10 to 15%, far from what social media suggests.</p>
+<blockquote><span class="en">Um, when these CTOs zoom in, what they see is that in their company, there is maybe 2% of people who actually figured out how to use AI very effectively. And these 2% of people are so much more productive because of that.</span><cite>— Kun Chen · <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=3720s">[01:02:00]</a></cite></blockquote>
+<p>His inference is that important projects will flow to that 2%, along with generous token budgets, while teams that quote three months to rename a button will find themselves in a risky spot. As for tooling, he thinks it will never mature until the models plateau, so don't over-invest in any particular tool; treat everything as temporary scaffolding you will rebuild every six months.</p>
+<p>The boldest part is his role ladder. When AI is an intern, the human plays senior engineer; when AI is a senior engineer, the human becomes an engineering manager; once AI can organize itself into a team, the human becomes a director, a VP, and finally a CEO whose whole organization is agents. Engineering managers almost never read code. They ask whether it was tested, dogfooded, load-tested. Hence his question about code review.</p>
+<blockquote><span class="en">But we should actually step back and ask, should PR review still exist? Are we optimizing something that should no longer exist?</span><cite>— Kun Chen · <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=4801s">[01:20:01]</a></cite></blockquote>
+<p>Here the lesson from his management years comes back. Learning to lose control, Kun says, is a key skill in the AI world, because people who must control everything will become the bottleneck. Steve pushes back explicitly.</p>
+<blockquote><span class="en">I just don't know how we get from senior dev to engineering manager to director. This is like I just don't see a line of sight.</span><cite>— Steve Huynh · <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=5129s">[01:25:29]</a></cite></blockquote>
+<p>His reason: millions of lines of legacy code, undocumented edge cases, terabytes of logs. None of that is a zero-to-one project. Kun gives ground. It won't happen overnight, and it will show up first at startups; all-human teams took down Facebook and AWS too, and AI mostly amplifies weaknesses already in the system, so the answer is feature gating and A/B rollouts to shrink the blast radius. The disagreement never quite closes, and Kun's ladder rests on a premise he states himself: that AI capability keeps advancing.</p>
+
+<h2>Fact check</h2>
+<div class="claim">
+<p class="said">Kun says CTOs find that about 2% of their people use AI well, and company-wide productivity is up only 10 to 15%. <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=3720s">[01:02:00]</a></p>
+<p class="verdict">Insufficient evidence</p>
+<p>The 2% comes from private conversations; there is no public data. The randomized trials don't even agree on the sign of the average effect: across three companies and 4,867 developers, code completion raised completed tasks by 26%; in METR's trial, 16 experienced open-source developers using early-2025 tools were 19% slower, while believing they were 20% faster.</p>
+</div>
+<div class="claim">
+<p class="said">Kun says this is a chance for junior and mid-level engineers to leapfrog senior engineers. <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=4221s">[01:10:21]</a></p>
+<p class="verdict">Opinion, not fact</p>
+<p>It's a prediction, but the direction has some experimental support: in the three-company study, less experienced developers adopted the tool more and gained more. METR's veterans got no speedup on code they knew well. Both studies used tools weaker than today's.</p>
+</div>
+<div class="claim">
+<p class="said">Steve says an agent at Amazon deleted services, and now all changes must go through a senior engineer. <a class="ts" href="https://www.youtube.com/watch?v=q3ca41YIZjc&amp;t=4703s">[01:18:23]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The FT reported that in December 2025 engineers let Kiro change infrastructure and it chose to "delete and recreate the environment," <a href="https://www.engadget.com/ai/13-hour-aws-outage-reportedly-caused-by-amazons-own-ai-tools-170930190.html">taking Cost Explorer down in one region for 13 hours</a>; Amazon called it user error. The rule the FT reported in March 2026 covered only AI-assisted changes by junior and mid-level engineers, and Amazon disputed even that.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Reinforcement learning · Explore–exploit</b>: In a multi-armed bandit, always pulling the best arm so far means missing a better one, so algorithms reserve some pulls for trying new arms. Kun's panic when things go smoothly amounts to a very high exploration rate. The difference: classic algorithms explore less as experience accumulates, while he has kept exploring hard for over a decade, and every switch carries real switching costs.</li>
+<li><b>Distributed systems · Declarative control</b>: Kubernetes doesn't take step-by-step commands; you declare the desired state and controllers keep pulling reality toward it. Kun's advice to write principles instead of tweaking agents line by line is the same idea. The difference is that controllers are deterministic, while agents read things into your principles you never meant, so you still need tests and blast-radius limits as a backstop.</li>
+<li><b>Economic history · Paul David's dynamo and computer</b>: Kun compares AI to the shift from steam to electricity. Paul David's 1990 paper <a href="https://www.jstor.org/stable/2006600">"The Dynamo and the Computer"</a> tells that story: American factories electrified, but productivity took decades to jump, because at first they just swapped the steam engine for a big electric motor and kept the old layout and process. Gains came when each machine got its own motor and plants were redesigned around it. Kun's "should PR review still exist?" is the same question: swap the engine without redesigning the plant and the aggregate only moves 10%. The difference: electrification took decades, and Kun's 2% are individuals, not a redesigned organization.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Kun Chen checks his own growth by asking once a month what he did this month that he couldn't do last month.</li>
+<li>Kun Chen sees a missed promotion as a lagging indicator of stalled growth; a monthly self-test catches the problem much earlier.</li>
+<li>When Kun Chen wanted to manage at Facebook, his VP called "bigger impact and scope" red flags; two years later Kun Chen agreed, since ICs can have both.</li>
+<li>Kun Chen returned to IC after two years of managing because 70% of his calendar was recurring meetings and he could foresee every week of the next decade.</li>
+<li>Kun Chen recommends that managers returning to IC stay on the same team, where existing trust carries their influence over and few people care about the title change.</li>
+<li>Facebook's games platform was first built around high scores and leaderboards and retained poorly, until talking to game developers led the team to drop that assumption.</li>
+<li>Kun Chen says CTOs see about 2% of their people using AI really well, and important projects are concentrating in their hands.</li>
+<li>Kun Chen advises treating every AI coding tool as temporary scaffolding to rebuild every six months, since tooling won't settle while models keep improving.</li>
+<li>Kun Chen predicts that as AI improves, human engineers move up from senior engineer to manager, director and CEO, and so he questions whether PR review should still exist.</li>
+<li>Economist Paul David showed that electrification paid off only once factories were redesigned, the same structure as AI yielding little when tools change but processes don't.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=q3ca41YIZjc">The 2% of Engineers Winning the AI Era (Ex-Meta L8)</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://economics.mit.edu/sites/default/files/inline-files/draft_copilot_experiments.pdf">Cui et al., The Effects of Generative AI on High-Skilled Work (2025)</a></span><span class="d">Randomized experiments with 4,867 developers at three companies; basis for the first two checks.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2507.09089">METR, Measuring the Impact of Early-2025 AI on Experienced Open-Source Developer Productivity</a></span><span class="d">Randomized trial with 16 experienced developers; basis for the first two checks.</span></li>
+<li><span class="t"><a href="https://www.geekwire.com/2026/amazon-rewrites-its-software-engineering-playbook-for-an-era-when-ai-writes-the-code/">GeekWire: Amazon rewrites its software engineering playbook</a></span><span class="d">Records the FT sign-off report and Amazon's denial; basis for the third check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads read closely · written 2026-11-25</footer>
+</div>
+</body></html>
