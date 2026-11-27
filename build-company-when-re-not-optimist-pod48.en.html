@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>In Depth × Jay Kreps — Ask what you have to do first</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+
+<body>
+<div class="wrap">
+<div class="langbar"><a href="build-company-when-re-not-optimist-pod48.html">中文 →</a></div>
+<header>
+<div class="kicker">In Depth (First Round) · 2026</div>
+<h1>Ask what you have to do first, then find a way to do it</h1>
+<p class="sub">Jay Kreps × Brett Berson · "How to build a company when you’re not an optimist"</p>
+</header>
+<div class="meta-card"><b>Show</b> In Depth (First Round) · 2026-03-26 · <b>Length</b> 75 min · <b>Guest</b> Jay Kreps (co-founder and CEO, Confluent) · <b>Host</b> Brett Berson · <b>Episode</b> <a href="https://www.youtube.com/watch?v=KU-gdDfQtHc">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Forty-nine minutes in, Jay Kreps is describing Confluent's worst stretch. The company had a very good business: Kafka packaged as software, sold to big banks and insurers, with plenty of six-figure deals arriving early. Yet he pushed most of the company's effort into something else, a fully managed cloud service that was harder to sell, made less money and had worse economics. Some investors asked him what he was doing: if these were two standalone companies, they would definitely invest in the first and definitely not in the second. <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2967s">[00:49:27]</a></p>
+<p>He doesn't defend it. He just tells it plainly:</p>
+<blockquote><span class="en">We just kind of bludgeoned our way through. Like none of it was pretty.</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2995s">[00:49:55]</a></cite></blockquote>
+<p>Right after, he adds that some of their biggest early customers quit because the cloud product didn't meet their needs. The episode is titled "how to build a company when you're not an optimist," and this is what the answer looks like.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Kreps studied machine learning, then joined LinkedIn in 2007, when it had fewer than a hundred people. He wanted to build recommendations from social-network data and found that half the problem wasn't the modeling at all but moving data around at scale. So he moved into data infrastructure and, with his future co-founders Jun Rao and Neha Narkhede, built Kafka. He named it after the novelist because, as <a href="https://en.wikipedia.org/wiki/Apache_Kafka">he later explained</a>, it is "a system optimized for writing."</p>
+<p>The host, Brett Berson, is a partner at First Round. His show is for founders and lives in operating detail: when Kreps says a CEO should know about 80% of what each executive knows, Berson immediately asks why 80, not 90, not 50.</p>
+<p>The episode went up on March 26, 2026, nine days after <a href="https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents">IBM closed its acquisition of Confluent</a>, a deal announced in December 2025 at about $11 billion. The acquisition never comes up; Kreps speaks throughout as the CEO of an independent company, so the conversation reads as a retrospective on a startup run that has just ended.</p>
+
+<h2>The episode, unpacked</h2>
+
+<h3>A good thing nobody understood was missing an explanation, not features</h3>
+<p>Kafka worked well inside LinkedIn, and the team assumed it would take off as open source. It didn't:</p>
+<blockquote><span class="en">probably the first year it mostly sat on the shelf as a open-source project, which we were quite disappointed about.</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=1030s">[00:17:10]</a></cite></blockquote>
+<p>Their earlier open-source database had been easy to explain: a database with fewer features but more scalability. Kafka wasn't; every explanation became a long one about real-time data. The turn came from a long essay Kreps wrote, "The Log," published in December 2013, which he remembers as roughly twenty-five pages with weird pictures, entertaining but also computer-science-y. The product barely changed. What changed was that people finally understood why it mattered. His conclusion: what took them several years to discover was basically product marketing.</p>
+<p>From that he draws a pyramid. At the top is a one-line message; underneath is the evidence, the users, the long-form argument. Without the top, you can't say what you are; with only the top, the slogan is hollow. The base comes first, because a short statement can carry a deep idea only by pointing at a larger body of work. For the IPO they applied this by not explaining from first principles, but anchoring to something public-market investors already knew: databases handle data at rest, Confluent handles data in motion. He adds a sober observation: as a company grows and has to talk to more audiences, its communication inevitably gets watered down.</p>
+
+<h3>Two lenses: what can we do, and what do we have to do</h3>
+<p>The cloud bet came down to one distinction:</p>
+<blockquote><span class="en">One is what can we do? And then the other is what do we have to do?</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2803s">[00:46:43]</a></cite></blockquote>
+<p>"Can" is the team's opinion; "have to" is imposed by the world. Through the first lens, a small company running two products is a classic mistake. Through the second, a huge part of the market would end up in the public cloud, nobody there wants a licensed software product, and Amazon already had Kinesis, which Kreps describes as roughly imitating Kafka. He decided it was existential, and stopped arguing about whether and started asking how.</p>
+<p>The how is concrete. A second product is inherently irrelevant to everyone's main goals; current customers and big deals create a magnetic pull that drags resources back. Splitting into two companies didn't work because core components were shared: the cloud team would ask the Kafka team for something and get asked why their science project should jump ahead of paying customers. The fix was blunt. All of engineering worked on cloud, with the software product maintained in spare time team by team; in sales, cloud numbers were treated as if they had an extra zero or two. His metaphor for the stakes is a self-driving car: a managed service promises it will run itself, but after a crash you'd rather have been holding the wheel.</p>
+<p>He used the same lens again later. He believed Confluent had to do data processing, not just data flow, and spent years on products that didn't take off, abandoning early versions before it finally started working in the last few years. It works inside big organizations too: when five teams say a project will take two years, go back and ask what a three-month version would look like.</p>
+
+<h3>Not an optimist, just not giving up</h3>
+<p>Asked what made him work as a first-time CEO, Kreps says there are fifteen ways he's unsuited to the job and two things that helped. One was curiosity. The other:</p>
+<blockquote><span class="en">I'm also just tenacious. I'm not necessarily an optimist.</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=3395s">[00:56:35]</a></cite></blockquote>
+<p>His version: maybe the odds are only 20%, but you don't quit until you've lost all hope. He notes wryly that this isn't the most inspiring message and you may want to dress it up. He also bounds it. Be flexible about how; be stubborn only about the few things that are logically required. The hard part is two honest questions: what must be true, and are we actually on that trajectory? People tell themselves a happy story that what already works is all that matters, and when they don't know how to fix something, they decide it's good enough.</p>
+<p>That leads to what he sees as one of the hardest CEO jobs: diagnosis. When sales disappoint, the reflex is to blame the sales lead, but the cause could be anywhere in the chain of value. Product people tend to assume missing features; others defensively blame another function. The CEO is well placed to assemble the puzzle across functions, and the method is plain: ask everyone why, then see which explanation holds up. He set this up in the opening, describing the CEO's job as operating in a fog of partial understanding, knowing a lot about the most important things and being roughly directionally right about the rest.</p>
+
+<h3>Grow up and you become Chipotle</h3>
+<p>Asked for broadly useful lessons, Kreps reaches for restaurants. A small company is like fine dining, where anything can be customized until it's right; a big company naturally turns into a system.</p>
+<blockquote><span class="en">And so it's a little bit like Chipotle, like it's not going to be great, but it's not going to be terrible.</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=4060s">[01:07:40]</a></cite></blockquote>
+<p>What he wants is to keep pockets of excellence inside that system, even at the cost of inconsistency. His example is hiring: managers who recruit as if there were no recruiting support at all are far more successful, yet big-company hiring pipelines actively discourage that. Confluent spent a few years breaking a fully centralized organization into product units, each with a revenue target and dedicated marketing and sales support, something he calls "45% of a company." It comes with a line he often tells employees:</p>
+<blockquote><span class="en">neither I nor anybody on the management team wants you to do something stupid. So, if you think you are doing something that is stupid, don't just do it.</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=4240s">[01:10:40]</a></cite></blockquote>
+<p>Every time such things escalate, he says, something good happens: either management learns something about the problem, or the person doing the work learns global context they were missing.</p>
+
+<h2>Fact check</h2>
+<div class="claim">
+<p class="said">The cloud product grew fast early on, but off such a small base that next to the rest of the business it "just looked like zero," and the bet had to be made. <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=3182s">[00:53:02]</a></p>
+<p class="verdict">Supported</p>
+<p>The S-1 shows cloud revenue of $2.6M in 2018, 4% of $65.2M total, and only 13% in 2020. By 2024 cloud was 51% of $963.6M in revenue. Both "looked like zero" and "became the main business" check out.</p>
+</div>
+<div class="claim">
+<p class="said">Open source makes it easier for customers to leave, but these companies aren't without stickiness: "if you just look at kind of revenue retention statistics, it's actually quite good." <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2704s">[00:45:04]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Confluent's own net revenue retention (what the same customers pay a year later, relative to a year earlier) is high: 177% in 2018, still 117% in 2024. But that is one company, well down from pre-IPO, and he was talking about the industry; no industry data was offered.</p>
+</div>
+<div class="claim">
+<p class="said">The four-minute mile was long seen as unachievable, and once someone did it, "then everybody does it." <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2850s">[00:47:30]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Landy did follow Bannister within 46 days in 1954. But running coach Steve Magness's tally shows Landy was the only other sub-four miler that year and only ten had done it after two and a half years; he attributes the earlier stall mainly to World War II interrupting racing, not a mental barrier.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · diagnosis without a global view</b>: Kreps's "fog of partial understanding" is the condition of a distributed system where no node holds global state. His method, asking every function and assembling the puzzle, resembles reconstructing an incident from per-node logs. The difference: machine logs don't defend themselves, while each function's answer carries its bias, so product sees missing features everywhere. A CEO collects testimony with a point of view, not facts, and has to de-bias each account before the pieces fit.</li>
+<li><b>Evolutionary biology · the Red Queen</b>: Leigh Van Valen proposed in 1973 that species must keep evolving just to hold their place against co-evolving rivals. "What we have to do" set by the environment is that structure: Amazon moves, the market moves to the cloud, standing still is falling behind. Unlike a species, a company can see it coming and choose to bet.</li>
+<li><b>Psychology · defensive pessimism</b>: Julie Norem studied people who set low expectations and think through what could go wrong, then prepare hard, and perform no worse than optimists. Kreps's "20%, but don't quit" is close in temperament. The difference is that defensive pessimism mainly manages anxiety, whereas Kreps uses pessimism to force the admission that something isn't working yet.</li>
+<li><b>Software engineering · Conway's law</b>: Melvin Conway observed in 1968 that systems mirror the communication structure of the organizations that build them. The cloud and Kafka teams shared core components but answered to different revenue pressures, so the conflict was the org chart written into the roadmap. Kreps fixed the organization first by putting everyone on cloud.</li>
+<li><b>Philosophy · Heraclitus</b>: "Databases are data at rest, Kafka is data in motion" echoes the old view that everything flows and a still thing is a slice of a flow. Kreps's essay "The Log" makes exactly this point: a table is a snapshot of a log at a moment.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Kafka sat largely unused for about a year after being open-sourced; Jay Kreps concluded it lacked product marketing, not features.</li>
+<li>Jay Kreps's marketing pyramid: a one-line message on top, evidence, users and the full argument underneath, and the base gets built first.</li>
+<li>For its IPO, Confluent skipped first principles and used a database analogy: databases handle data at rest, Confluent handles data in motion.</li>
+<li>Jay Kreps argues that as a company gains more audiences, its communication almost inevitably gets watered down.</li>
+<li>Jay Kreps decides with two lenses: what the team thinks it can do, and what the world requires it to do.</li>
+<li>To beat the pull of its main business, Confluent put all engineering on its cloud service and maintained the software product in spare time.</li>
+<li>Jay Kreps says he is not an optimist: the odds may be only 20%, but you don't quit until all hope is gone.</li>
+<li>Kreps bounds tenacity: change the how freely, hold firm only on what is logically required, and honestly ask whether you're on trajectory.</li>
+<li>Jay Kreps says small companies are like fine dining and big ones become Chipotle, so deliberately protect inconsistent pockets of excellence.</li>
+<li>Kreps's "fog of partial understanding" resembles a distributed system with no global view, where a CEO pieces together biased testimony.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=KU-gdDfQtHc">How to build a company when you’re not an optimist | Jay Kreps</a></span><span class="d">The episode. All timestamps point here.</span></li>
+<li><span class="t"><a href="https://www.sec.gov/Archives/edgar/data/1699838/000119312521178773/d63025ds1.htm">Confluent, Form S-1 (2021)</a> and <a href="https://www.sec.gov/Archives/edgar/data/1699838/000095017025022369/cflt-20241231.htm">Form 10-K (fiscal 2024)</a></span><span class="d">Basis for the first two checks: cloud share of revenue and net revenue retention by year.</span></li>
+<li><span class="t"><a href="https://www.scienceofrunning.com/2017/05/the-roger-bannister-effect-the-myth-of-the-psychological-breakthrough.html">Steve Magness, The Roger Bannister Effect: The Myth of the Psychological Breakthrough (2017)</a></span><span class="d">Basis for the third check: how many ran sub-four after 1954.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-11-27</footer>
+</div>
+</body></html>
