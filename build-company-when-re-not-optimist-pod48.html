@@ -66,14 +66,14 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="meta-card"><b>节目</b> In Depth（First Round）· 2026-03-26 · <b>时长</b> 75 分钟 · <b>嘉宾</b> Jay Kreps（Confluent 联合创始人、CEO）· <b>主持</b> Brett Berson · <b>原片</b> <a href="https://www.youtube.com/watch?v=KU-gdDfQtHc">YouTube</a></div>
 
 <h2>那一段</h2>
-<p>节目进行到四十九分钟，Jay Kreps 回忆 Confluent 最难熬的那几年。公司手里有一门很好的生意：把 Kafka 打包成软件，卖给大银行和保险公司，很快就有不少十万美元以上的单子。可他把公司大半力气压到了另一件事上，做一个全托管的云服务（managed service）。那个产品更难卖、赚得更少、毛利更差。连一些投资人都来问他：要是这是两家独立的公司，我们肯定投前一家，肯定不投后一家，你们这是在干什么？<a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2967s">[00:49:27]</a></p>
+<p>节目进行到四十九分钟，Jay Kreps 回忆 Confluent 最难熬的那几年。公司手里有一门很好的生意，就是把 Kafka 打包成软件，卖给大银行和保险公司，很快就有不少十万美元以上的单子。可他把公司大半力气压到了另一件事上，做一个全托管的云服务（managed service）。那个产品更难卖、赚得更少、毛利更差。连一些投资人都来问他：要是这是两家独立的公司，我们肯定投前一家，肯定不投后一家，你们这是在干什么？<a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2967s">[00:49:27]</a></p>
 <p>他没有为当年辩护，只是把过程讲得很难看：</p>
 <blockquote><span class="en">We just kind of bludgeoned our way through. Like none of it was pretty.</span><span class="zh">我们基本是硬砸出一条路来的。没有一处是体面的。</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2995s">[00:49:55]</a></cite></blockquote>
 <p>紧接着他说，最早的几个大客户因为云产品满足不了需要，直接走了。这一期的标题叫「不是乐观主义者，怎么创业」，而这一段就是答案的样子。</p>
 
 <h2>谁在聊，和那一年</h2>
 <p>Jay Kreps 在学校学的是机器学习，2007 年加入 LinkedIn，那时公司还不到一百人。他想用社交网络的数据做推荐，结果发现一半的难处根本不在算法，而在于把数据搬来搬去，于是转去做数据基础设施，和后来的联合创始人 Jun Rao、Neha Narkhede 一起做出了 Kafka。名字取自卡夫卡，按<a href="https://en.wikipedia.org/wiki/Apache_Kafka">他后来的说法</a>，因为这是一个「为写入而优化的系统」，借一位作家的名字正合适。</p>
-<p>主持人 Brett Berson 是 First Round 的合伙人。他的节目面向创业者，喜欢追问操作层面的细节：Kreps 说 CEO 要懂各个部门八成的东西，他立刻追问，为什么是八成，不是九成，也不是五成。</p>
+<p>主持人 Brett Berson 是 First Round 的合伙人。他的节目面向创业者，喜欢追问操作层面的细节。Kreps 说 CEO 要懂各个部门八成的东西，他立刻追问，为什么是八成，不是九成，也不是五成。</p>
 <p>这期上线于 2026 年 3 月 26 日。九天前，<a href="https://newsroom.ibm.com/2026-03-17-ibm-completes-acquisition-of-confluent,-making-real-time-data-the-engine-of-enterprise-ai-and-agents">IBM 刚刚完成对 Confluent 的收购</a>，交易在 2025 年 12 月宣布，作价约 110 亿美元。节目里对此一个字都没提，Kreps 始终以一家独立公司 CEO 的口吻在讲，所以这更像是在给一段已经结束的创业做复盘。</p>
 
 <h2>这期聊透</h2>
@@ -82,27 +82,27 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p>Kafka 在 LinkedIn 内部用得很好，团队以为开源出去会立刻火。结果正相反：</p>
 <blockquote><span class="en">probably the first year it mostly sat on the shelf as a open-source project, which we were quite disappointed about.</span><span class="zh">差不多头一年，它作为开源项目基本就躺在架子上，我们挺失望的。</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=1030s">[00:17:10]</a></cite></blockquote>
 <p>他们之前开源过一个数据库，那个好解释，就是「功能少一点、但更能扩展的数据库」。Kafka 讲不清楚，一开口就是一长串「它关于实时数据，它用来……」。转机是 Kreps 写的一篇长文，也就是 2013 年 12 月那篇《The Log》，他自己说大概二十五页，配着古怪的插图，既好玩又很计算机。产品本身几乎没变，变的是人们终于知道它为什么重要。他的结论是，花了好几年才发现自己缺的其实是产品营销（product marketing）。</p>
-<p>由此他讲了一个「金字塔」：塔尖是一句话的口号，塔身是用户案例、证据和完整的论证。没有塔尖，说不清自己是什么；只有塔尖，口号就是空的。塔身要先建，因为一句短话只有指向一大堆东西时，才能承载深的道理。上市路演时他们照这个思路，不从第一性原理讲起，而是借投资人已经熟悉的数据库来锚定：数据库管的是静止的数据（data at rest），Confluent 管的是流动的数据（data in motion）。他还补了一句很实在的观察：公司越大，要说话的对象越多，表达就越温吞，这几乎是必然的。</p>
+<p>由此他讲了一个「金字塔」。塔尖是一句话的口号，塔身是用户案例、证据和完整的论证。没有塔尖，说不清自己是什么；只有塔尖，口号就是空的。塔身要先建，因为一句短话只有指向一大堆东西时，才能承载深的道理。上市路演时他们照这个思路，不从第一性原理讲起，而是借投资人已经熟悉的数据库来锚定：数据库管的是静止的数据（data at rest），Confluent 管的是流动的数据（data in motion）。他还补了一句很实在的观察，公司越大，要说话的对象越多，表达就越温吞，这几乎是必然的。</p>
 
 <h3>两副眼镜：能做什么，和必须做什么</h3>
 <p>云服务那场赌，Kreps 是用一个区分来做决定的：</p>
 <blockquote><span class="en">One is what can we do? And then the other is what do we have to do?</span><span class="zh">一副是「我们能做什么」，另一副是「我们必须做什么」。</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=2803s">[00:46:43]</a></cite></blockquote>
 <p>「能做什么」是团队自己的判断，「必须做什么」是外部世界强加的。按前一副眼镜，小公司同时做两个产品是大忌；按后一副，市场有一大块迟早在公有云上，那里没人愿意买一套要自己装的软件，更何况亚马逊已经有了样子很像 Kafka 的 Kinesis。Kreps 认定这是生死问题，于是不再争论能不能，只问怎么做。</p>
-<p>怎么做，他讲得很具体。第二个产品天然和所有人的主要目标无关，现有客户和大单子会形成一股「磁力」，把资源全吸回去。拆成两家公司也行不通，因为核心组件是共用的：云团队去找 Kafka 团队提需求，对方会反问，那几个大客户还等着，你这个「科学实验」凭什么插队？最后的办法很粗暴：工程团队全员做云，老产品只在业余时间维护；销售那边把云的数字当成后面多了一两个零来对待。他还拿自动驾驶打比方：托管服务许诺的是「它会自己跑」，可一旦撞车，乘客宁愿当初自己握着方向盘。</p>
-<p>这副眼镜他后来又用了一次。他认为 Confluent 必须做数据处理，而不只是数据流转，为此做了好几年不成功的产品，丢掉了早期版本，直到最近几年才起色。在大公司里它同样适用：五个团队都说要两年，那就回去问一句，如果只给三个月，能做出什么来。</p>
+<p>怎么做，他讲得很具体。第二个产品天然和所有人的主要目标无关，现有客户和大单子会形成一股「磁力」，把资源全吸回去。拆成两家公司也行不通，因为核心组件是共用的。云团队去找 Kafka 团队提需求，对方会反问，那几个大客户还等着，你这个「科学实验」凭什么插队？最后的办法很粗暴。工程团队全员做云，老产品只在业余时间维护；销售那边把云的数字当成后面多了一两个零来对待。他还拿自动驾驶打比方，托管服务许诺的是「它会自己跑」，可一旦撞车，乘客宁愿当初自己握着方向盘。</p>
+<p>这副眼镜他后来又用了一次。他认为 Confluent 必须做数据处理，而不只是数据流转，为此做了好几年不成功的产品，丢掉了早期版本，直到最近几年才起色。在大公司里它同样适用。五个团队都说要两年，那就回去问一句，如果只给三个月，能做出什么来。</p>
 
 <h3>不乐观，但不认输</h3>
 <p>Berson 问他，作为第一次当 CEO 的人，自己身上有什么起了作用。Kreps 说有十五个地方不适合这份工作，有用的只有两样，一是好奇，二是：</p>
 <blockquote><span class="en">I'm also just tenacious. I'm not necessarily an optimist.</span><span class="zh">我就是比较能熬。我不见得是个乐观的人。</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=3395s">[00:56:35]</a></cite></blockquote>
-<p>他的版本是：成功概率也许只有两成，但在彻底没希望之前不放弃。他自嘲说这话不太鼓舞人，对外最好包装一下。不过他也给「坚持」划了边界：做法要灵活地改，坚持的只是「逻辑上必须成立」的那几件事。真正难的是两个诚实的问题：什么是必须成立的？我们真的在那条轨道上吗？人们往往给自己讲一个快乐的故事，以为已经奏效的部分就是全部；修不好的东西，就告诉自己「已经够好了」。</p>
+<p>在他的版本里，成功概率也许只有两成，但在彻底没希望之前不放弃。他自嘲说这话不太鼓舞人，对外最好包装一下。不过他也给「坚持」划了边界。做法要灵活地改，坚持的只是「逻辑上必须成立」的那几件事。真正难的是回答两个诚实的问题，什么是必须成立的？我们真的在那条轨道上吗？人们往往给自己讲一个快乐的故事，以为已经奏效的部分就是全部；修不好的东西，就告诉自己「已经够好了」。</p>
 <p>这又牵出他眼中 CEO 最难的活：诊断。销售数字不好，大家第一反应是销售负责人不行，可原因可能在价值链上的任何一环。产品团队的人倾向于认为缺功能，另一些人则出于防御去怪别的部门。CEO 的位置好在能跨部门拼图，方法也朴素，就是挨个去问「为什么」，再看哪个解释最说得通。他在开场就说过，CEO 是在「部分理解的迷雾」里工作，不可能什么都懂，只能对最重要的事懂得多，其余的方向大致对就行。</p>
 
 <h3>公司长大以后，会变成 Chipotle</h3>
-<p>最后 Berson 请他讲讲有普遍意义的经验。Kreps 用了一个餐厅比喻：小公司像高级餐厅，什么都可以定制，做到对为止；大公司会自然变成一套系统。</p>
+<p>最后 Berson 请他讲讲有普遍意义的经验。Kreps 用了一个餐厅比喻。小公司像高级餐厅，什么都可以定制，做到对为止；大公司会自然变成一套系统。</p>
 <blockquote><span class="en">And so it's a little bit like Chipotle, like it's not going to be great, but it's not going to be terrible.</span><span class="zh">有点像 Chipotle，不会太好，也不会太差。</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=4060s">[01:07:40]</a></cite></blockquote>
-<p>他想要的是在这套系统里保留几块「卓越的飞地」，哪怕代价是不一致。他举招聘为例：像没有招聘部门支持那样拼命自己找人的经理，成功率高得多，可大公司的招聘流水线恰恰在劝阻这种做法。Confluent 用了好几年，把一个完全集中的组织拆出若干产品单元，每个单元背着收入目标，有自己的市场和销售支持，他说像是「45% 的一家公司」。配套的还有一句他常对员工说的话：</p>
+<p>他想要的是在这套系统里保留几块「卓越的飞地」，哪怕代价是不一致。他举招聘为例。像没有招聘部门支持那样拼命自己找人的经理，成功率高得多，可大公司的招聘流水线恰恰在劝阻这种做法。Confluent 用了好几年，把一个完全集中的组织拆出若干产品单元，每个单元背着收入目标，有自己的市场和销售支持，他说像是「45% 的一家公司」。配套的还有一句他常对员工说的话：</p>
 <blockquote><span class="en">neither I nor anybody on the management team wants you to do something stupid. So, if you think you are doing something that is stupid, don't just do it.</span><span class="zh">我和管理层里的任何人，都不希望你去做蠢事。所以，如果你觉得手上的事很蠢，别闷头去做。</span><cite>— Jay Kreps · <a class="ts" href="https://www.youtube.com/watch?v=KU-gdDfQtHc&amp;t=4240s">[01:10:40]</a></cite></blockquote>
-<p>他说每次这样的事情被拿上来，总有好结果：要么管理层知道了一线的情况，要么一线明白了全局里自己不知道的那部分。</p>
+<p>他说每次这样的事情被拿上来，总有好结果，要么管理层知道了一线的情况，要么一线明白了全局里自己不知道的那部分。</p>
 
 <h2>说法核查</h2>
 <div class="claim">
@@ -123,8 +123,8 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 
 <h2>越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
-<li><b>分布式系统 · 没有全局视图（global state）的诊断</b>：Kreps 说的「部分理解的迷雾」，就是分布式系统里没有任何节点掌握全局状态的处境。他的诊断法，挨个问各部门再拼图，很像收集各节点日志重建一次故障。不像的地方在于，机器的日志不会替自己辩护，而部门的回答自带偏见：产品团队看什么都像缺功能。所以 CEO 收集的不是事实，是带着视角的证词，拼图之前还得先给每份证词去偏。</li>
-<li><b>演化生物学 · 红皇后假说（Red Queen hypothesis）</b>：Leigh Van Valen 1973 年提出，物种要不停进化，才能在共同进化的对手面前保住原位。「必须做什么」由环境决定，正是这个结构：亚马逊在变，市场在往云上搬，原地踏步就是后退。不像的是，物种没有选择，公司可以提前看见并下注。</li>
+<li><b>分布式系统 · 没有全局视图（global state）的诊断</b>：Kreps 说的「部分理解的迷雾」，就是分布式系统里没有任何节点掌握全局状态的处境。他的诊断法，挨个问各部门再拼图，很像收集各节点日志重建一次故障。不像的地方在于，机器的日志不会替自己辩护，而部门的回答自带偏见，产品团队看什么都像缺功能。所以 CEO 收集的不是事实，是带着视角的证词，拼图之前还得先给每份证词去偏。</li>
+<li><b>演化生物学 · 红皇后假说（Red Queen hypothesis）</b>：Leigh Van Valen 1973 年提出，物种要不停进化，才能在共同进化的对手面前保住原位。「必须做什么」由环境决定，正是这个结构。亚马逊在变，市场在往云上搬，原地踏步就是后退。不像的是，物种没有选择，公司可以提前看见并下注。</li>
 <li><b>心理学 · 防御性悲观（defensive pessimism）</b>：Julie Norem 研究过一类人，他们先把预期压低、把坏结果想透，再全力准备，表现并不比乐观者差。Kreps 的「只有两成，但不放弃」接近这种气质。区别在于，防御性悲观主要是管理焦虑，Kreps 的悲观则用来逼自己承认「这里还没成」。</li>
 <li><b>软件工程 · 康威定律（Conway’s law）</b>：Melvin Conway 1968 年指出，系统的结构会复制设计它的组织的沟通结构。云团队和 Kafka 团队共用核心组件，却分属两股收入压力，冲突就是组织结构写进了代码排期。Kreps 的解法是先改组织，让所有人都做云。</li>
 <li><b>哲学 · 赫拉克利特</b>：「数据库是静止的数据，Kafka 是流动的数据」，背后接近赫拉克利特「万物皆流」的老看法：静止的东西只是流动的一个切片。Kreps 那篇《The Log》讲的正是这一点，表是日志在某一刻的快照。</li>
