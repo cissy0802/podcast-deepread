@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Marc Brooker — After 3,000 postmortems, he would rather you skip the cache</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="aws-distinguished-eng-learning-from-incidents-pod50.html">中文 →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2026</div>
+<h1>Marc Brooker: why a man who has read 3,000 postmortems tells his teams to go easy on caches</h1>
+<p class="sub">Marc Brooker × Ryan Peterman · "AWS Distinguished Eng: Learning From 3000 Incidents And How Engineering Is Changing"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Peterman Pod · 2026-04-13 · <b>Length</b> 71 min · <b>Guest</b> Marc Brooker · <b>Host</b> Ryan Peterman · <b>Video</b> <a href="https://www.youtube.com/watch?v=u3GjIXP9N0s">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Marc Brooker describes the most common way a relational database gets into trouble. Almost every engineer who has run one has seen some version of it:</p>
+<blockquote><span class="en">"You have a client on a distributed system, starts a transaction, and then goes out to lunch for whatever reason."</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=928s">[00:15:28]</a></cite></blockquote>
+<p>"Lunch" might be a garbage-collection pause, a lossy network, or a dropped connection. The client is gone but its locks are not, and every transaction that wants those rows waits in line behind it. Relational databases, Brooker says, tend not to be resilient to clients misbehaving this way, and it is one of the most common causes of operational trouble for systems built on them.</p>
+<p>What makes the story interesting is what came next. While designing Aurora DSQL, his team went through relational-database postmortems, AWS's own and its customers', and asked whether they could build a database where users simply cannot fall into this class of trap. DSQL ended up with no pessimistic locking at all. That path, from a pile of postmortems to the architecture of a product, is the spine of this episode.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Brooker is a Distinguished Engineer at AWS, where he has spent close to two decades. He started on the early EC2 and EBS teams. In 2020, on the Lambda team, he kept hearing customers say they loved serverless but that relational data still felt stubbornly "serverful", so he moved to Aurora, built Aurora Serverless, and then DSQL. Preparing an internal talk, he estimated how many industry postmortems and Amazon COEs he had read over his career: somewhere between three and four thousand. He also writes a well-read <a href="https://brooker.co.za/blog/">technical blog</a>, which is where several of the host's questions come from.</p>
+<p>Host Ryan Peterman is a former Meta engineer whose show usually digs into promotions, growth and regrets. This one runs more technical than usual, and Brooker even mentions the <a href="turing-award-winner-thinking-clearly-paxos-pod27.en.html">Lamport episode</a> we covered earlier. It aired in April 2026, as AI coding tools were making code itself cheaper by the month, so the second half is mostly about what is left of the engineer's job once code flows like water.</p>
+
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>COE</b>: Correction of Error, Amazon's name for a postmortem.</li>
+<li><b>Metastable failure</b>: a trigger pushes a system into a bad state, and a feedback loop keeps it there after the trigger is gone. The term comes from <a href="https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s11-bronson.pdf">Bronson et al., HotOS 2021</a>.</li>
+<li><b>Aurora DSQL</b>: a PostgreSQL-compatible distributed SQL database AWS previewed in late 2024. In Brooker's telling, it uses S3 as its durability layer and builds latency and the query interface on top.</li>
+</ul></div>
+
+<h2>The episode, worked through</h2>
+<h3>1. The postmortem as a learning machine</h3>
+<p>Plenty of senior engineers negotiate their way off the on-call rotation. Brooker stayed on it for years, and his reason is blunt: most of his practical knowledge of distributed systems came from being on call and studying postmortems. School produces strong fundamentals and programming skill, but not a grounded sense of how systems really run and how customers really use them in unexpected ways. He grants that on-call contains a lot of rote ticket-closing; that belongs to automation, and the experts' time belongs to the unusual events nobody has seen before.</p>
+<p>A good postmortem keeps asking why. There was a code bug, fine, fix it, but don't stop: why did testing miss it? Why did we assume that about the system's behavior? Below that sit team and organizational processes. And when the same hard problem keeps surfacing across postmortems, promote it into a library, a service, or a community of practice. The out-to-lunch client is exactly that outer loop at work. DSQL uses multi-version concurrency control, keeping a history of versions per row so a reader of an old version never blocks a writer; writes are spooled locally and checked optimistically at commit. Peterman asked what keeping old versions costs. Less than you'd think, Brooker said: writes in online workloads concentrate on a few rows, most data never changes, and storage overhead is rarely above about 10%. The fact-check below holds "readers never block writers" up against the documentation.</p>
+<p>Why do some teams never build a real postmortem culture? Brooker sees two failure modes. One is insufficient focus on outcomes. The other, harder to change, is the normalization of operational heroics: on-calls who stay up all night and don't mind a hundred pages a week. From the inside, that looks like a culture of strong ownership.</p>
+<blockquote><span class="en">"We're just doing this fantastically expensive investment of taking all of these people and their strong ownership and their expertise and spending them just on this break-fix cycle."</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1316s">[00:21:56]</a></cite></blockquote>
+<p>He also calls AWS's weekly Wednesday-morning operations meeting, where engineers and leaders from across the company go through COEs, an "almost causal factor" in AWS's success, because it forces leadership and top engineers to spend time understanding why their systems behave as they do. That is his judgment; the episode offers no testable evidence for it.</p>
+
+<h3>2. The two faces of a cache</h3>
+<p>Peterman notes that in system-design interviews almost everyone reaches for "just add a cache." Brooker agrees the idea underneath is sound, exploiting temporal and spatial locality. The trouble is that a cache gives a system two modes:</p>
+<blockquote><span class="en">"In the first mode, the system is fast and happy and healthy. In the second mode, the system is slow, often down, because now the back end doesn't scale to deal with all of this under-cache traffic."</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1508s">[00:25:08]</a></cite></blockquote>
+<p>Worse, the second mode is often stable. The cache empties, traffic hits the database, and contention or a saturated network means the cache can't even refill. The system won't come back on its own, and often the only way out is to turn it off and on again. That is a metastable failure.</p>
+<p>His answer is to remove the bimodality. DSQL's storage tier is a cache too, but a complete one that holds every row, so "what if it's empty" never arises. Aurora has the writer keep a failover target's cache warm. For everyday teams: if data changes slowly, pull a full copy into local memory; if you need fast access, use a back end that scales and hold your vendor to the performance you need, instead of putting a cache in front.</p>
+<blockquote><span class="en">"In general, I prefer to see the teams around me avoiding caching where possible."</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1633s">[00:27:13]</a></cite></blockquote>
+<p>He is careful to say this is not a rule. Asked how often such failures happen, he answers both ways: a system may go years without one, yet among the industry's biggest incidents they show up often, and those incidents tend to be larger, slower to recover and harder to fix.</p>
+
+<h3>3. When code flows like water</h3>
+<p>On AI, Brooker starts from optimism: across its sixty-year history software has been supply-constrained, demand is nearly unbounded, and the economics of building it are changing fast. He sees three tiers ahead. There's craft, like hand-saw joinery, no longer economically interesting but done for the joy of it. There's a large body of software run "the old way", shrinking and specializing but still home to good careers, the way analog electronics kept advancing in radio and power systems after digital took the mainstream. And there's the mainstream, which will use agentic and specification-driven development to build at a speed and cost the old techniques can't approach.</p>
+<p>For newcomers, he expects finding the problems that matter, once senior-engineer work, to land earlier and earlier: understanding customers, the business and the economics. A career built on opening an IDE and typing for eight hours will get harder. At the same time, people with deep technical or scientific expertise gain, because boilerplate no longer stands in the way and asking the right questions is worth more than ever.</p>
+<p>For senior people he is least gentle. It is obvious, he says, who is and isn't using modern agentic practices hands-on:</p>
+<blockquote><span class="en">"I think we are in this minute that if you aren't doing it hands-on, your opinion about it is very likely to be completely wrong."</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=2806s">[00:46:46]</a></cite></blockquote>
+<p>He admits that takes humility, especially for people with fancy titles. His own answer is to go back to why he got into the field: to learn and to build, not to go to meetings and sound smart. The new tools strip away boilerplate, so every hands-on hour is worth more than it used to be.</p>
+
+<h3>4. Doing versus discussing: 75/25, and better underrated</h3>
+<p>Peterman brings up a two-by-two from Brooker's blog: doing versus discussing on one axis, the hobby versus the gear on the other. Pure doers are deeply expert but invisible; pure discussers look competent. Brooker admits he most enjoys working with people who are all doing, but they often miss the important problems. He runs at about 75/25 himself, and the great people around him range from 90/10 to 50/50. Better to be overrated or underrated? Underrated, he says, and borrows from sports and crafts:</p>
+<blockquote><span class="en">"As a sports person, you can't fool the world for very long."</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=3781s">[01:03:01]</a></cite></blockquote>
+<p>Writing serves the doing too. The most underrated job of a design doc, he says, is marking which decisions were carefully chosen and which were best guesses made with no data. Successors can change the arbitrary ones once they have better data, and should engage with the reasoning behind the careful ones first.</p>
+<blockquote><span class="en">"Being able to kind of understand the amount of thought that went into a decision is almost as important as understanding what that thought was."</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=3445s">[00:57:25]</a></cite></blockquote>
+
+<h2>Fact-check</h2>
+<div class="claim">
+<p class="said">Brooker: among the industry's most impactful postmortems, metastable failures have been an underlying cause in "probably a majority" of them. <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1686s">[00:28:06]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Huang et al. (OSDI 2022) studied 22 metastable failures across 11 organizations and found at least 4 of 15 major AWS outages in the past decade were caused by them, about a quarter. "At least" makes it a floor, but public data supports "common", not "a majority".</p>
+</div>
+<div class="claim">
+<p class="said">Brooker: in DSQL there is no way a reader can block writers, and no way a writer can block readers. <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1047s">[00:17:27]</a></p>
+<p class="verdict">Supported</p>
+<p>AWS's documentation confirms DSQL is lock-free, runs under snapshot isolation, and adjudicates conflicts at commit with optimistic concurrency control. The price: the losing transaction gets a 40001 error at commit and the application must retry; even SELECT … FOR UPDATE becomes a commit-time check.</p>
+</div>
+<div class="claim">
+<p class="said">Brooker: the Aurora leader constantly tells potential failover targets what to cache, so the cache is warm when failover happens. <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1563s">[00:26:03]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The documentation calls this cluster cache management, an Aurora PostgreSQL feature you enable by parameter, which syncs exactly one designated tier-0 reader of the same instance size. It is not default behavior and doesn't cover every failover target.</p>
+</div>
+
+<h2>Crossing over</h2>
+<div class="crossx"><ul>
+<li><b>Ecology · Scheffer's catastrophic shifts</b>: in a <a href="https://www.nature.com/articles/35098000">2001 review</a>, Marten Scheffer and colleagues describe shallow lakes flipping suddenly between clear and turbid stable states; once flipped, nutrient loading must drop well below the level that triggered the shift before the lake recovers. That is hysteresis. A cold cache has the same shape: removing the trigger is not enough, load must fall far below normal before the cache can refill. The difference: engineers can turn it off and on again, and a lake has no such switch.</li>
+<li><b>Sociology of organizations · Vaughan's normalization of deviance</b>: studying the Challenger disaster, Diane Vaughan described <a href="https://en.wikipedia.org/wiki/Normalization_of_deviance">normalization of deviance</a>: an anomaly that doesn't cause immediate harm slowly becomes normal. Brooker's operational heroics also turn the abnormal into routine, with one extra twist: it isn't merely tolerated, it feels glorious.</li>
+<li><b>Management · Argyris's double-loop learning</b>: Chris Argyris separated <a href="https://en.wikipedia.org/wiki/Double-loop_learning">single- and double-loop learning</a>: one corrects the action, the other questions the assumptions behind it. Brooker's layered whys are double-loop; turning recurring postmortems into new services adds yet another loop outside that.</li>
+<li><b>Buddhism · talking about food</b>: in the Shurangama Sutra, Ananda reproaches himself for much learning without practice, "like someone who talks about food and is never fed." That is Brooker's point about hands-on use. The difference: Brooker doesn't ask people to stop talking, he wants 75/25.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Marc Brooker estimates he has read three to four thousand postmortems and credits on-call and postmortems for most of his practical distributed-systems knowledge.</li>
+<li>Brooker argues rote on-call ticket work belongs to automation, while experts' time belongs to anomalies nobody has seen before.</li>
+<li>A good postmortem keeps asking why: the code bug, the testing gap, the wrong assumption, then team and organizational processes.</li>
+<li>When the same hard problem recurs across postmortems, promote it into a library or service; Aurora DSQL dropped pessimistic locking because of clients that open a transaction and vanish.</li>
+<li>Brooker says DSQL's multi-version storage overhead is usually under 10% for online workloads, because writes concentrate on a few rows.</li>
+<li>A major failure mode of postmortem culture is normalizing operational heroics, spending a team's ownership on an endless break-fix cycle.</li>
+<li>A cache gives a system full and empty modes, and an empty cache can lock the system into a metastable failure it cannot leave on its own.</li>
+<li>Brooker prefers teams avoid caches where possible, using complete caches, full local copies, or back ends that scale on their own instead.</li>
+<li>Brooker argues that with AI coding tools, people not using them hands-on mostly hold wrong opinions about them, so senior engineers must get back to building.</li>
+<li>Brooker suggests design docs mark which decisions were deliberate and which were arbitrary, much like Argyris's double-loop learning questions the premises behind a decision.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=u3GjIXP9N0s">AWS Distinguished Eng: Learning From 3000 Incidents And How Engineering Is Changing | Marc Brooker</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.usenix.org/conference/osdi22/presentation/huang-lexiang">Huang et al., Metastable Failures in the Wild (OSDI 2022)</a></span><span class="d">Basis for the first fact-check.</span></li>
+<li><span class="t"><a href="https://docs.aws.amazon.com/aurora-dsql/latest/userguide/working-with-concurrency-control.html">Aurora DSQL User Guide: Concurrency control</a></span><span class="d">Basis for the second fact-check.</span></li>
+<li><span class="t"><a href="https://docs.aws.amazon.com/AmazonRDS/latest/AuroraUserGuide/AuroraPostgreSQL.cluster-cache-mgmt.html">Aurora User Guide: Cluster cache management</a></span><span class="d">Basis for the third fact-check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-11-29</footer>
+</div>
+</body></html>
