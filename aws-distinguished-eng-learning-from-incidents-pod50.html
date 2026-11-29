@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>The Peterman Pod × Marc Brooker — 读过三千份事故复盘的人，劝你少用缓存</title>
 <style>
@@ -58,58 +59,50 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="langbar"><a href="aws-distinguished-eng-learning-from-incidents-pod50.en.html">English →</a></div>
 <header>
 <div class="kicker">The Peterman Pod · 2026</div>
-<h1>Marc Brooker：读过三千份事故复盘的人，为什么劝团队少用缓存</h1>
+<h1 data-tts="187307644771932d">Marc Brooker：读过三千份事故复盘的人，为什么劝团队少用缓存</h1>
 <p class="sub">Marc Brooker × Ryan Peterman ·《AWS Distinguished Eng: Learning From 3000 Incidents And How Engineering Is Changing》</p>
 </header>
-<div class="meta-card"><b>节目</b> The Peterman Pod · 2026-04-13 · <b>时长</b> 71 分钟 · <b>嘉宾</b> Marc Brooker · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=u3GjIXP9N0s">YouTube</a></div>
-
-<h2>那一段</h2>
+<div class="meta-card" data-tts="27f95644cef2db10"><b>节目</b> The Peterman Pod · 2026-04-13 · <b>时长</b> 71 分钟 · <b>嘉宾</b> Marc Brooker · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=u3GjIXP9N0s">YouTube</a></div>
+<h2 data-tts="2033d14dce124820">那一段</h2>
 <p>Marc Brooker 讲了一个关系型数据库最常见的出事方式，常见到几乎每个用过数据库的工程师都见过它的某种变体：</p>
 <blockquote><span class="en">"You have a client on a distributed system, starts a transaction, and then goes out to lunch for whatever reason."</span><span class="zh">分布式系统里有个客户端，开了一个事务，然后不知为什么就出去吃午饭了。</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=928s">[00:15:28]</a></cite></blockquote>
 <p>「出去吃饭」可能是一次垃圾回收停顿，可能是一段丢包的网络，也可能是连接整个断了。客户端人不在，手里的锁还在，后面所有想碰这几行数据的事务都只能排队等它。Brooker 说，传统关系型数据库对这种行为不端的客户端并不设防，这是建在数据库上的系统最常见的运维事故来源之一。</p>
 <p>这个故事有意思的地方不在故障本身，而在他接下来说的话。AWS 设计新数据库 Aurora DSQL 时，团队专门翻了一遍和关系型数据库有关的事故复盘，有自家的，也有客户的，然后问：能不能设计一个数据库，让用户根本掉不进这一类坑？DSQL 最后干脆不加悲观锁。一份份复盘读下来，最后长成了一个产品的架构，这条路径就是这一期的骨架。</p>
-
-<h2>谁在聊，和那一年</h2>
+<h2 data-tts="9080eac68abacef6">谁在聊，和那一年</h2>
 <p>Brooker 是 AWS 的杰出工程师（Distinguished Engineer），在 AWS 待了近二十年，从 EC2、EBS 的早期团队做起，2020 年在 Lambda 团队听客户抱怨「无服务器很好，可关系数据还是一副要守着服务器的样子」，于是转去 Aurora，做了 Aurora Serverless，又做了 DSQL。他说为了准备一次内部演讲，他估算过自己这些年读过的业界事故报告和亚马逊内部复盘，大约在三千到四千份之间。他也写一个很受工程师欢迎的<a href="https://brooker.co.za/blog/">技术博客</a>，主持人的好几个问题都是从那里挖出来的。</p>
 <p>主持人 Ryan Peterman 出身 Meta，这档节目惯常追问晋升、成长和后悔。这一期他问得比平时更技术，Brooker 中途还提到了本站写过的 <a href="turing-award-winner-thinking-clearly-paxos-pod27.html">Lamport 那一期</a>。节目在 2026 年 4 月上线，正是 AI 编程工具把「写代码」这件事变得越来越便宜的时候，所以后半程几乎都在谈：代码像水一样流出来之后，工程师的活还剩什么。</p>
-
-<h2>术语表 · Glossary</h2>
+<h2 data-tts="44fd575b8f2e8da6">术语表 · Glossary</h2>
 <div class="glossary"><ul>
 <li><b>COE</b>：Correction of Error，亚马逊对事故复盘（postmortem）的叫法。</li>
 <li><b>亚稳态故障（metastable failure）</b>：系统被某个触发事件推进一个「坏」状态之后，即使触发事件消失，它也会靠自身的反馈留在那里，不会自己恢复。这个名字来自 <a href="https://sigops.org/s/conferences/hotos/2021/papers/hotos21-s11-bronson.pdf">Bronson 等人 2021 年的论文</a>。</li>
 <li><b>Aurora DSQL</b>：AWS 2024 年底发布预览的分布式 SQL 数据库，兼容 PostgreSQL。按 Brooker 的说法，它把 S3 这样的存储当作持久层，自己只管延迟和查询接口。</li>
 </ul></div>
-
-<h2>这期聊透</h2>
-<h3>一、事故复盘是一台学习机器</h3>
+<h2 data-tts="934e9e8b4324cc4c">这期聊透</h2>
+<h3 data-tts="fa004fb12ebb690e">一、事故复盘是一台学习机器</h3>
 <p>很多资深工程师会想办法把自己从值班表上谈下来，Brooker 却值了很多年班。他的理由很直接：他关于分布式系统的实践知识，大部分来自值班和读复盘。学校教得出好的算法和编程功底，教不出「系统真正跑起来是什么样、客户会怎样出乎意料地用它」。他也承认值班里有大量重复关单的体力活，那部分应该交给自动化，专家的时间要留给那些「没人见过」的异常。</p>
 <p>好的复盘要一层一层往下问。代码有 bug，修掉，但不能停在这里：测试为什么没抓到？我们为什么会对系统行为有那个假设？再往下是团队和组织的流程。如果好几份复盘里反复出现同一个难题，就该把它升级成一个库、一个服务，或者一个共同的实践。DSQL 那个「吃午饭的客户端」就是这条外循环的产物。DSQL 用多版本并发控制（MVCC）保存每一行的历史版本，读旧版本不挡写；写入先在本地缓着，到提交时才做一次乐观检查。Peterman 追问保存旧版本的代价有多大，Brooker 说比想象的小：在线业务的写入往往集中在少数几行，大部分数据根本不变，存储开销一般不超过 10%。「读不挡写」这句话，下文「说法核查」里会拿文档对一对。</p>
 <p>那为什么有的团队复盘文化就是起不来？Brooker 给了两种失败模式。一种是不够关心结果本身。另一种更难改，他叫它「把运维英雄主义当成常态」：值班的人通宵不睡、一周被呼一百次也毫无怨言，从里面看，这像是责任心极强的好文化。</p>
 <blockquote><span class="en">"We're just doing this fantastically expensive investment of taking all of these people and their strong ownership and their expertise and spending them just on this break-fix cycle."</span><span class="zh">我们其实是在做一笔极其昂贵的投资：把这些人、他们的责任心和专业能力，全都花在「坏了就修」的循环里。</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1316s">[00:21:56]</a></cite></blockquote>
 <p>他还认为 AWS 每周三上午那场全公司范围的复盘会议，是 AWS 成功「近乎因果性」的原因之一，因为它逼着领导层和最好的工程师把时间花在弄懂系统为什么这样运行上。这是他的判断，节目里没有拿出可以检验的证据。</p>
-
-<h3>二、缓存的两副面孔</h3>
+<h3 data-tts="00b339b98e0065ec">二、缓存的两副面孔</h3>
 <p>Peterman 说，系统设计面试里几乎每个人都会说「加个缓存」。Brooker 先肯定缓存背后的想法是对的，它利用的是时间和空间的局部性。问题在于，缓存让系统有了两种状态：</p>
 <blockquote><span class="en">"In the first mode, the system is fast and happy and healthy. In the second mode, the system is slow, often down, because now the back end doesn't scale to deal with all of this under-cache traffic."</span><span class="zh">第一种状态下，系统又快又健康。第二种状态下，系统很慢，常常直接挂掉，因为后端根本扛不住这些本该被缓存挡住的流量。</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1508s">[00:25:08]</a></cite></blockquote>
 <p>更糟的是，第二种状态往往是稳定的。缓存空了，流量全砸到数据库上，数据库的争用或者打满的网络让缓存连回填都做不到，系统靠自己回不来，常常只能「关掉再打开」。这就是亚稳态故障。</p>
 <p>他的对策是消掉这种双模态。DSQL 的存储层本质上也是缓存，但它是完整的缓存，存着每一行数据，不存在「空了怎么办」的问题；Aurora 则让主节点提前替故障转移目标把缓存预热好。对日常的团队，他的建议是：数据变化慢，就整份拉到本机内存里用；需要快速访问，就用一个本身可扩展的后端，逼数据库厂商把性能做上去，而不是在前面垫一层缓存。</p>
 <blockquote><span class="en">"In general, I prefer to see the teams around me avoiding caching where possible."</span><span class="zh">总的来说，我更希望看到身边的团队能不用缓存就不用。</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1633s">[00:27:13]</a></cite></blockquote>
 <p>他特意说这不是一条铁律。Peterman 问这种故障多常见，他的回答是两面的：一个系统可能好几年都碰不上一次，但如果去看业界最大、最有影响的那批事故，它出现得相当频繁，而且这类事故规模更大、恢复更久、更难修。</p>
-
-<h3>三、代码像水一样流的时候</h3>
+<h3 data-tts="d1103129146a181c">三、代码像水一样流的时候</h3>
 <p>谈到 AI，Brooker 的起点是乐观的：软件六十年来一直是供给受限的，需求几乎没有上限，现在是造软件的经济学在快速改变。他把未来的软件业分成三层。一层是手艺，像用手锯做榫卯，经济上不再要紧，但人们会因为喜欢而继续做；一层是用「老办法」运转的大片存量，会越来越窄、越来越专，但依然能撑起好的职业，就像数字电路成为主流之后，模拟电路照样在射频和电力系统里进步；最后是主流，会用智能体开发、规格驱动开发这些新办法，以旧方法无法想象的速度和成本造软件。</p>
 <p>对刚入行的人，他说「找到值得解决的问题」这件以前算资深工程师的活，会越来越早地落到新人身上，要懂客户、懂业务、懂经济。只想打开 IDE 连敲八小时的职业路径会越来越难走。同时，在某个技术或科学领域钻得很深的人机会反而更大，因为样板代码不再挡路，会问对问题变得前所未有地值钱。</p>
 <p>对资深的人，他的话最不客气。他说现在一眼就能分出谁在亲手用新的智能体工具：</p>
 <blockquote><span class="en">"I think we are in this minute that if you aren't doing it hands-on, your opinion about it is very likely to be completely wrong."</span><span class="zh">我觉得眼下就是这样一个时刻：如果你没有亲手在用，你对它的看法很可能完全是错的。</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=2806s">[00:46:46]</a></cite></blockquote>
 <p>他承认这需要谦逊，对头衔漂亮的人尤其难。他自己的答案是回到入行的初衷：他进这一行，是因为喜欢学习、喜欢造东西，而不是为了去开会、显得聪明；新工具省掉了大量样板活，亲手做事的每一小时都比从前更值。</p>
-
-<h3>四、做与说：七三开，宁可被低估</h3>
+<h3 data-tts="a4253a1c4bf3893e">四、做与说：七三开，宁可被低估</h3>
 <p>Peterman 引了 Brooker 博客里的一张二乘二矩阵：一条轴是「做」还是「谈」，另一条轴是爱好本身还是装备。只做不说的人专业深厚但没人看见，只说不做的人显得很懂。Brooker 坦白，他最享受和百分之百埋头做事的人共事，但这些人往往找不到最重要的问题；他自己大约是七十五比二十五，身边优秀的人从九比一到一半一半都有。Peterman 问，被高估和被低估哪个好？Brooker 选了后者，理由来自体育和手艺：</p>
 <blockquote><span class="en">"As a sports person, you can't fool the world for very long."</span><span class="zh">搞体育的人，没法长时间糊弄世界。</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=3781s">[01:03:01]</a></cite></blockquote>
 <p>写作在他那里也服务于「做」。他说设计文档最被低估的用处，是标清楚哪些决定深思熟虑过，哪些只是当时没数据、随手定的。后来的人看到随手定的，可以拿着新数据大胆改；看到深思熟虑的，就该先弄懂当初的理由。</p>
 <blockquote><span class="en">"Being able to kind of understand the amount of thought that went into a decision is almost as important as understanding what that thought was."</span><span class="zh">知道一个决定背后花了多少思考，几乎和知道那思考是什么一样重要。</span><cite>— Marc Brooker · <a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=3445s">[00:57:25]</a></cite></blockquote>
-
-<h2>说法核查</h2>
+<h2 data-tts="4d1fa8d3dc2461c1">说法核查</h2>
 <div class="claim">
 <p class="said">Brooker：在业界影响最大的那批事故里，亚稳态故障「可能是多数」事故的底层原因。<a class="ts" href="https://www.youtube.com/watch?v=u3GjIXP9N0s&amp;t=1686s">[00:28:06]</a></p>
 <p class="verdict">有据，但说宽了</p>
@@ -125,16 +118,14 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p class="verdict">有据，但说宽了</p>
 <p>文档里这叫集群缓存管理（cluster cache management），是 Aurora PostgreSQL 的功能，要手动打开参数，并且只同步一个规格相同、优先级为 0 的指定副本。它不是默认行为，也不覆盖所有故障转移目标。</p>
 </div>
-
-<h2>越界 · 跨学科的联想</h2>
+<h2 data-tts="3e7933642d3252b8">越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
 <li><b>生态学 · Scheffer 的灾变性转换</b>：Marten Scheffer 等人在 <a href="https://www.nature.com/articles/35098000">2001 年的综述</a>里描述，浅水湖泊可以在清澈和浑浊两个稳定状态之间突然翻转，而且翻过去之后，要把营养负荷降到比当初触发翻转时低得多的水平，湖才回得来，这叫滞后（hysteresis）。冷缓存和它是同一个结构：系统翻进坏状态后，撤掉触发事件不够，得把负载压到远低于平常才能回填。不像的地方在于，工程师可以「关掉再打开」，一片湖没有这个按钮。</li>
 <li><b>组织社会学 · Vaughan 的偏差正常化</b>：Diane Vaughan 研究挑战者号时提出<a href="https://en.wikipedia.org/wiki/Normalization_of_deviance">偏差正常化</a>：异常只要没立刻出事，就会慢慢被当成正常。Brooker 说的英雄主义也是把异常变成日常，只是多了一层：它不仅被容忍，还让人觉得光荣。</li>
 <li><b>管理学 · Argyris 的双环学习</b>：Chris Argyris 区分<a href="https://en.wikipedia.org/wiki/Double-loop_learning">单环和双环学习</a>：单环只纠正行动，双环追问决定行动的前提。Brooker 的「多层追问」正是双环；把复盘升级成新服务，则是再往外绕了一圈。</li>
 <li><b>佛学 · 说食不饱</b>：《楞严经》里阿难自责多闻而不修，说「如人说食，终不能饱」。这和「没亲手用过，看法多半是错的」同一个意思。不同的是，Brooker 并不要人只修不说，他要的是七三开。</li>
 </ul></div>
-
-<h2>十条要点</h2>
+<h2 data-tts="f36a587ad3779c10">十条要点</h2>
 <ol class="takeaways">
 <li>Marc Brooker 估算自己读过三千到四千份事故复盘，认为分布式系统的实践知识主要来自值班和复盘。</li>
 <li>Brooker 认为值班里重复关单的工作该交给自动化，专家的时间应留给从未见过的异常。</li>
@@ -147,8 +138,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li>Brooker 认为在 AI 编程工具面前，没亲手用过的人对这些工具的看法多半是错的，资深者更要回到一线。</li>
 <li>Brooker 建议设计文档标明哪些决定深思熟虑、哪些是随手定的，这和 Argyris 的双环学习一样，都在追问决定背后的前提。</li>
 </ol>
-
-<h2>出处</h2>
+<h2 data-tts="a1ef810c5ccc0510">出处</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=u3GjIXP9N0s">AWS Distinguished Eng: Learning From 3000 Incidents And How Engineering Is Changing | Marc Brooker</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
 <li><span class="t"><a href="https://www.usenix.org/conference/osdi22/presentation/huang-lexiang">Huang et al., Metastable Failures in the Wild（OSDI 2022）</a></span><span class="d">第一条核查的依据。</span></li>
