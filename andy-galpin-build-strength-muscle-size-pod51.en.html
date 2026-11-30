@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Huberman Lab × Andy Galpin — The Exercise Doesn't Decide the Result</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="andy-galpin-build-strength-muscle-size-pod51.html">中文 →</a></div>
+<header>
+<div class="kicker">Huberman Lab · 2022</div>
+<h1>Andy Galpin: the exercise you pick doesn't decide what you build, the way you run it does</h1>
+<p class="sub">Andy Galpin × Andrew Huberman · "Dr. Andy Galpin: How to Build Strength, Muscle Size &amp; Endurance"</p>
+</header>
+<div class="meta-card"><b>Show</b> Huberman Lab · 2022-03-28 · <b>Length</b> 211 min · <b>Guest</b> Andy Galpin · <b>Host</b> Andrew Huberman · <b>Video</b> <a href="https://www.youtube.com/watch?v=IAnhFUUCq6c">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>About forty minutes in, Huberman tells a story from high school <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=2609s">[00:43:29]</a>. He paid for a phone consultation with Mike Mentzer, the bodybuilder of the 1970s and '80s. They became friends and talked training on the phone so often that his mother kept asking why a grown man was calling the house. Mentzer told him to train once every five to seven days, with very few sets at very high intensity. Within twelve months he put on something like 40 pounds of muscle.</p>
+<p>Then it stopped working, and he spent years hunting for whatever would work that well again. He supplies the answer himself:</p>
+<blockquote><span class="en">You eventually realize that it was because you were untrained.</span><cite>— Andrew Huberman · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=2700s">[00:45:00]</a></cite></blockquote>
+<p>That small story is the whole episode in miniature. Galpin had just said that untrained people improve at everything; in his lab, thirty minutes of cycling was enough to make novices measurably stronger and bigger. The real problem starts in year two, when the easy gains are gone and you need to know what you are actually training.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Andy Galpin is a full professor of kinesiology at Cal State Fullerton whose research goes down to the single muscle fiber: take a biopsy, pull out a fiber, tie it to a force transducer and watch how it contracts. He also consults for pro fighters, baseball pitchers and golfers. He calls himself "a muscle guy" and gives nerves credit only grudgingly.</p>
+<p>Andrew Huberman is a Stanford neurobiologist whose show turns every topic into a protocol, ideally one that works "for 75% of people 75% of the time." This episode follows the pattern: he keeps asking for sets, reps and days per week, and Galpin keeps pulling back to principles before handing over the numbers.</p>
+<p>This was Galpin's first appearance, recorded in March 2022. Huberman opens by saying they share many friends but had never sat down together, and that Galpin is one of the three or four exercise scientists whose advice has changed his own training. A year later the two recorded a six-part series, two episodes of which are on this site's list. This conversation is its foundation.</p>
+
+<h2>The episode, unpacked</h2>
+<h3>The exercise is a shell; sets, reps and rest decide the outcome</h3>
+<p>Galpin opens by sorting the adaptations exercise can produce into nine: skill, speed, power, strength, hypertrophy (muscle growth), muscular endurance, and three flavors of whole-body endurance. Fat loss is not on the list; it is a by-product. Then comes his first "law":</p>
+<blockquote><span class="en">The exercise selection itself is important but it does not determine the outcome adaptation.</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=1016s">[00:16:56]</a></cite></blockquote>
+<p>A heavy bench press for sets of five builds strength; a light one for many reps mostly builds muscular endurance. What decides the result is a handful of dials: load as a percentage of your one-rep max (1RM), sets and reps, rest between sets, and weekly frequency.</p>
+<p>Strength and hypertrophy sit at opposite ends of those dials. Strength is driven by <strong>intensity</strong>: above 85% of 1RM, five reps or fewer, two to four minutes of rest. The reasoning comes from Henneman's size principle: the nervous system recruits small, slow motor units first and only calls in the largest, fastest fibers when the force demand is high. Those fast fibers are exactly the ones we lose first with age. Heavy strength work does little damage, so it can be done often:</p>
+<blockquote><span class="en">You can train every single day the same exact muscle if speed or power or strength are the primary training tools.</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=2782s">[00:46:22]</a></cite></blockquote>
+<p>Hypertrophy is driven by <strong>volume</strong>. Anywhere from five to thirty reps per set works about equally well, provided each set is taken close to failure; aim for at least ten hard sets per muscle per week, fifteen to twenty if you are trained, and leave 48 to 72 hours between sessions for the same muscle so protein synthesis can finish. His verdict:</p>
+<blockquote><span class="en">The programming is idiot proof. The work is hard, though.</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=3631s">[01:00:31]</a></cite></blockquote>
+<p>The two can be pulled apart. Weightlifting and powerlifting have weight classes, so body size is capped, yet records keep falling. Galpin also uses his own back as evidence that the exercise doesn't decide the result: as a college football player he did endless pull-ups and rows for a decade without his lats growing, because his biceps did the work. Only when he learned to squeeze his shoulder blades first and then drive the elbows did his back actually get trained.</p>
+
+<h3>The interference effect: a story where mechanism and data agreed, and it was still wrong</h3>
+<p>The best stretch of the episode is Galpin describing how he changed his mind. In 1980 Robert Hickson, a strength guy working in John Holloszy's endurance lab, was talked into running with the group and, as the story goes, watched his lifts go down. His experiment found that people doing both strength and endurance training improved aerobic capacity as much as the endurance-only group but gained clearly less strength than the strength-only group. That is the "interference effect."</p>
+<p>From the 1990s on came a molecular story to match: mTOR, the pathway that drives muscle growth, is suppressed via TSC2 by AMPK, which endurance work activates. Outcome and mechanism lined up perfectly, and for years Galpin told students not to mix the two. Then:</p>
+<blockquote><span class="en">It was still wrong though. It just took more science.</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=6530s">[01:48:50]</a></cite></blockquote>
+<p>His current view is that interference is real but matters only when several conditions stack up: the cardio is impact-heavy like running, the volume is high, the goal is maximal muscle growth, and calories are short. A twenty-minute conversational jog does almost nothing to your gains.</p>
+<p>He applies the same skepticism to other people's mechanism stories. A paper showing growth hormone up 300% after a hot bath does not mean 300% more muscle; an mTOR rise of 38% reads to him as "it didn't work," and he wants something like tenfold before calling it physiologically relevant. Ice is the same. He loves cold water, yet says plainly that an ice bath right after lifting blunts hypertrophy. He frames it as a bigger question: are you after <strong>adaptation</strong> or <strong>recovery and performance</strong> right now? The first needs the stress signal left intact; a pitcher mid-season wants the second and can afford to give up some adaptation.</p>
+
+<h3>Push people until they break, and see where</h3>
+<p>On endurance, Galpin demotes Huberman's usual "150 to 180 minutes of Zone 2 a week." A pace at which you can chat, he says, isn't exercise at all, just the baseline movement every human needs. What he wants each week is two anchors. Once a week, get near maximum heart rate, ideally four to eight bouts of twenty to ninety seconds. And some sustained hard efforts of two to six minutes, like 800-meter repeats, with equal rest.</p>
+<p>Why touch the ceiling? He explains with a VO2max test. Two people can last the same number of minutes and post the same number but fail in different places: one runs out of breath, the other's legs give out. The fighters he works with mostly fail in the legs; endurance athletes mostly hit their cardiovascular limit. The same plan won't work for both:</p>
+<blockquote><span class="en">So the training protocol is based on that point of failure.</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=7197s">[01:59:57]</a></cite></blockquote>
+<p>It is the same idea as the first thread: adaptation happens at the link that gets pushed to its limit. Along the way he argues that lactate isn't the cause of fatigue but actually helps buffer acid; what makes you stop is the muscle growing more acidic. That is his case for baking soda.</p>
+
+<h2>Claim check</h2>
+<div class="claim">
+<p class="said">Galpin says going straight into an ice bath after training means "probably 10% attenuation of growth, I don't know, maybe more." <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=9524s">[02:38:44]</a></p>
+<p class="verdict">Supported</p>
+<p>The direction is right, and he hedged the size. In Roberts et al. (2015), 21 men trained for 12 weeks; the group that sat in cold water for 10 minutes after each session gained 103 g of muscle versus 309 g with active recovery. A 2024 meta-analysis of 8 studies also found blunting, while noting the studies were of modest quality.</p>
+</div>
+<div class="claim">
+<p class="said">The interference effect is "sort of real but it's probably greatly overblown," and running interferes more than cycling. <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=6449s">[01:47:29]</a></p>
+<p class="verdict">Supported</p>
+<p>Schumann et al. (2022) pooled 43 studies: adding cardio had essentially no effect on muscle size or maximal strength, with only a small hit to explosive strength, larger in same-session training. Running versus cycling made no difference in that analysis, so that part of his claim isn't backed by it.</p>
+</div>
+<div class="claim">
+<p class="said">Sodium bicarbonate is a broadly effective supplement; the two settle on half a teaspoon as a starting dose, taken as little as twenty minutes before. <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=11708s">[03:15:08]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The ISSN's 2021 position stand backs the effect, but puts the minimum effective dose at 0.2 g per kg of body weight, taken 60 to 180 minutes ahead. Half a teaspoon is about 2.3 g, less than a sixth of that minimum for a 75 kg person.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · load testing for the bottleneck</b>: Galpin reads a VO2max test the way you read a load test. Ramp the load; what matters is not the minute the system falls over but which resource saturates first: CPU, disk or network, or in a body, lungs or legs. Two services with the same throughput but different bottlenecks need completely different scaling plans. The difference is that servers don't get stronger from being overloaded. Bodies do, and precisely at the link that broke.</li>
+<li><b>Medicine · the Cardiac Arrhythmia Suppression Trial</b>: in the 1980s, antiarrhythmic drugs suppressed extra heartbeats beautifully, with a clear mechanism, yet the <a href="https://pubmed.ncbi.nlm.nih.gov/2473403/">1989 randomized trial</a> found more deaths on the drugs. The interference story is far less dramatic, but it has the same shape: mechanism and surrogate marker agree, and the real outcome still has to be measured on its own.</li>
+<li><b>Management · Goldratt's theory of constraints</b>: discussing recovery, Galpin says to take your foot off the brake before pressing the accelerator, removing the two or three things holding you back. Goldratt's <em>The Goal</em> makes the same point: output is set by the tightest bottleneck, and pushing elsewhere is waste.</li>
+<li><b>Machine learning · training versus serving</b>: "adaptation or performance" maps onto training versus inference. In training you want error and gradients; in production you want stable output and frozen weights. Train forever and nothing ships; serve forever and nothing improves. Periodization is the schedule that switches between them.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Huberman gained about 40 pounds of muscle in a year on Mike Mentzer's program in high school, and later admitted it was mostly because he was untrained.</li>
+<li>Andy Galpin says untrained people improve with almost anything; training choices start to matter after the first year.</li>
+<li>Galpin sorts exercise adaptations into nine categories, and fat loss is not one of them, only a by-product.</li>
+<li>Galpin's first law: the exercise you choose doesn't determine the adaptation; load, reps, sets and rest do.</li>
+<li>Strength is driven by intensity: above 85% of 1RM, five reps or fewer, two to four minutes of rest, and the same muscle can be trained daily.</li>
+<li>Hypertrophy is driven by volume: five to thirty reps per set all work if taken near failure, with at least ten hard sets per muscle per week.</li>
+<li>The interference effect traces to Hickson's 1980 experiment and later an mTOR–AMPK mechanism, but Galpin now thinks it is greatly overblown.</li>
+<li>Galpin warns that a molecular marker rising by some percentage does not mean muscle grows by that percentage.</li>
+<li>Galpin separates phases of adaptation, which need the stress signal intact, from phases of recovery and performance, which can sacrifice some adaptation.</li>
+<li>Galpin's endurance plan touches near-maximum heart rate at least once a week and adjusts training to whether a person fails first in the lungs or the legs.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=IAnhFUUCq6c">Dr. Andy Galpin: How to Build Strength, Muscle Size &amp; Endurance</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4594298/">Roberts et al. 2015, J Physiol; Piñero et al. 2024, Eur J Sport Sci</a></span><span class="d">Basis for the cold-water check; the latter is at <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11235606/">PMC11235606</a>.</span></li>
+<li><span class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/34757594/">Schumann et al. 2022, Sports Medicine</a></span><span class="d">Basis for the interference check.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8427947/">ISSN position stand: sodium bicarbonate and exercise performance (2021)</a></span><span class="d">Basis for the baking-soda dose check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads unpacked · written 2026-11-30</footer>
+</div>
+</body></html>

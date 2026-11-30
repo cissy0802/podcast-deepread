@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Huberman Lab × Andy Galpin — 动作不决定结果，执行才决定</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="andy-galpin-build-strength-muscle-size-pod51.en.html">English →</a></div>
+<header>
+<div class="kicker">Huberman Lab · 2022</div>
+<h1>Andy Galpin：练什么动作不决定你练出什么，怎么练才决定</h1>
+<p class="sub">Andy Galpin × Andrew Huberman ·《Dr. Andy Galpin: How to Build Strength, Muscle Size &amp; Endurance》</p>
+</header>
+<div class="meta-card"><b>节目</b> Huberman Lab · 2022-03-28 · <b>时长</b> 211 分钟 · <b>嘉宾</b> Andy Galpin · <b>主持</b> Andrew Huberman · <b>原片</b> <a href="https://www.youtube.com/watch?v=IAnhFUUCq6c">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>节目进行到四十多分钟，Huberman 讲起自己高中时的一段往事 <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=2609s">[00:43:29]</a>。他花钱买了一次电话咨询，对面是七八十年代的健美名人 Mike Mentzer。两人后来成了朋友，常在电话里聊训练，聊得他母亲直犯嘀咕：怎么老有个成年男人往家里打电话？Mentzer 劝他五到七天才练一次，每次组数极少、强度极高。结果在十二个月里，他长了大约 40 磅肌肉。</p>
+<p>后来这套方法不灵了，他开始到处找能再现那种效果的办法。讲到这里，他自己说出了答案：</p>
+<blockquote><span class="en">You eventually realize that it was because you were untrained.</span><span class="zh">最后你才明白，那是因为你当时根本没练过。</span><cite>— Andrew Huberman · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=2700s">[00:45:00]</a></cite></blockquote>
+<p>这个小故事几乎是整期节目的缩影。Galpin 前面刚说过，没练过的人做什么都会进步，他的实验室里光让人骑车三十分钟，力量和肌肉都能明显长。真正的难题是第二年：方法开始失效之后，你得知道自己到底在练什么。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Andy Galpin 是加州州立大学富勒顿分校（Cal State Fullerton）运动学系的正教授，研究做到单根肌纤维：从人腿上取一小块活检，在显微镜下看纤维的类型和收缩特性。他同时给职业格斗选手、棒球投手和高尔夫球手做体能顾问。节目里他自称「肌肉派」，每次夸神经都要先嘟囔一句不情愿。</p>
+<p>Andrew Huberman 是斯坦福的神经生物学家，他的节目习惯把每个话题落到一套能照做的「方案」上，口头禅是「对 75% 的人、75% 的时候管用」。这期也一样：他不停追问组数、次数和每周几次，Galpin 则不停往回拉，先讲原理，再给数字。</p>
+<p>这是 Galpin 第一次上这个节目，2022 年 3 月录的。节目开头 Huberman 说，两人有不少共同的朋友，却是第一次面对面坐下来；他还说自己信得过的运动生理学者只有三四位，Galpin 是其中之一，他照着改过自己的训练。一年后，两人又录了一个六集的系列，本站清单里也排了其中两集。这一期是那个系列的地基。</p>
+
+<h2>这期聊透</h2>
+<h3>动作只是外壳，组数、次数和休息才决定你练出什么</h3>
+<p>Galpin 一开口就把运动能带来的适应分成九类：技术、速度、爆发力、力量、肌肥大（hypertrophy，也就是肌肉变大）、肌耐力，再加上三种时长不同的心肺耐力。他特意说明，减脂不在其中，它只是副产品。接着他抛出自己的第一条「定律」：</p>
+<blockquote><span class="en">The exercise selection itself is important but it does not determine the outcome adaptation.</span><span class="zh">选什么动作当然重要，但它不决定你最后得到哪种适应。</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=1016s">[00:16:56]</a></cite></blockquote>
+<p>同样是卧推，做五次一组的大重量，练出来的是力量；做轻重量多次数，练出来的主要是肌耐力。决定结果的是几个可以调的旋钮：重量占你单次最大重量（1RM）的百分比、组数次数、组间休息和每周频率。</p>
+<p>力量和肌肥大正好落在旋钮的两头。力量靠的是<strong>强度</strong>：重量在 1RM 的 85% 以上，每组五次以下，组间休息两到四分钟。理由来自神经科学里的「大小原则」（size principle）：神经系统总是先调动小的、慢的运动单位，只有负荷够大，那些最大、最快的纤维才会被叫上场。而这些快肌纤维恰恰是人变老时最先丢的。力量训练几乎不造成损伤，所以可以练得很勤：</p>
+<blockquote><span class="en">You can train every single day the same exact muscle if speed or power or strength are the primary training tools.</span><span class="zh">如果练的是速度、爆发力或力量，同一块肌肉每天都可以练。</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=2782s">[00:46:22]</a></cite></blockquote>
+<p>肌肥大则靠<strong>总量</strong>。每组五到三十次，效果差不多，前提是每组都接近力竭；每块肌肉每周至少十组，练过的人要到十五到二十组；同一块肌肉两次训练之间最好隔四十八到七十二小时，让蛋白质合成走完。他的评价是：</p>
+<blockquote><span class="en">The programming is idiot proof. The work is hard, though.</span><span class="zh">计划傻瓜都能排，难的是真去做。</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=3631s">[01:00:31]</a></cite></blockquote>
+<p>力量和肌肉体积也可以分开来练。举重和力量举都分体重级别，体重有上限，世界纪录却还在被刷新，这就是证据。他还用自己的故事说明「动作不决定结果」：大学打橄榄球时，他做了无数引体和划船，背阔肌却十年没长，因为每次都是二头肌在替它干活。直到他学会先夹肩胛骨、再抬肘，背才真正被练到。</p>
+
+<h3>干扰效应：一个机制和数据都对上的故事，后来被推翻了</h3>
+<p>这一期最有意思的一段，是 Galpin 讲自己怎么改变了看法。1980 年，Robert Hickson 在 John Holloszy 的实验室里做了一个实验。Hickson 是练力量的，实验室里的人都跑步，传说他被拉去一起跑，结果举的重量越来越轻。实验结果是：力量加耐力同时练，摄氧能力的提高和只练耐力的人一样，但力量的增长明显低于只练力量的人。这就是「干扰效应」（interference effect）。</p>
+<p>九十年代以后，分子机制也找到了：促进肌肉生长的信号通路 mTOR，会被耐力训练激活的 AMPK 经由 TSC2 抑制。现象和机制严丝合缝，Galpin 自己也多年告诫学生别把两种训练放在一起。然后他说：</p>
+<blockquote><span class="en">It was still wrong though. It just took more science.</span><span class="zh">可它还是错了。只是要等更多研究出来才看得清。</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=6530s">[01:48:50]</a></cite></blockquote>
+<p>他现在的结论是，干扰效应确实存在，但只在几个条件同时满足时才要紧：有氧以跑步这类落地冲击大的项目为主、量很大、目标是把肌肉练到极致、而且热量吃不够。二十分钟能边跑边聊的慢跑，几乎不会妨碍增肌。</p>
+<p>同样的谨慎，他也用在别人的机制故事上。论文里说热水浴让生长激素升了 300%，不等于肌肉会多长 300%；在他看来，mTOR 升 38% 基本等于没效果，要升十倍他才觉得有生理意义。冰浴也是一样。他自己很喜欢冷水，却明确说举铁后立刻泡冰水会削弱增肌。他把这个问题归结为一个更大的区分：你此刻是在追求<strong>适应</strong>，还是在追求<strong>恢复和发挥</strong>？前者需要压力，不能把信号压掉；赛季中的投手要的是后者，削弱一点适应也无所谓。</p>
+
+<h3>把人练到崩，看在哪里崩</h3>
+<p>讲到耐力，Galpin 把 Huberman 推荐的「每周 150 到 180 分钟二区有氧」降了级：能边走边聊的强度，他根本不算锻炼，只算人本来就该有的日常活动。他要的一周有两个节点。一是每周一次把心率推到接近最大值，一次课里做四到八轮，每轮二十秒到九十秒都行。二是两到六分钟的硬撑，比如 800 米重复跑，休息和用力一样长。</p>
+<p>为什么一定要摸到顶？他用最大摄氧量测试解释。两个人跑到同一分钟、测出同一个数值，崩掉的地方可能完全不同：一个是胸口喘不上气，一个是腿先烧穿了。他带过的格斗选手多半是腿先崩，耐力运动员则多半是心肺先到顶。同一套训练对这两个人效果不一样，所以训练要反着来：</p>
+<blockquote><span class="en">So the training protocol is based on that point of failure.</span><span class="zh">所以训练方案要看你在哪里崩。</span><cite>— Andy Galpin · <a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=7197s">[01:59:57]</a></cite></blockquote>
+<p>这和第一条主线是同一个道理：适应只发生在被逼到极限的那个环节上。顺着这条线，他还讲了乳酸。他说乳酸不是疲劳的元凶，反而在帮你缓冲酸；真正让人停下来的是肌肉里越来越酸。这也是他推荐小苏打的理由。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Galpin 说，练完立刻泡冰水，增肌「probably 10% attenuation of growth, I don't know, maybe more」。<a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=9524s">[02:38:44]</a></p>
+<p class="verdict">有据</p>
+<p>方向是对的，他也给自己留了余地。Roberts 2015 年让 21 名男性练了 12 周，每次练完泡 10 分钟冷水的一组，肌肉量只长了 103 克，主动恢复组长了 309 克。2024 年汇总 8 项研究的 meta 分析也看到削弱，但作者提醒研究质量一般。</p>
+</div>
+<div class="claim">
+<p class="said">干扰效应「sort of real but it's probably greatly overblown」，跑步比骑车干扰更大。<a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=6449s">[01:47:29]</a></p>
+<p class="verdict">有据</p>
+<p>Schumann 等 2022 年汇总 43 项研究：同时练有氧，对肌肉大小和最大力量几乎没影响，只有爆发力小幅受损，同一节课里练时更明显。按跑步和骑车分组比较，结果也没有差别，「跑步干扰更大」这一点没有得到这份汇总的支持。</p>
+</div>
+<div class="claim">
+<p class="said">小苏打是普遍有效的补剂；两人商量的起步量是半茶匙，最快二十分钟前喝。<a class="ts" href="https://www.youtube.com/watch?v=IAnhFUUCq6c&amp;t=11708s">[03:15:08]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>国际运动营养学会 2021 年的立场声明说有效，但最低有效剂量是每公斤体重 0.2 克，提前 60 到 180 分钟。半茶匙约 2.3 克，对 75 公斤的人来说，还不到最低有效剂量的六分之一。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>分布式系统 · 压测找瓶颈</b>：Galpin 看最大摄氧量测试的方式，就是做压测的方式。把负载一路加上去，重要的不是系统在第几分钟倒下，而是哪个资源先饱和：CPU、磁盘还是网络，对应到人身上就是心肺还是腿。两个吞吐量一样的服务，瓶颈不同，扩容方案就该完全不同。不像的地方在于，服务器不会因为被压过而变强，人体会，而且恰恰是在被压垮的那个环节上变强。</li>
+<li><b>医学史 · 心律失常抑制试验（CAST）</b>：八十年代的抗心律失常药能很好地压住早搏，机制清清楚楚，<a href="https://pubmed.ncbi.nlm.nih.gov/2473403/">1989 年的随机试验</a>却发现服药组死亡更多。干扰效应的故事没那么惨烈，结构却一样：机制和中间指标都对上了，最终结果仍然要单独去测。</li>
+<li><b>管理学 · Goldratt 的约束理论</b>：Galpin 讲恢复时用了「先松刹车、再踩油门」的比喻，先找出拖后腿的两三个因素。Goldratt 在《目标》里说的是同一件事：系统产出由最紧的那个瓶颈决定，在非瓶颈处加力只是浪费。</li>
+<li><b>机器学习 · 训练期与上线期</b>：「适应还是发挥」这个区分，很像模型的训练和推理。训练时你要的是梯度，要的是误差；上线以后要的是稳定输出，不再改动权重。一直训练就没法用，一直上线就不会再变好，周期化训练做的正是这个切换。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Huberman 高中时按 Mike Mentzer 的方法一年长了约 40 磅肌肉，事后他承认主要是因为当时没练过。</li>
+<li>Andy Galpin 认为没练过的人做什么都进步，训练方法真正要紧是在第一年之后。</li>
+<li>Galpin 把运动适应分成九类，减脂不在其中，只是副产品。</li>
+<li>Galpin 的第一条定律：选什么动作不决定适应，重量、次数、组数和休息才决定。</li>
+<li>力量靠强度：1RM 的 85% 以上、每组五次以下、休息两到四分钟，同一块肌肉可以天天练。</li>
+<li>肌肥大靠总量：每组五到三十次都行，但要接近力竭，每块肌肉每周至少十组。</li>
+<li>干扰效应源于 1980 年 Hickson 的实验，后来又有 mTOR 与 AMPK 的机制解释，但 Galpin 现在认为它被大大高估了。</li>
+<li>Galpin 提醒，分子指标升高几成不等于肌肉多长几成，机制和结果要分开看。</li>
+<li>Galpin 区分「适应」与「恢复发挥」两种阶段：前者要保留压力信号，后者可以牺牲一点适应。</li>
+<li>Galpin 的耐力方案每周至少一次接近最大心率，并按「先在心肺还是腿上崩」来调整训练。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=IAnhFUUCq6c">Dr. Andy Galpin: How to Build Strength, Muscle Size &amp; Endurance</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC4594298/">Roberts et al. 2015, J Physiol；Piñero et al. 2024, Eur J Sport Sci</a></span><span class="d">冷水浴核查的依据；后者见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11235606/">PMC11235606</a>。</span></li>
+<li><span class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/34757594/">Schumann et al. 2022, Sports Medicine</a></span><span class="d">干扰效应核查的依据。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8427947/">ISSN position stand: sodium bicarbonate and exercise performance (2021)</a></span><span class="d">小苏打剂量核查的依据。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-11-30</footer>
+</div>
+</body></html>
