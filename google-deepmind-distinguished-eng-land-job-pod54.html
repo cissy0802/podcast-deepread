@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Vlad Feinberg — 进前沿实验室，先学会在一张会掷骰子的图上走路</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="google-deepmind-distinguished-eng-land-job-pod54.en.html">English →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2026</div>
+<h1>Vlad Feinberg：进前沿实验室，先学会在一张会掷骰子的图上走路</h1>
+<p class="sub">Vlad Feinberg × Ryan Peterman ·《Google DeepMind Distinguished Eng (L9): How To Land a Job at a Frontier Lab》</p>
+</header>
+<div class="meta-card"><b>节目</b> The Peterman Pod · 2026-06-15 · <b>时长</b> 64 分钟 · <b>嘉宾</b> Vlad Feinberg · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=cDyi91onoJ8">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>节目进行到一半，Peterman 请 Feinberg 把博客里那份「公开邀请」再讲一遍。Feinberg 说，他想不出比这更直接的办法来「把钱押在自己说的话上」：去把 Google 那本讲大模型怎么扩展的书 <a href="https://jax-ml.github.io/scaling-book/">scaling book</a> 里的习题<strong>手写</strong>做完，再把文章里那道从头实现 Transformer 的练习也做了，<strong>录一段自己做题的视频</strong>发给他。如果你能在纽约办公室上班，他就安排面试。<a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=2123s">[00:35:23]</a></p>
+<p>文章发出去大约一周，就有人交了答卷，录节目时已经有几位进了正式面试流程。他也说得很清楚：编制有限，招不了所有人，但这套题本身就是在补前沿实验室真正要的那几样本事，做完了去哪家面试都用得上。一位 DeepMind 预训练负责人，不看简历上的名校和论文数，看你肯不肯对着镜头一道道推矩阵乘法的账。这一期剩下的时间，基本都在解释他为什么这样招人。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Vlad Feinberg 是 Google DeepMind 的杰出工程师（L9），负责 Gemini 的一块预训练：他的团队交付 Flash 和 Flash-Lite，这两个模型撑着搜索里的 AI 概览和 AI 模式，团队还是 Google 与苹果合作的技术对接人。他在普林斯顿读书时的导师是 Kai Li，如今还会回 Kai Li 的课上讲预训练。2026 年 5 月他在博客上写了<a href="https://vladfeinberg.com/2026/05/10/how-to-land-a-job-at-a-frontier-lab.html">《How to Land a Frontier Lab Job》</a>，里面有一段很不讨喜的建议：像狗一样干活，放弃周末和夜晚。他回忆大学时和同学从周六一早灌着四倍浓缩的冰咖啡，在图书馆顶楼一直做题到深夜，窗外隔壁俱乐部的派对音乐震着玻璃。</p>
+<p>主持人 Ryan Peterman 出身 Meta，节目惯常追问晋升、成长和后悔。这一期他问的是另一件事：一个普通的后端工程师，离前沿实验室到底差什么。Feinberg 说，他写那篇文章的起因是刷到一条长推文，渲染 AI 会造出一个「永久下层阶级」；与其跟着担心，不如告诉大家今天就能开始练什么。</p>
+
+<h2>这期聊透</h2>
+<h3>一、研究是一张会掷骰子的依赖图</h3>
+<p>Peterman 反复追问：一个后端工程师被扔进研究组，到底卡在哪？Feinberg 的回答用了读者最熟悉的语言。软件工程项目是一张有向无环图（DAG），每个节点是一个中间产物，先搭存储层，再搭一个服务、两个服务，按图走就是单调前进。</p>
+<blockquote><span class="en">"But, in the research case, you have to kind of explore this DAG, which is now stochastic…"</span><span class="zh">可到了研究这边，你得去探索这张图，而它现在是随机的……</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=558s">[00:09:18]</a></cite></blockquote>
+<p>有的节点做不出来，有的节点你根本不知道它存在。这时「列出所有路径、找最短的那条」不再是最优解，你得在动手之前先估出每个想法成功的概率和要花的时间。他说，人们常说的「研究品味」（research taste），其实就是这种没做之前先估准成功率的直觉。</p>
+<p>这个框架他是从 Jacob Steinhardt 那里借来的，他称之为「把研究当作 MDP」。Steinhardt 的原文叫<a href="https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html">《Research as a Stochastic Decision Process》</a>，核心建议是不要从易到难做，也不要从难到易做，而要<strong>以最快的速度消除不确定性</strong>：优先做那些单位时间里最能告诉你「这条路走不走得通」的步骤。Feinberg 取的正是这一层，他讲的「把成功率和时间投入一起算进去」和原文是一个意思。</p>
+<p>大模型研究把这张图上的风险推到了极端。在 ImageNet 时代，你可以在验证集上反复试；而大模型不一样：</p>
+<blockquote><span class="en">"Every single time you go up for a pre-training run, you're about to put in more flops into this run than you've ever done before."</span><span class="zh">每一次上马预训练，你投进去的算力都比以往任何一次都多。</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=1055s">[00:17:35]</a></cite></blockquote>
+<p>他打了个比方：这像是只能在 MNIST 和 CIFAR 上练习，然后一次就得在从没见过的 ImageNet 上成功。所以预训练研究的核心产物是「配方」，也就是一个把算力预算映射到训练流程的函数，再配一条能预测最终损失的规律，这正是 Kaplan 和 Chinchilla 两篇缩放定律（scaling laws）论文打下的地基。他说这两篇如今是入场券，候选人应该读过；更要紧的是「数学成熟度」，拿到一篇论文能读懂、能自己实现、能判断它在 Google 的场景里还成不成立。</p>
+
+<h3>二、前沿实验室最缺的，常常是老派的系统工程</h3>
+<p>反过来，Feinberg 也不认为研究和工程能分开。他的团队有三条研究线：蒸馏（distillation）、推理协同设计和量化。拿蒸馏说，要把大模型在数万亿 token 上算出的统计量存下来再喂给小模型，算力账动辄几百万美元，于是每一秒、每个字节都要省。这套基础设施已经重写了三四代，他说其中一次大约四个月的重写，直接换来了对蒸馏缩放规律的新理解，没有这些投入就没有最新一代 Flash。他的形容是：从一份老派的设计文档开始，想清楚抽象、存储、跨数据中心读写，「非常经典的分布式系统问题」。</p>
+<p>推理协同设计也是这样。模型算力利用率（MFU）只有百分之十几，外行会以为在浪费 GPU；他解释说，神经网络还得做激活、做注意力、读写显存，不可能一直跑矩阵乘法。设计网络形状时，要让算力、显存带宽、芯片间通信同时吃满，而每种形状训练出来的质量又不同。硬件一换，这些比例全变，所以这是一个永远做不完的题。</p>
+<p>所以他眼里最强的求职信号很朴素：给 vLLM、SGLang 这类开源推理栈做出实打实的改进。对已经在大公司里的人，他举了一位从搜索团队调过来的同事，那人先在自己的产品线里把大模型用好、跑好，自然而然成了研究这边的合作伙伴，调岗只是顺水推舟。</p>
+
+<h3>三、Flash 2.0：把通信从每一层搬到层与层之间</h3>
+<p>他最得意的一场仗是 Flash 2.0。Flash 要给搜索做低延迟回答，所以 1.5 之前一直用稠密模型。大家都知道混合专家模型（MoE）容量更大，可专家太多，一块芯片的高带宽显存（HBM）装不下，只能把专家切到 N 块芯片上，每一层都要把 token 送到别的芯片去找专家，延迟随 N 暴涨。</p>
+<p>转机来自一个曾被否决的想法。早年他和 Sholto 聊过流水线式的 prefill，Sholto 说稠密模型反正受算力约束，流水线改变不了什么，他试了，果然如此，就放下了。后来他手下一位工程师和以色列团队的同事想到：把流水线用在 MoE 上。不再按专家切，而是<strong>按层切</strong>，每块芯片只管几层，专家留在本地；第一块芯片处理第二批一千个 token 时，第二块芯片在处理第一批。通信从每层一次的大交换，变成了可以藏在计算后面的接力。</p>
+<figure>
+<svg viewBox="0 0 680 230" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="13">
+<rect x="0" y="0" width="680" height="230" fill="#120e11"/>
+<text x="160" y="24" fill="#ecdfe6" text-anchor="middle" font-size="14">按专家切：每层都要全员交换</text>
+<text x="510" y="24" fill="#ecdfe6" text-anchor="middle" font-size="14">按层切：流水线接力</text>
+<g fill="none" stroke="#ff8a65" stroke-width="1.5">
+<rect x="30" y="50" width="60" height="40" rx="6"/><rect x="130" y="50" width="60" height="40" rx="6"/><rect x="230" y="50" width="60" height="40" rx="6"/>
+</g>
+<g fill="#c7bcc2" text-anchor="middle"><text x="60" y="75">芯片1</text><text x="160" y="75">芯片2</text><text x="260" y="75">芯片3</text></g>
+<g stroke="#d96ba8" stroke-width="1.2" fill="none">
+<path d="M60 90 C 100 150, 220 150, 260 90"/><path d="M160 90 C 120 140, 80 140, 60 90"/><path d="M160 90 C 200 140, 240 140, 260 90"/>
+</g>
+<text x="160" y="178" fill="#a3959d" text-anchor="middle">每一层：token 跨芯片找专家</text>
+<text x="160" y="200" fill="#a3959d" text-anchor="middle">芯片越多，延迟越高</text>
+<g fill="none" stroke="#ff8a65" stroke-width="1.5">
+<rect x="380" y="50" width="70" height="40" rx="6"/><rect x="475" y="50" width="70" height="40" rx="6"/><rect x="570" y="50" width="70" height="40" rx="6"/>
+</g>
+<g fill="#c7bcc2" text-anchor="middle"><text x="415" y="75">第1–k层</text><text x="510" y="75">中间层</text><text x="605" y="75">末尾层</text></g>
+<g stroke="#d96ba8" stroke-width="1.5"><line x1="450" y1="70" x2="473" y2="70"/><line x1="545" y1="70" x2="568" y2="70"/></g>
+<g fill="#d96ba8"><polygon points="473,66 473,74 479,70"/><polygon points="568,66 568,74 574,70"/></g>
+<g fill="rgba(217,107,168,.25)" stroke="#d96ba8" stroke-width="1">
+<rect x="380" y="110" width="70" height="18"/><rect x="475" y="132" width="70" height="18"/><rect x="380" y="132" width="70" height="18" fill="rgba(255,138,101,.25)" stroke="#ff8a65"/>
+</g>
+<text x="510" y="178" fill="#a3959d" text-anchor="middle">专家留在本地，层间只传激活</text>
+<text x="510" y="200" fill="#a3959d" text-anchor="middle">第二批进第1块时，第一批已在第2块</text>
+</svg>
+<figcaption>Feinberg 讲的 MoE 流水线 prefill，示意图，非实际拓扑</figcaption>
+</figure>
+<p>决定做 MoE 只是开始。这是 Flash 这一级里训过最大的模型，团队只有五个人轮班，巴黎和山景城两地接力，盯数据管道、修索引错误，让训练任务别停。</p>
+<blockquote><span class="en">"For those 40 days, we did not do a lot of sleeping."</span><span class="zh">那四十天，我们没怎么睡觉。</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=3428s">[00:57:08]</a></cite></blockquote>
+<p>模型发布时正撞上 DeepSeek V3。他说朋友发来一张《华尔街日报》文章里的排行榜截图，Gemini 被排在最底下；他刚好在看那个榜，发现报道里有几行数据写错了；他说如今再去看那篇文章，Flash 2.0 Thinking 已经排在右上角，远远领先 DeepSeek V3。这段只有他一面之词，我们没能读到原文核对。</p>
+
+<h3>四、AI 拿不走的，是背锅的资格</h3>
+<p>说到「AI 会不会取代研究员」，Feinberg 的回答不是技术判断，而是组织判断。组织是一张信任网，人要决定把资源投向哪里，而这种决定必须能追溯到一个人身上，因为责任没法甩给 AI。</p>
+<blockquote><span class="en">"So, we at this point have LLMs that really deeply understand law. … But, they can't represent you in court because they can't be disbarred."</span><span class="zh">今天的大模型已经很懂法律了……可它们没法替你出庭，因为没人能吊销它们的律师执照。</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=2319s">[00:28:39]</a></cite></blockquote>
+<p>他给年轻时自己的建议也落在人身上。他在 Google Brain 时一心想多发一作论文，是当时的经理鼓励他去帮第一版 Bard 做监督微调，在老 TPU 上调超参数、硬把程序塞进内存，这份不起眼的活后来让 Jeff Dean 给他发了一笔即时奖金，也把他带上了大模型这条路。所以他说别嫌活小，还要做那种别人愿意看你成功的同事：</p>
+<blockquote><span class="en">"to be the kind of person that other people want to see succeed."</span><span class="zh">做一个别人愿意看着你成功的人。</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=3754s">[01:02:34]</a></cite></blockquote>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Feinberg：AI 硬件总运营成本的 99% 来自给芯片供电。<a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=2562s">[00:42:42]</a></p>
+<p class="verdict">与证据相反</p>
+<p>Epoch AI 的 Cottier 等人 2024 年拆了一批知名模型的训练成本：在摊销的硬件投入加电费里，<strong>电费平均只占 9%</strong>，加速器芯片占 44%。大头是芯片折旧，不是电。他的方向没错，低精度确实省电又省钱，但 99% 差了一个数量级。</p>
+</div>
+<div class="claim">
+<p class="said">Feinberg：Gemini 2.0 的报告写明它是 MoE 系列模型。<a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=3244s">[00:54:04]</a></p>
+<p class="verdict">证据不足</p>
+<p>Gemini 没有单独的 2.0 技术报告。2025 年的 Gemini 2.X 报告虽然把 2.0 Flash 收进了同一个家族，但架构一节写的是「<strong>Gemini 2.5</strong> 模型是稀疏 MoE」，没有单独交代 2.0 Flash 的架构。他是内部人，说法不难成立，但公开文件撑不到他说的程度。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>运筹学 · Gittins 指数</b>：研究像「多臂老虎机」，每个想法是一台不知道赔率的机器。<a href="https://en.wikipedia.org/wiki/Gittins_index">Gittins 指数</a>证明，在一些条件下，每台机器可以单独算出一个分数，每次拉分数最高的那台就是最优策略；Steinhardt 的「按单位时间的信息量排序」是同一种直觉。不像的地方在于，Gittins 要求各台机器彼此独立，而研究图上的节点一个成败会改写下一个的赔率，正是 Feinberg 说的「隐藏的 MDP」。</li>
+<li><b>神经科学 · 突触的位数</b>：Bartol 和 Sejnowski 等人 2015 年用电镜重建海马组织，估计一个突触至少有 26 档可分辨的强度，约 <a href="https://pubmed.ncbi.nlm.nih.gov/26618907/">4.7 比特</a>。大脑和 4 比特量化走到了相近的精度。不同的是，大脑靠几分钟的平均来换这点精度，量化靠的是训练后的校准。</li>
+<li><b>生物学 · Kleiber 定律</b>：动物代谢率大致随体重的 3/4 次方增长，从老鼠到大象一条幂律。缩放定律也是幂律，但 Feinberg 强调要紧的不是函数形状，而是在跨尺度时预测得准；生物学的幂律只是描述，没人要靠它一次造出一头大象。</li>
+<li><b>伦理学 · 责任鸿沟</b>：Andreas Matthias 2004 年提出<a href="https://link.springer.com/article/10.1007/s10676-004-3422-1">「责任鸿沟」</a>：会学习的机器做出的行为，既不能完全归给设计者，也不能归给机器。Feinberg 的「AI 没法被吊销执照」是同一个洞，只是他把它当成人不会被取代的理由，Matthias 则把它当成一个待解决的问题。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Vlad Feinberg 公开邀请求职者手写完成 scaling book 的习题并录视频发给他，以此代替看简历。</li>
+<li>Feinberg 认为，软件工程是在确定的依赖图上单调前进，研究则是在节点可能失败的随机依赖图上探索。</li>
+<li>「研究品味」在 Feinberg 看来，就是在动手之前估准一个想法成功概率和时间成本的直觉。</li>
+<li>Jacob Steinhardt 主张把研究当随机决策过程：优先做单位时间内最能消除不确定性的步骤。</li>
+<li>大模型预训练每次都比以往用更多算力，所以研究的产物是「配方」加上能预测最终损失的缩放规律。</li>
+<li>Feinberg 说 Gemini 的蒸馏基础设施重写了三四代，本质上是经典的分布式存储与系统设计问题。</li>
+<li>MFU 低不等于浪费：神经网络必须做激活、注意力和显存读写，推理协同设计要让各种硬件单元同时吃满。</li>
+<li>Flash 2.0 能用上 MoE，靠的是把专家并行改成按层切分的流水线 prefill，通信可以藏到计算后面。</li>
+<li>Feinberg 认为 AI 取代不了组织里的人，因为资源分配的决定必须有一个能担责的人，正如大模型无法被吊销律师执照。</li>
+<li>责任鸿沟（Andreas Matthias）说的是：会学习的机器出了错，责任既归不到设计者，也归不到机器。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=cDyi91onoJ8">Google DeepMind Distinguished Eng (L9): How To Land a Job at a Frontier Lab | Vlad Feinberg</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2405.21015">Cottier et al., The rising costs of training frontier AI models (2024)</a></span><span class="d">第一条核查的依据：硬件与电费的成本拆分。</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2507.06261">Gemini Team, Gemini 2.5 technical report (2025)</a></span><span class="d">第二条核查的依据：2.X 家族的架构描述。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-03</footer>
+</div>
+</body></html>

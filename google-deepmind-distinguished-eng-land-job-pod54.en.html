@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Vlad Feinberg — To join a frontier lab, learn to walk a graph that rolls dice</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="google-deepmind-distinguished-eng-land-job-pod54.html">中文 →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2026</div>
+<h1>Vlad Feinberg: to join a frontier lab, learn to walk a graph that rolls dice</h1>
+<p class="sub">Vlad Feinberg × Ryan Peterman · "Google DeepMind Distinguished Eng (L9): How To Land a Job at a Frontier Lab"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Peterman Pod · 2026-06-15 · <b>Length</b> 64 min · <b>Guest</b> Vlad Feinberg · <b>Host</b> Ryan Peterman · <b>Video</b> <a href="https://www.youtube.com/watch?v=cDyi91onoJ8">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Halfway through, Peterman asks Feinberg to repeat the open offer from his blog post. Feinberg says it was the most direct way he could think of to put his money where his mouth is: work through the exercises in Google's <a href="https://jax-ml.github.io/scaling-book/">scaling book</a> <strong>by hand</strong>, do the implement-a-Transformer exercise from his post, <strong>record a video of yourself doing them</strong>, and send it to him. If you can work out of the New York office, he will interview you. <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=2123s">[00:35:23]</a></p>
+<p>About a week after the post went up, someone had already turned in the work, and by the time of recording a few people were in the interview loop. He is candid that headcount is limited, but argues the exercises build exactly what frontier labs need, so they pay off wherever you interview. A DeepMind pre-training lead is not screening for school names or paper counts; he wants to watch you grind through the arithmetic of matrix multiplies on camera. The rest of the episode is, in effect, an explanation of why he hires this way.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Vlad Feinberg is a Distinguished Engineer (L9) at Google DeepMind and leads an area of Gemini pre-training. His team ships Flash and Flash-Lite, the models behind AI Overviews and AI Mode in Search, and serves as a technical point of contact for the Google–Apple partnership. At Princeton his advisor was Kai Li, and he still returns to lecture on pre-training in Kai Li's class. In May 2026 he published <a href="https://vladfeinberg.com/2026/05/10/how-to-land-a-job-at-a-frontier-lab.html">"How to Land a Frontier Lab Job,"</a> which includes some unfashionable advice: work like a dog, give up your nights and weekends. He recalls Saturdays that began with quadruple-shot iced coffees and ended late at night in a library tower, party music from the club next door rattling the windows.</p>
+<p>Host Ryan Peterman came up at Meta, and his show usually digs into promotions, growth and regrets. This time the question is different: what actually separates an ordinary backend engineer from a frontier lab? Feinberg says the post began when he saw a long tweet fearmongering about an AI "permanent underclass"; rather than worry along, he wanted to tell people what they could start practicing today.</p>
+
+<h2>The episode, in depth</h2>
+<h3>1. Research is a dependency graph that rolls dice</h3>
+<p>Peterman keeps pressing: drop a backend engineer into a research team, and where exactly do they stall? Feinberg answers in this reader's native language. A software project is a DAG. Each node is an intermediate artifact; you build the storage layer, then one service, then another, and progress is monotone.</p>
+<blockquote><span class="en">"But, in the research case, you have to kind of explore this DAG, which is now stochastic…"</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=558s">[00:09:18]</a></cite></blockquote>
+<p>Some nodes will fail; some you don't even know exist. Enumerating every path and taking the shortest is no longer optimal. You have to estimate, before doing the work, how likely each idea is to succeed and how long it will take. What people call "research taste," he says, is precisely that intuition for guessing success rates in advance.</p>
+<p>He borrows the frame from Jacob Steinhardt and calls it "research as an MDP." Steinhardt's essay is <a href="https://cs.stanford.edu/~jsteinhardt/ResearchasaStochasticDecisionProcess.html">"Research as a Stochastic Decision Process,"</a> and its core advice is to work neither easiest-first nor hardest-first, but to <strong>reduce uncertainty at the fastest possible rate</strong>: do first the steps that tell you most, per unit time, whether the path is viable. Feinberg takes exactly that layer; his "factor in the success rate and the time investment" is the same idea.</p>
+<p>LLM research pushes the risk on this graph to the extreme. In the ImageNet era you could iterate against a validation set. Not anymore:</p>
+<blockquote><span class="en">"Every single time you go up for a pre-training run, you're about to put in more flops into this run than you've ever done before."</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=1055s">[00:17:35]</a></cite></blockquote>
+<p>It is like practicing only on MNIST and CIFAR and then having to succeed first time on an ImageNet you have never seen. So the core output of pre-training research is a "recipe," a function from compute budget to training procedure, paired with a rule that predicts final loss; the Kaplan and Chinchilla scaling-law papers laid that foundation. He calls those papers table stakes. What matters more is "mathematical maturity": read a paper, implement it yourself, and judge whether it still holds in Google's setting.</p>
+
+<h3>2. What frontier labs lack is often old-school systems engineering</h3>
+<p>Feinberg also refuses to separate research from engineering. His team runs three research lines: distillation, inference co-design and quantization. Take distillation: storing the statistics a huge model computes over trillions of tokens, then feeding them to a small model, costs millions of dollars of compute, so every second and every byte counts. The infrastructure has been rewritten three or four times; one roughly four-month rewrite, he says, produced a new understanding of distillation scaling laws, without which the latest Flash would not exist. It started, in his words, with a good old-fashioned design doc: abstractions, storage, cross-datacenter reads and writes, "really classical distributed systems problems."</p>
+<p>Inference co-design is the same. Outsiders see model FLOPs utilization (MFU) in the low teens and assume wasted GPUs; he explains that networks must also run activations, attention and memory traffic, so they cannot run matmuls nonstop. Choosing network shapes means saturating compute, memory bandwidth and inter-chip links at once, while each shape trains to a different quality. Change the hardware and every ratio shifts, so the problem never ends.</p>
+<p>Hence his strongest hiring signal is plain: real improvements to open-source serving stacks like vLLM or SGLang. For people already inside a big company, he cites a colleague who moved over from Search: he first made LLMs work well in his own product area, naturally became the research team's partner, and the transfer simply followed.</p>
+
+<h3>3. Flash 2.0: move communication from every layer to between layers</h3>
+<p>His favorite battle was Flash 2.0. Flash has to answer Search queries with low latency, so through 1.5 it was a dense model. Everyone knew mixture-of-experts (MoE) models carry more capacity, but with many experts one chip's HBM can't hold them; you shard experts across N chips, every layer ships tokens to other chips to reach their experts, and latency climbs steeply with N.</p>
+<p>The break came from an idea once rejected. Years earlier he had discussed pipelined prefill with Sholto, who said a dense model is so FLOP-bound that pipelining won't change anything; Feinberg tested it, Sholto was right, and he dropped it. Later one of his reports, working with colleagues on Google's Israel team, proposed pipelining for MoE. Shard by <strong>layer</strong> instead of by expert: each chip holds a few layers with their experts resident locally, and while chip one processes the second thousand tokens, chip two is processing the first. The all-to-all exchange at every layer becomes a relay that can hide behind compute.</p>
+<figure>
+<svg viewBox="0 0 680 230" xmlns="http://www.w3.org/2000/svg" font-family="-apple-system,sans-serif" font-size="13">
+<rect x="0" y="0" width="680" height="230" fill="#120e11"/>
+<text x="160" y="24" fill="#ecdfe6" text-anchor="middle" font-size="14">Shard by expert: all-to-all every layer</text>
+<text x="510" y="24" fill="#ecdfe6" text-anchor="middle" font-size="14">Shard by layer: pipeline relay</text>
+<g fill="none" stroke="#ff8a65" stroke-width="1.5">
+<rect x="30" y="50" width="60" height="40" rx="6"/><rect x="130" y="50" width="60" height="40" rx="6"/><rect x="230" y="50" width="60" height="40" rx="6"/>
+</g>
+<g fill="#c7bcc2" text-anchor="middle"><text x="60" y="75">chip 1</text><text x="160" y="75">chip 2</text><text x="260" y="75">chip 3</text></g>
+<g stroke="#d96ba8" stroke-width="1.2" fill="none">
+<path d="M60 90 C 100 150, 220 150, 260 90"/><path d="M160 90 C 120 140, 80 140, 60 90"/><path d="M160 90 C 200 140, 240 140, 260 90"/>
+</g>
+<text x="160" y="178" fill="#a3959d" text-anchor="middle">every layer: tokens cross chips</text>
+<text x="160" y="200" fill="#a3959d" text-anchor="middle">more chips, more latency</text>
+<g fill="none" stroke="#ff8a65" stroke-width="1.5">
+<rect x="380" y="50" width="70" height="40" rx="6"/><rect x="475" y="50" width="70" height="40" rx="6"/><rect x="570" y="50" width="70" height="40" rx="6"/>
+</g>
+<g fill="#c7bcc2" text-anchor="middle"><text x="415" y="75">layers 1–k</text><text x="510" y="75">middle</text><text x="605" y="75">last</text></g>
+<g stroke="#d96ba8" stroke-width="1.5"><line x1="450" y1="70" x2="473" y2="70"/><line x1="545" y1="70" x2="568" y2="70"/></g>
+<g fill="#d96ba8"><polygon points="473,66 473,74 479,70"/><polygon points="568,66 568,74 574,70"/></g>
+<g fill="rgba(217,107,168,.25)" stroke="#d96ba8" stroke-width="1">
+<rect x="380" y="110" width="70" height="18"/><rect x="475" y="132" width="70" height="18"/><rect x="380" y="132" width="70" height="18" fill="rgba(255,138,101,.25)" stroke="#ff8a65"/>
+</g>
+<text x="510" y="178" fill="#a3959d" text-anchor="middle">experts stay local; only activations move</text>
+<text x="510" y="200" fill="#a3959d" text-anchor="middle">batch 2 enters chip 1 as batch 1 hits chip 2</text>
+</svg>
+<figcaption>MoE pipelined prefill as Feinberg describes it; schematic, not the real topology</figcaption>
+</figure>
+<p>Choosing MoE was only the start. It was the largest model ever trained at Flash scale, with about five people on rotation across Paris and Mountain View, watching data iterators and patching indexing bugs to keep the job alive.</p>
+<blockquote><span class="en">"For those 40 days, we did not do a lot of sleeping."</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=3428s">[00:57:08]</a></cite></blockquote>
+<p>The release landed alongside DeepSeek V3. A friend sent him a leaderboard screenshot from a Wall Street Journal article with Gemini at the bottom; he happened to be looking at that leaderboard and saw some rows were wrong. He says that if you open the article today, Flash 2.0 Thinking sits in the top right, well ahead of DeepSeek V3. This is his account alone; we could not read the article to check.</p>
+
+<h3>4. What AI can't take is the right to be blamed</h3>
+<p>Asked whether AI will replace researchers, Feinberg gives an organizational answer rather than a technical one. An organization is a web of trust; people decide where to allocate resources, and those decisions must trace back to a human, because you can't hand blame to an AI.</p>
+<blockquote><span class="en">"So, we at this point have LLMs that really deeply understand law. … But, they can't represent you in court because they can't be disbarred."</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=2319s">[00:28:39]</a></cite></blockquote>
+<p>His advice to his younger self also lands on people. At Google Brain he was focused on first-author papers; his manager pushed the team to help with the first Bard, so he did supervised fine-tuning, tuning hyperparameters on old TPUs and squeezing programs into memory. That unglamorous work earned a spot bonus from Jeff Dean and set him on the LLM path. So: don't scorn small work, and be the colleague people root for:</p>
+<blockquote><span class="en">"to be the kind of person that other people want to see succeed."</span><cite>— Vlad Feinberg · <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=3754s">[01:02:34]</a></cite></blockquote>
+
+<h2>Claim check</h2>
+<div class="claim">
+<p class="said">"99% of the total cost of operation for AI hardware comes from the power that it takes to run these chips." <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=2562s">[00:42:42]</a></p>
+<p class="verdict">Contradicted by the evidence</p>
+<p>Epoch AI's Cottier et al. (2024) broke down training costs for a set of notable models: of amortized hardware plus energy, <strong>energy averaged only 9%</strong>, accelerator chips 44%. The big line item is chip depreciation, not electricity. His direction is right, lower precision saves power and money, but 99% is off by an order of magnitude.</p>
+</div>
+<div class="claim">
+<p class="said">"The Gemini 2.0 report says like it's an MoE series of models." <a class="ts" href="https://www.youtube.com/watch?v=cDyi91onoJ8&amp;t=3244s">[00:54:04]</a></p>
+<p class="verdict">Insufficient evidence</p>
+<p>There is no standalone Gemini 2.0 technical report. The 2025 Gemini 2.X report folds 2.0 Flash into the family, but its architecture section says "the <strong>Gemini 2.5</strong> models are sparse mixture-of-experts" and does not state 2.0 Flash's architecture. As an insider he is plausibly right, but the public document does not say what he says it says.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Operations research · Gittins index</b>: Research is a multi-armed bandit where each idea is a machine with unknown odds. The <a href="https://en.wikipedia.org/wiki/Gittins_index">Gittins index</a> shows that under certain conditions each machine gets its own score, and always pulling the highest one is optimal; Steinhardt's "order by information per unit time" is the same instinct. The difference: Gittins requires independent arms, whereas on a research graph one node's outcome rewrites the odds of the next, which is Feinberg's "hidden MDP."</li>
+<li><b>Neuroscience · bits per synapse</b>: Bartol, Sejnowski and colleagues (2015) reconstructed hippocampal tissue under the electron microscope and estimated at least 26 distinguishable synaptic strengths, about <a href="https://pubmed.ncbi.nlm.nih.gov/26618907/">4.7 bits</a>. Brains and 4-bit quantization land at similar precision; but the brain buys it by averaging over minutes, quantization by calibration after training.</li>
+<li><b>Biology · Kleiber's law</b>: Metabolic rate scales roughly with body mass to the 3/4 power, one power law from mouse to elephant. Scaling laws are power laws too, but Feinberg stresses that what matters is not the functional form but predicting accurately across scale; biology's power law only describes, and nobody has to build an elephant on the first try.</li>
+<li><b>Ethics · the responsibility gap</b>: In 2004 Andreas Matthias named the <a href="https://link.springer.com/article/10.1007/s10676-004-3422-1">"responsibility gap"</a>: the actions of learning machines can be attributed neither fully to their designers nor to the machines. Feinberg's "AI can't be disbarred" points at the same hole, but he treats it as the reason humans stay, while Matthias treats it as a problem to be solved.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Vlad Feinberg publicly invited candidates to hand-solve the scaling book exercises and send him a video instead of a résumé.</li>
+<li>Feinberg argues that software engineering walks a deterministic dependency graph, while research explores a stochastic one whose nodes may fail.</li>
+<li>For Feinberg, "research taste" is the intuition for estimating an idea's odds of success and time cost before trying it.</li>
+<li>Jacob Steinhardt treats research as a stochastic decision process: first do the steps that remove the most uncertainty per unit time.</li>
+<li>Every LLM pre-training run uses more compute than any before, so research produces a "recipe" plus a scaling rule that predicts final loss.</li>
+<li>Feinberg says Gemini's distillation infrastructure went through three or four rewrites that were classic distributed storage and systems design problems.</li>
+<li>Low MFU is not waste: networks must run activations, attention and memory traffic, and inference co-design aims to saturate every hardware unit.</li>
+<li>Flash 2.0 could use MoE because pipelined prefill shards by layer instead of by expert, hiding communication behind compute.</li>
+<li>Feinberg believes AI won't replace people in organizations because resource decisions need someone accountable, just as an LLM cannot be disbarred.</li>
+<li>Andreas Matthias's responsibility gap: when a learning machine errs, blame attaches neither to its designers nor to the machine.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=cDyi91onoJ8">Google DeepMind Distinguished Eng (L9): How To Land a Job at a Frontier Lab | Vlad Feinberg</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2405.21015">Cottier et al., The rising costs of training frontier AI models (2024)</a></span><span class="d">Basis for the first claim check: hardware vs. energy cost split.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2507.06261">Gemini Team, Gemini 2.5 technical report (2025)</a></span><span class="d">Basis for the second claim check: architecture of the 2.X family.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-03</footer>
+</div>
+</body></html>
