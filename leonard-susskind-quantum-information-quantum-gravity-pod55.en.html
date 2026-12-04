@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Mindscape × Leonard Susskind — Information Isn't Lost, It Just Doesn't Live in One Place</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="leonard-susskind-quantum-information-quantum-gravity-pod55.html">中文 →</a></div>
+<header>
+<div class="kicker">Mindscape · 2019</div>
+<h1>Information isn't lost in a black hole. It just doesn't live in one place.</h1>
+<p class="sub">Leonard Susskind × Sean Carroll · "Episode 45: Leonard Susskind on Quantum Information, Quantum Gravity, and Holography"</p>
+</header>
+<div class="meta-card"><b>Show</b> Mindscape · Episode 45 · 2019-05-06 · <b>Length</b> 74 min · <b>Guest</b> Leonard Susskind · <b>Host</b> Sean Carroll · <b>Original</b> <a href="https://www.youtube.com/watch?v=XTSdPSOcdjI">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>In 1993 the Dutch physicist Gerard 't Hooft wrote a paper arguing that the amount of information a region of space can hold is capped by its <strong>surface area</strong>, not its volume. He titled it <a href="https://arxiv.org/abs/gr-qc/9310026">"Dimensional Reduction in Quantum Gravity."</a> Susskind admits on the show that he never read it: "dimensional reduction" meant something entirely different to most physicists, and that something didn't interest him <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=1565s">[00:26:05]</a>.</p>
+<p>A year later he reached the same conclusion on his own and put the word in the title: <a href="https://arxiv.org/abs/hep-th/9409089">"The World as a Hologram."</a> This time people noticed. They were not kind:</p>
+<blockquote><span class="en">"a lot of people said, you know, those two guys used to be good physicists, but they lost their marbles."</span><cite>— Leonard Susskind · <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=1663s">[00:27:43]</a></cite></blockquote>
+<p>Carroll draws the moral for young listeners: you can be one of the most famous physicists alive, and if your title isn't enticing, nobody reads the paper. The anecdote is the whole episode in miniature. An idea that sounded unhinged was laughed at, then made exact by Juan Maldacena, and finally became a tool physicists use every day. Over seventy-odd minutes, Susskind walks through how that path was cut and where it leads now.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Leonard Susskind was 78 when this was recorded: a Stanford theorist and one of the founders of string theory who declines to call himself a string theorist, because "theoretical physicist" lets him chase whatever he's curious about. He grew up in the Bronx. His father was a plumber with a fifth-grade education, and his father's plumber friends sat around the table talking history and science; in the son's memory it was a strange mix of intellectualism and crackpottery. They weren't dumb, they just had no way to tell what was real. Much later Susskind spent a dozen-plus years lecturing older programmers and doctors in Stanford's continuing-studies program, and the notes became <em>The Theoretical Minimum</em>. His one rule for explaining science:</p>
+<blockquote><span class="en">"you must also explain why it's deficient, because they almost always are."</span><cite>— Leonard Susskind · <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=4363s">[01:12:43]</a></cite></blockquote>
+<p>Host Sean Carroll, then at Caltech, works on quantum gravity and the foundations of quantum mechanics himself. On Mindscape he questions guests as a peer and often plays the skeptic for the audience. Asked whether he is a many-worlds person, Susskind borrows Feynman: the subject is so confusing he can't even tell whether there is a problem.</p>
+<p>The conversation was recorded in May 2019 in an office at Google X, where Susskind consulted. Quantum-gravity theorists and quantum-computing people were growing close. Two weeks after the episode went up, two papers appeared on arXiv that for the first time derived the Page curve for black-hole information from a gravity calculation. When Susskind says here that quantum mechanics won, the strongest piece of evidence was still on its way.</p>
+
+<h2>The episode, worked through</h2>
+<h3>Nothing is lost, but don't ask where it is</h3>
+<p>Everything starts with Hawking's question. A book falls into a black hole; the hole slowly evaporates into radiation; where did the book's information go? A basic principle of quantum mechanics says that if you know the present state you can, in principle, reconstruct the past one, so nothing is ever truly lost. A black hole is precisely the place where things go in and never come out. Hawking said the information is destroyed; Susskind's side said it can't be. He is careful in how he credits Hawking:</p>
+<blockquote><span class="en">"Stephen asked a wonderful question. It was a deep question, it was a profound question. Let's not mix it up with a question of whether he answered it correctly."</span><cite>— Leonard Susskind · <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=303s">[00:05:03]</a></cite></blockquote>
+<p>The easy fix would be duplication: one copy rides the infalling observer through the horizon, another leaves with the radiation. The trouble is that quantum mechanics forbids copying. Susskind recalls thinking he had discovered a "no quantum Xerox principle," only to learn that quantum-information theorists had already proven it as the no-cloning theorem. His way out: if the laws of physics guarantee that nobody can ever see both copies, duplication is no contradiction.</p>
+<blockquote><span class="en">"If you measure what's outside, you can't measure what's inside. If you measure what's inside, you can't measure what's outside."</span><cite>— Leonard Susskind · <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=940s">[00:15:40]</a></cite></blockquote>
+<p>Concretely, collecting the information from the radiation takes so long that by the time you jump in, the inside copy has already hit the singularity. He compares it to Heisenberg: quantum mechanics doesn't say a particle can't have a position and a velocity, it says any experiment designed to measure one frustrates the other. Borrowing Bohr's word, he calls this black hole complementarity. Carroll pushes: doesn't this much emphasis on observers put humans back at the center of physics? That wagon, Susskind replies, left the stable in 1926. The thread lands somewhere bigger than black holes. "Where is the information?" is not a good question; the good question is where you will find it if you read it in a particular way.</p>
+
+<h3>Holography: gravity may not be something you quantize</h3>
+<p>Why should the information limit scale with area? Susskind's reason is plain. To put a bit at every point of a region you must pack in energy; pack in too much and it collapses into a black hole bigger than the region you were trying to fill. So the most a region can hold is its area counted in Planck-sized pixels. Then perhaps everything inside a volume can be described by degrees of freedom on its boundary, like a hologram: under a microscope the film is random dots, yet it encodes a full three-dimensional image.</p>
+<p>Few took it seriously at first; Edward Witten was one who did. The person who turned it from speculation into precise mathematics was Maldacena, with the 1997 paper behind AdS/CFT. Carroll steps in to explain: anti-de Sitter space is a universe with negative vacuum energy, while ours has positive vacuum energy, which makes it de Sitter, and string theory is still uncomfortable with the latter. Maldacena's result is one theory with two descriptions: a quantum field theory without gravity on the boundary, and a spacetime with gravity and one extra dimension. Susskind recalls the paper as the most cited one; on <a href="https://inspirehep.net/literature/451647">INSPIRE</a> it has over 22,000 citations today, still first among theoretical high-energy papers.</p>
+<p>The lesson he draws is more radical than holography itself. The standard way to build a quantum theory is Dirac's recipe: start with a classical theory and apply rules to "quantize" it. That never worked for gravity. It always produced infinities or lost information, which is why people thought quantum mechanics and gravity were at war. He thinks the opposite is true:</p>
+<blockquote><span class="en">"I think the point is that they are so closely connected, so almost the same thing, that the idea of quantizing one of them, it separates them too much."</span><cite>— Leonard Susskind · <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=2205s">[00:36:45]</a></cite></blockquote>
+<p>He offers a picture. Build a shell of the right material, tap on it and listen from outside, and you would conclude there is gravity inside, even black holes; open it, and there is nothing. Carroll plays the skeptic:</p>
+<blockquote><span class="en">"here we are, we're in a room, there's chairs, there's tables, and you're saying that secretly it's all a two-dimensional screen of information"</span><cite>— Sean Carroll · <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=3051s">[00:50:51]</a></cite></blockquote>
+<p>Susskind gives ground. The mathematics is beyond question, but it holds precisely in anti-de Sitter space, and we have no comparable confidence that the universe we live in follows the same rules.</p>
+
+<h3>From black holes to quantum computers</h3>
+<p>Sitting at Google X, the next turn is no surprise. Nobody will build that shell, but a quantum computer could simulate it. Its readouts, taken literally, would say there is gravity and there are black holes inside, while opening the box reveals only circuits. Susskind even suspects quantum gravity may end up as a tool for quantum computing.</p>
+<p>The hard part of qubits is how fragile they are. A classical bit is a coin on a table: sneeze, and heads stays heads. Sneeze on a qubit and it gets entangled with its surroundings, a mess. So quantum computers need redundancy and error correction built in, and Susskind says one of the most interesting error-correction constructions of recent years came out of thinking about black holes. Traffic runs the other way too: quantum teleportation, from quantum information, is now understood as the same mathematical phenomenon as sending something through a wormhole.</p>
+<p>The biggest thing he took from computer science is complexity. As a boy he was told the four-color theorem was very hard to prove, and wondered what "hard" could mean for a statement that is simply true or false. He later learned it can be defined as the minimum number of steps needed to prove it from the axioms. Quantum computing has the same notion: the fewest elementary operations that take state A to state B. A black hole evolving is carrying out a computation, and he found that the growth of its complexity and the growth of the black hole's interior volume are the same thing (his <a href="https://arxiv.org/abs/1402.5674">2014 paper</a>). The hottest tool, the SYK model, came from condensed matter: the condensed-matter physicist Sachdev devised it to describe a class of materials, and Kitaev, also a quantum-computing expert, saw that it describes a black hole. Susskind gives this cross-pollination another ten or fifteen years before it becomes textbook material and the territory of older people.</p>
+
+<h2>Fact-check</h2>
+<div class="claim">
+<p class="said">In the dispute between Hawking and quantum mechanics, quantum mechanics won; he calls this a solid conclusion delivered by string theory. <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=402s">[00:06:42]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Two weeks after the episode, <a href="https://arxiv.org/abs/1905.08255">Penington</a> and others derived the Page curve in AdS/CFT, strengthening the case for information conservation. But these calculations live in anti-de Sitter space or two-dimensional toy models. There is no proof for a universe like ours, and <a href="https://arxiv.org/abs/1703.02140">Unruh and Wald</a>, among others, still argue that information is lost.</p>
+</div>
+<div class="claim">
+<p class="said">Describing the state of 400 qubits takes as much information as the observable universe can hold at most; he says they can in principle store that much. <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=2523s">[00:42:03]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>2<sup>400</sup> is about 10<sup>120</sup>, and <a href="https://arxiv.org/abs/quant-ph/0110141">Seth Lloyd (2002)</a> estimates the universe can register about 10<sup>120</sup> bits once gravity is included, so the magnitudes match. But <a href="https://en.wikipedia.org/wiki/Holevo%27s_theorem">Holevo's theorem</a> caps what n qubits can yield at n classical bits. He adds himself that getting it out is the hard part.</p>
+</div>
+<div class="claim">
+<p class="said">He says we now know that sending something through a wormhole is the same mathematical phenomenon as quantum teleportation. <a class="ts" href="https://www.youtube.com/watch?v=XTSdPSOcdjI&amp;t=2851s">[00:47:31]</a></p>
+<p class="verdict">Supported</p>
+<p>In two-dimensional anti-de Sitter gravity and the SYK model, <a href="https://arxiv.org/abs/1704.05333">Maldacena, Stanford and Yang</a> show the traversable-wormhole process can be viewed as a teleportation protocol. Google's 2022 on-chip "wormhole" experiment was challenged by <a href="https://arxiv.org/abs/2302.07897">Kobrin et al.</a>: the learned Hamiltonian does not thermalize, and it resembles SYK only on the operators used in training.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · Linearizability</b>: replicas inside a database may briefly disagree; the system is correct as long as no client can observe a history that violates a single order. Black hole complementarity has the same shape: copies may exist as long as no observer can see both. The difference is that a database's inconsistency really happened and is merely hidden, while Susskind goes further and doubts there is any fact of the matter.</li>
+<li><b>Storage · Erasure codes and holographic error correction</b>: <a href="https://arxiv.org/abs/1411.7041">Almheiri, Dong and Harlow</a> showed in 2014 that the information at a point deep inside anti-de Sitter space can be reconstructed separately from several different regions of the boundary, so losing any one of them does no harm. That is exactly the structure of erasure coding in an object store: the data is in no single shard, yet it is in any large enough set of shards. It also gives Susskind's "where is the information is not a good question" a reading every engineer knows. The difference: engineers design erasure-code redundancy, while holographic redundancy is supposedly spacetime itself, designed by no one.</li>
+<li><b>Theory of computation · Kolmogorov vs circuit complexity</b>: Susskind's complexity is the minimum number of steps from A to B, which is circuit complexity, not description length. A long-evolved black hole is short to describe (initial state plus elapsed time), yet the number of steps needed to actually produce it keeps climbing. So the interior volume tracks how hard the state is to make, not how much information it holds.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Hawking asked where the information that falls into a black hole goes after the hole evaporates; Susskind thinks the question left a bigger legacy than Hawking's answer.</li>
+<li>A basic principle of quantum mechanics is that information is never lost: knowing the present state lets you reconstruct the past, which is why black holes posed a paradox.</li>
+<li>The no-cloning theorem forbids copying quantum information; Susskind's way out is that copying is harmless if no observer can ever see both the inside and the outside copy.</li>
+<li>Black hole complementarity borrows Bohr's logic: like Heisenberg's position and velocity, measuring outside rules out measuring inside, so "where is the information" is not a good question.</li>
+<li>The holographic principle rests on one argument: cramming too much information into a region makes a bigger black hole, so information is capped by area and a volume can be described by its boundary.</li>
+<li>Gerard 't Hooft's 1993 holography paper went nearly unread because its title said "dimensional reduction"; Susskind's version, with "hologram" in the title, got noticed.</li>
+<li>Maldacena's AdS/CFT made holography exact: a quantum field theory without gravity on the boundary is equivalent to a spacetime with gravity and one extra dimension.</li>
+<li>Susskind argues gravity is not obtained by "quantizing" a classical theory; quantum mechanics and gravity are so closely tied that the theory should be quantum from the start.</li>
+<li>Susskind proposed in 2014 that the growth of a black hole's interior volume corresponds to the growing complexity of its evolution, the minimum number of steps needed to reach its state.</li>
+<li>Black hole complementarity is isomorphic to linearizability in distributed systems: multiple internal replicas are fine as long as no observer can see a contradiction.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=XTSdPSOcdjI">Episode 45: Leonard Susskind on Quantum Information, Quantum Gravity, and Holography</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/1905.08255">Penington, Entanglement Wedge Reconstruction and the Information Paradox (2019)</a></span><span class="d">Basis for the first fact-check.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/quant-ph/0110141">Lloyd, Computational Capacity of the Universe (2002)</a></span><span class="d">Basis for the second fact-check.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2302.07897">Kobrin et al., Comment on "Traversable wormhole dynamics on a quantum processor" (2023)</a></span><span class="d">Basis for the 2022 experiment in the third fact-check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-04</footer>
+</div>
+</body></html>
