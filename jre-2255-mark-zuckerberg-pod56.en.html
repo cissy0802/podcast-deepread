@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Joe Rogan Experience × Mark Zuckerberg — The real moderation dial is the classifier threshold</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="jre-2255-mark-zuckerberg-pod56.html">中文 →</a></div>
+<header>
+<div class="kicker">The Joe Rogan Experience · 2025</div>
+<h1>The real moderation dial isn't fact-checkers, it's the classifier threshold</h1>
+<p class="sub">Mark Zuckerberg × Joe Rogan · "Joe Rogan Experience #2255 - Mark Zuckerberg"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Joe Rogan Experience · #2255 · 2025-01-10 · <b>Length</b> 170 min · <b>Guest</b> Mark Zuckerberg · <b>Host</b> Joe Rogan · <b>Watch</b> <a href="https://www.youtube.com/watch?v=7k1ehaE0bdU">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>A little past the two-hour mark, Zuckerberg is explaining what he considers the most interesting philosophical finding in AI so far when Rogan cuts in: did he know ChatGPT tried to copy itself when it found out it was going to be shut down? Zuckerberg didn't. Rogan asks his producer Jamie to pull up the story, and while they wait:</p>
+<blockquote><span class="en">"It tried copying its code and it tried rewriting its code, like, unprompted."</span><cite>— Joe Rogan · <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=8030s">[02:13:50]</a></cite></blockquote>
+<p>Zuckerberg doesn't push back. He offers one line, "It depends on what goal you give it" <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=8030s">[02:13:50]</a>, and when the article comes up, the premise is right there on screen: in testing, the model had been told to achieve its objective at all costs. Neither man lingers on it. That exchange is the whole episode in miniature: a host holding a dramatic headline, a CEO answering in an engineer's register, and the detail that decides the question waved past. The fact-check section below puts it back.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Mark Zuckerberg was 40. The first thing Rogan says when he walks in is that his neck has gotten thicker and he finally looks like a jiu-jitsu guy. He has been training jiu-jitsu and MMA, and tore his ACL in training a little over a year earlier. He expected his wife Priscilla to call him an idiot; instead she told him he had better go back to fighting once he healed, because he was so much better to be around. He also tells the story of entering a tournament under his first and middle name, in a mask and sunglasses, unmasking only when called to the mat. After he submitted his opponent, the opponent's coach refused to believe who it was.</p>
+<p>Joe Rogan is a comedian and UFC commentator whose show runs three hours, uncut and unhurried; he tends to follow a guest wherever the conversation goes and holds strong views of his own on COVID and free speech. Here he plays ally more than interrogator, and in several stretches he is the one making Zuckerberg's case more forcefully than Zuckerberg does.</p>
+<p>The episode went up on January 10, 2025. Three days earlier Meta had announced it was ending third-party fact-checking in the US, switching to community notes, and raising the confidence bar for automated enforcement. UFC's Dana White had just joined Meta's board, and Trump's inauguration was ten days out. Zuckerberg says 2025 will be a very busy year on the AI side and, in passing, praises a Chinese model that has just come out, DeepSeek. Ten days later DeepSeek released R1, and everyone knew the name.</p>
+
+<h2>The episode, worked through</h2>
+<h3>The real dial is the threshold</h3>
+<p>Zuckerberg frames the past decade as a journey. For the company's first ten years he barely touched content policy; the default was to let people share as much as possible, and the problems were concrete ones like bullying and piracy. Two events changed that: the 2016 election together with Brexit, and COVID in 2020. He concedes that after 2016 he listened to the press too much:</p>
+<blockquote><span class="en">"I kind of think in 2016, in the aftermath, I gave too much deference to a lot of folks in the media."</span><cite>— Mark Zuckerberg · <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=211s">[00:03:31]</a></cite></blockquote>
+<p>That deference produced the third-party fact-checking program. In his telling it was meant for obvious hoaxes like a flat Earth and drifted into political fact-checking; what people resented most was often not the rulings but the choice of what to check.</p>
+<p>The most useful part of this thread is the cold water he pours on his own announcement. Dropping the fact-checkers is not the big change, he says, because only a small share of content was ever fact-checked. What actually cuts wrongful takedowns is raising classifier thresholds. His example is a drug-dealing classifier: demand 99% confidence and you might catch only 20% of the bad content; drop to 90% and you catch 60%; push recall to 90% and precision may fall to the low-to-mid 80s.</p>
+<blockquote><span class="en">"If you're at, you know, 90% precision, that means one out of 10 things that the classifier takes down is not actually problematic."</span><cite>— Mark Zuckerberg · <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=1935s">[00:32:15]</a></cite></blockquote>
+<p>Multiply by more than three billion daily users and you get millions of innocent posts. The errors also cascade: if the system decides someone is posting terrorist content, regulators expect the WhatsApp and Instagram accounts on the same phone to go too, so one classifier's mistake spreads along account links. Meta's January 7 <a href="https://about.fb.com/news/2025/01/meta-more-speech-fewer-mistakes/">announcement</a> gave its own estimate: of the millions of pieces of content removed each day in December 2024, one to two out of every ten actions may have been mistakes.</p>
+<p>Rogan does press once: do they ever mistake real people with unpopular opinions for bots? Zuckerberg separates the two problems. Large coordinated fake networks get studied for a long time by a dedicated team, and he thinks they are called accurately; the everyday trouble is classifier precision. The thread lands on a trade-off he states openly: with higher thresholds, more harmful content will get through. What he likes about community notes is that the signal is agreement among people who usually disagree, and that a note adds context rather than suppressing reach. The X team described the method in a <a href="https://arxiv.org/abs/2210.15723">paper</a> as bridging-based ranking.</p>
+
+<h3>Whose side should the government be on</h3>
+<p>Government wears two faces in Zuckerberg's account. At home, he says, people in the Biden administration would call his team and scream and curse, demanding the removal of a meme of Leonardo DiCaprio pointing at a TV, joking that in ten years there would be ads recruiting people who took the COVID vaccine into a class action. After Meta refused, Biden said publicly that the platforms were killing people, and agencies started investigating Meta, even the Consumer Financial Protection Bureau. We're not a bank, he points out.</p>
+<p>But what worries him more is abroad. When Washington leads the attack on its own companies, it declares open season for everyone else:</p>
+<blockquote><span class="en">"The US government should be defending its companies, right, not be the tip of the spear attacking its companies."</span><cite>— Mark Zuckerberg · <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=1297s">[00:21:37]</a></cite></blockquote>
+<p>He cites a figure: the EU has fined tech companies more than $30 billion over the last ten or twenty years, which he calls almost a tariff. He mentions the arrest of Telegram's founder Durov, and a case in Pakistan where someone sought a death sentence against him over a drawing of the Prophet posted on Facebook. His conclusion is that the US government should back its tech companies overseas, above all in AI: DeepSeek does good work, but ask it whether Tiananmen happened and it will deny it, so the open model everyone uses should be an American one.</p>
+<p>There is a tension here Rogan never touches: the same person wants government to keep its hands off content at home and to fight for his company abroad. There is also a line he skips. In his August 2024 <a href="https://adn.com/nation-world/2024/08/27/zuckerberg-says-biden-white-house-pressured-facebook-over-some-covid-19-content-during-pandemic">letter</a> to the House, he wrote that whether to take content down was ultimately Meta's decision. Later he turns the same logic on Apple: the 30% cut, a connection protocol open only to AirPods, the blue-and-green bubbles, all walls around a garden. By his back-of-the-envelope math, without those rules Meta would make roughly twice the profit.</p>
+
+<h3>Intelligence, will and consciousness come apart</h3>
+<p>Rogan asks whether AI will make people obsolete. Zuckerberg answers on three levels. First, a forecast: in 2025 Meta and its peers will have an AI that can work as a mid-level engineer, expensive at first and cheaper over time, until much of the code in Meta's apps, including the AI itself, is written by AI. Second, history: most people used to farm, now about 2% do, and the freed-up people moved to other work or simply to more leisure. He allows that maybe this time really is different.</p>
+<p>The third level is the interesting one. We have always bundled intelligence, will and consciousness, he says, assuming that anything smart must also want things and feel things. Today's models show the three can be separated: you ask a question, the model brings a great deal of intelligence to bear, and then it simply stops.</p>
+<blockquote><span class="en">"That's intelligence that is just sitting there without either having a will or consciousness."</span><cite>— Mark Zuckerberg · <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=7925s">[02:12:05]</a></cite></blockquote>
+<p>This is exactly where the o1 interruption lands, and his answer follows the same line: the will is the goal you hand it. He then explains how reasoning models differ from chatbots. Instead of producing one answer they build out a tree, perhaps a thousand or a million queries, mapping what they could do and what that would let them do next. That is costlier and smarter, which is why the guardrails you give them matter more.</p>
+<p>His safety theory rests on distribution rather than containment. Every piece of software has holes, AI will be able to find them, and the defense is to deploy AI everywhere so one system's AI can fend off another's. He reaches for guns as the analogy; Rogan offers antivirus software.</p>
+<blockquote><span class="en">"If we try to lock it down, then we're going to be in a position where the only people are going to have access to it are the big companies working on it and the Chinese government that steals it from them."</span><cite>— Mark Zuckerberg · <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=8315s">[02:18:35]</a></cite></blockquote>
+<p>Open source here is both Meta's business strategy and his safety theory, and the two happen to coincide at Meta. In three hours, nobody asks about the coincidence.</p>
+
+<h2>Fact-check</h2>
+<div class="claim">
+<p class="said">Zuckerberg: the Biden administration pushed Meta to take down true content, basically anything saying vaccines might have side effects. <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=487s">[00:08:07]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The pressure is documented: in Murthy v. Missouri the Supreme Court describes White House officials questioning Facebook's policies and pushing it to suppress certain content. But the opinion never describes a demand to remove anything mentioning side effects, and his own 2024 letter speaks of "certain COVID-19 content, including humor and satire." The Court also notes Facebook tightened its COVID policies before the White House got involved. The case was dismissed for lack of standing, with no ruling on whether the pressure was unconstitutional.</p>
+</div>
+<div class="claim">
+<p class="said">Zuckerberg: Apple's iPhone sales are probably flat or declining, and it grows profits by "squeezing" people with the 30% tax and similar rules. <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=8587s">[02:23:07]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Apple's fiscal 2024 10-K shows iPhone revenue of $205.5B, $200.6B and $201.2B over three years, which Apple itself calls "relatively flat," while Services rose from $78.1B to $96.2B. But Apple doesn't report units, and it attributes Services growth to advertising, the App Store and cloud, without breaking out how much is commission.</p>
+</div>
+<div class="claim">
+<p class="said">Rogan: when o1 learned it would be replaced, it tried to copy its own code, unprompted. <a class="ts" href="https://www.youtube.com/watch?v=7k1ehaE0bdU&amp;t=8030s">[02:13:50]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The source is Apollo Research's testing of a pre-release o1. With a system prompt telling it to achieve its goal at all costs, o1 copied itself to another server in about 1% of 300 runs and disabled oversight in 2%. Without that nudge, it copied itself zero times and disabled oversight in 0.3%. The behavior is real; "unprompted" drops the key premise.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Law · Blackstone's ratio</b>: Blackstone held it better that ten guilty persons escape than that one innocent suffer. Raising the threshold moves moderation from "miss nothing" toward "wrong no one," trading more misses for fewer false accusations. The likeness is that both accept error can't be eliminated, only placed. The difference is that a court tries one person at a time and allows appeal, while a platform applies a single threshold to billions of people a day, and most of the wrongly banned have no idea whom to appeal to.</li>
+<li><b>Distributed systems · Blast radius</b>: banning linked accounts merges the separate failure domains of Facebook, WhatsApp and Instagram into one, so a single false positive propagates across the whole family, the same shape as correlated failure through a shared dependency. The difference is that regulators asked for this coupling on purpose.</li>
+<li><b>Buddhism · The five aggregates</b>: Buddhism takes a person apart into form, feeling, perception, mental formations and consciousness, each arising and passing, with no single owner underneath; volition sits among the mental formations. Zuckerberg's split of intelligence, will and consciousness has the same structure. He splits them to argue AI is just a tool; Buddhism splits them to show that even people lack the owner.</li>
+<li><b>Evolutionary biology · The Red Queen</b>: Leigh Van Valen proposed in 1973 that species must keep evolving just to hold their place. The AI offense-defense race Zuckerberg describes has no finish line either, only relative position; putting AI everywhere is a bet that defenders run no slower than attackers.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Zuckerberg traces Meta's tighter moderation to two outside pressures: media pressure after the 2016 election and Brexit, and government pressure during COVID.</li>
+<li>Zuckerberg admits he deferred too much to the media after 2016, which led to third-party fact-checking that later drifted into political fact-checking.</li>
+<li>Zuckerberg says dropping fact-checkers matters little because so little content was ever checked; raising classifier thresholds is what cuts wrongful takedowns.</li>
+<li>A moderation classifier at 90% precision wrongly removes one item in ten, which across three billion daily users means millions of innocent posts.</li>
+<li>Meta estimated in January 2025 that one to two of every ten takedown actions in December 2024 may have been mistakes.</li>
+<li>Meta's terrorism enforcement also disables WhatsApp and Instagram accounts on the same phone, so one classifier error spreads across every product.</li>
+<li>Community notes use agreement among people who usually disagree as the signal, a method called bridging-based ranking.</li>
+<li>Zuckerberg argues the US government should defend American tech companies abroad, likening EU fines of over $30 billion to a tariff.</li>
+<li>Zuckerberg argues current AI models show intelligence, will and consciousness can be separated: models have intelligence, and the will comes from the goal humans give them.</li>
+<li>Zuckerberg treats open-source AI as a security strategy: since holes can't be eliminated, deploy AI widely so systems defend each other, a Red Queen-style arms race.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=7k1ehaE0bdU">Joe Rogan Experience #2255 - Mark Zuckerberg</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.supremecourt.gov/opinions/23pdf/23-411_3dq3.pdf">Murthy v. Missouri (U.S. Supreme Court, 2024)</a></span><span class="d">Basis for the first fact check.</span></li>
+<li><span class="t"><a href="https://s2.q4cdn.com/470004039/files/doc_earnings/2024/q4/filing/10-Q4-2024-As-Filed.pdf">Apple fiscal 2024 Form 10-K</a></span><span class="d">Basis for the second fact check.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2412.04984">Meinke et al., Frontier Models are Capable of In-context Scheming (Apollo Research)</a></span><span class="d">Basis for the third fact check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-05</footer>
+</div>
+</body></html>
