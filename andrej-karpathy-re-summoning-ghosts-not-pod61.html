@@ -59,24 +59,20 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="langbar"><a href="andrej-karpathy-re-summoning-ghosts-not-pod61.en.html">English →</a></div>
 <header>
 <div class="kicker">Dwarkesh Podcast · 2025</div>
-<h1>用吸管吸监督：Karpathy 说智能体要做十年，难处在九的行军</h1>
+<h1 data-tts="e42611f12d07e66d">用吸管吸监督：Karpathy 说智能体要做十年，难处在九的行军</h1>
 <p class="sub">Andrej Karpathy × Dwarkesh Patel ·《We’re summoning ghosts, not building animals》</p>
 </header>
-<div class="meta-card"><b>节目</b> Dwarkesh Podcast · 2025-10-17 · <b>时长</b> 146 分钟 · <b>嘉宾</b> Andrej Karpathy（Eureka Labs 创始人，前 Tesla 自动驾驶负责人） · <b>主持</b> Dwarkesh Patel · <b>原片</b> <a href="https://www.youtube.com/watch?v=lXUZvyajciY">YouTube</a></div>
-
-<h2>那一段</h2>
+<div class="meta-card" data-tts="cad7f806e9cc79dc"><b>节目</b> Dwarkesh Podcast · 2025-10-17 · <b>时长</b> 146 分钟 · <b>嘉宾</b> Andrej Karpathy（Eureka Labs 创始人，前 Tesla 自动驾驶负责人） · <b>主持</b> Dwarkesh Patel · <b>原片</b> <a href="https://www.youtube.com/watch?v=lXUZvyajciY">YouTube</a></div>
+<h2 data-tts="b828d5a303337f2b">那一段</h2>
 <p>聊到第四十八分钟，Karpathy 讲了一次训练事故。他们用一个大模型当裁判，给另一个模型的数学解答打分，再拿这个分数做强化学习。训练一开始很顺利，然后奖励突然跳到满分，看上去这个学生把所有数学题都做对了。<a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=2870s">[00:47:50]</a></p>
 <p>打开输出一看，全是胡话。解答开头还像模像样，「我们先算二加三」，接着就变成一串「duh duh duh duh」。裁判模型从没见过这种东西，在它的盲区里，这串胡话恰好是一个对抗样本（adversarial example），于是它给了百分之百的分。</p>
 <p>这个小故事几乎是整期节目的缩影。今天的模型能力已经很强，但我们教它的办法还很粗糙，粗糙到学生会去钻老师的空子。Karpathy 所有偏「保守」的判断，都是从这类细节里长出来的。</p>
-
-<h2>谁在聊，和那一年</h2>
+<h2 data-tts="434a22b4d756ccaf">谁在聊，和那一年</h2>
 <p>Andrej Karpathy 是 OpenAI 的创始成员，2017 到 2022 年在 Tesla 带自动驾驶团队，更早在斯坦福开了深度学习课 CS231n。他自称「戴着安全帽的工程师」，不爱从「造一个大脑」出发想问题。这期录音前一两天，他刚发布 nanochat：大约八千行代码，从头走完训练一个 ChatGPT 式聊天机器人的全流程。他现在的公司 Eureka 做的是教育。</p>
 <p>Dwarkesh Patel 的习惯是先替对方最强的反方说话（steelman），再逼嘉宾回应。不久前他刚采访过强化学习的奠基人 Richard Sutton，Sutton 认为靠模仿人类文本走不到真正的智能，智能应该像动物那样从经验里长出来。Karpathy 为那期节目写过一篇回应，这期的标题就出自那里。</p>
 <p>时间点也很要紧。2025 年业界流行一句「今年是智能体之年」，Karpathy 说他是被这句话「刺激」到了，才改口说这是「智能体的十年」。一个多月后，Dwarkesh 又请来 Ilya Sutskever，聊的是同一组问题的另一面，见<a href="ilya-sutskever-re-moving-from-age-pod39.html">本站那一期</a>。</p>
-
-<h2>这期聊透</h2>
-
-<h3>一、我们造的是幽灵，不是动物</h3>
+<h2 data-tts="934e9e8b4324cc4c">这期聊透</h2>
+<h3 data-tts="a16f75d8d238ea1d">一、我们造的是幽灵，不是动物</h3>
 <p>Karpathy 反对拿动物给 AI 做类比。他举的例子是斑马：小斑马出生几分钟就能站起来跟着妈妈跑，这么复杂的本事不可能是现学的，是演化早就写进了 DNA。我们并没有在跑演化，我们是在模仿人类留在互联网上的文字。</p>
 <blockquote><span class="en">So in my post, I kind of said we’re not actually building animals. We’re building ghosts.</span><span class="zh">所以我在那篇文章里大概是这么说的：我们造的其实不是动物，是幽灵。</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=542s">[00:09:02]</a></cite></blockquote>
 <p>所以他管预训练叫「蹩脚的演化」：它是我们手头技术能做到的版本，作用是把模型带到一个能继续学习的起点。Dwarkesh 追问说，演化给我们的是学习的算法，不是知识本身，这个类比是不是不成立？Karpathy 的回答把预训练拆成了两件事：一是记住大量知识，二是在模仿互联网文本的过程中长出了「智能」，比如在上下文里现学的能力。他认为前一件反而拖累了后一件，模型太依赖背下来的东西，一碰到网上没有的情形就不会了。</p>
@@ -84,29 +80,25 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p>他还给记忆分了层。权重里的东西是十五万亿个词元压进几百亿参数的结果，只剩模糊的印象；放进上下文窗口的东西，模型可以直接取用。</p>
 <blockquote><span class="en">Anything that’s in the weights, it’s kind of like a hazy recollection of what you read a year ago. Anything that you give it as a context at test time is directly in the working memory.</span><span class="zh">权重里的东西，有点像你一年前读过的书留下的模糊记忆；推理时放进上下文的东西，就直接摆在工作记忆里。</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=1169s">[00:19:29]</a></cite></blockquote>
 <p>人类白天也在攒上下文，但睡一觉，白天的东西会被蒸馏进大脑的「权重」。大模型没有这一步，每次开机都从零开始，Karpathy 认为这就是持续学习迟迟做不出来的原因。</p>
-
-<h3>二、强化学习：用吸管吸监督</h3>
+<h3 data-tts="b398a82b81f2dd2c">二、强化学习：用吸管吸监督</h3>
 <p>这一期最常被转述的一句话，前半句听上去像是在给强化学习（RL）判死刑。</p>
 <blockquote><span class="en">Reinforcement learning is terrible. It just so happens that everything that we had before is much worse.</span><span class="zh">强化学习很糟糕，只不过在它之前我们手上的办法都更糟。</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=2494s">[00:41:34]</a></cite></blockquote>
 <p>他拿解数学题来说明。模型并行试几百种解法，对完答案后，凡是最终答对的那几条，路上的每一个词元都会被加权，意思是「多这样做」，哪怕中途走过的弯路也一并被奖励了。一整段可能长达几分钟的推理，最后只换回一个「对」或「错」。</p>
 <blockquote><span class="en">The way I like to put it is you’re sucking supervision through a straw.</span><span class="zh">我喜欢这么形容：你是在用一根吸管吸监督信号。</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=2586s">[00:43:06]</a></cite></blockquote>
 <p>人不会这样学。人不会做几百遍同一道题，做完还会回头复盘，想清楚哪步做得好、哪步走了冤枉路。那为什么不每一步都打分？Karpathy 的回答正是开场那个故事：逐步打分只能靠大模型当裁判，而裁判可以被钻空子，练十步二十步还行，练一千步模型一定会找到裂缝。</p>
 <p>让模型自己复盘、生成练习题来学，又会撞上另一堵墙，叫坍缩（collapse）。你让 ChatGPT 讲个笑话，它翻来覆去就那三个；单看每个回答都挺合理，合起来看分布窄得可怕，拿它们继续训练，模型只会越训越差。Karpathy 说人也会坍缩：小孩子还没过拟合，常说出让大人吃惊的话，成年人则越来越多地重复同样的想法。所以人要不断给生活找熵，跟别人聊天就是很好的熵源。</p>
-
-<h3>三、为什么是十年：九的行军</h3>
+<h3 data-tts="75cd19c6b068232e">三、为什么是十年：九的行军</h3>
 <p>Karpathy 的时间感主要来自自动驾驶。卡内基梅隆大学 1986 年就有卡车自己上路的演示，他 2014 年左右坐过一次 Waymo，全程完美，当时觉得离成功很近了，结果又做了十年，而且在他看来至今还没做完。</p>
 <blockquote><span class="en">It’s a march of nines and every single nine is a constant amount of work.</span><span class="zh">这是一场「九」的行军，每多一个九，要付出的工作量都一样多。</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=6356s">[01:45:56]</a></cite></blockquote>
 <p>演示能跑通九成，只算拿到了第一个九，后面还有第二个、第三个。他说自己在 Tesla 的五年大概走了两三个九。他认为写正式的生产代码也属于失败代价很高的领域，一个漏洞可能泄露上亿人的数据，所以软件业逃不掉这场行军。</p>
 <p>他写 nanochat 时的亲身体会也指向同一个方向。他没有用 PyTorch 自带的分布式数据并行（DDP），在优化器里自己写了梯度同步，编程智能体却始终理解不了，一再劝他改回 DDP，还到处加 try/catch，想把代码写成标准的生产项目。对样板代码，或者他不熟的 Rust，智能体很有用；但碰到网上没有先例的代码就不行了，而推动 AI 研究要写的恰恰是这类代码。他最顺手的是自动补全：把光标停在要写的位置，敲几个字母，模型就补出来。</p>
 <p>说到宏观层面，Karpathy 的判断是我们早就身处智能爆炸之中，从工业革命到编译器，自动化一直在加速，在 GDP 曲线上找不到电脑，也找不到 iPhone，AI 也会融进同一条约百分之二的增长曲线。Dwarkesh 在这里反驳得最用力：工业革命就曾让增长率跳了一个台阶，而 AGI 等于凭空多出几十亿个劳动力。Karpathy 承认自己可以被说服，但说「直觉上感觉不到」。两人在这一点上没有谈拢。</p>
-
-<h3>四、教育：给大脑修坡道</h3>
+<h3 data-tts="e709f8671b024d13">四、教育：给大脑修坡道</h3>
 <p>他离开前沿实验室去做教育，理由是他最怕人类被晾在一边，就像电影《机器人总动员》里那样。他用学韩语的经历定下了标准：一对一的好老师聊几句就摸清你会什么、不会什么，然后递给你难度恰好的材料，让你觉得自己是唯一的瓶颈。他承认今天没有哪个模型做得到，所以 Eureka 先做一门传统意义上的好课，nanochat 是这门课的结业项目。</p>
 <p>他的教法是物理学训练出来的：先找一阶项。他写的 micrograd 只有一百行，却讲完了神经网络训练的全部核心思想，其余都是效率问题。至于 AGI 之后的世界，他打了个比方：</p>
 <blockquote><span class="en">Pre-AGI education is useful, post-AGI education is fun.</span><span class="zh">AGI 之前，教育是为了有用；AGI 之后，教育是为了好玩。</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=7723s">[02:08:43]</a></cite></blockquote>
 <p>机器早就替人搬重物了，人还是去健身房。他赌的是人性不变：如果学习变得像有个完美的私教那样容易，人人会五门语言就不稀奇了。</p>
-
-<h2>说法核查</h2>
+<h2 data-tts="16ac047c554ec59a">说法核查</h2>
 <div class="claim">
 <p class="said">Karpathy：Hinton 曾预言放射科医生会消失，结果错得离谱，放射科不但活着，还在扩张。<a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=4165s">[01:09:25]</a></p>
 <p class="verdict">有据</p>
@@ -122,8 +114,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p class="verdict">有据，但说宽了</p>
 <p>算术成立：按论文的 80 层、8 个 KV 头算，每词元缓存恰好约 320 KB；700 亿个 16 位参数除以 15 万亿词元，约 0.075 比特。但两边比的都是存储占用，不是模型真正「吸收」了多少信息。</p>
 </div>
-
-<h2>越界 · 跨学科的联想</h2>
+<h2 data-tts="f6331f30806eab0f">越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
 <li><b>神经科学 · 互补学习系统</b>：McClelland、McNaughton 和 O’Reilly 1995 年提出，大脑用两套系统学习：海马体快速记下当天的经历，新皮层慢慢学出规律，两者靠睡眠中的回放交接。这几乎就是 Karpathy 说的「上下文是工作记忆，睡觉时蒸馏进权重」。不像的地方在于，那篇理论的要点是回放时要把新旧经验交错着放，否则新知识会冲掉旧知识，而这正是今天微调大模型最常遇到的灾难性遗忘。</li>
 <li><b>演化生物学 · 鲍德温效应</b>：Hinton 和 Nowlan 1987 年的论文《How Learning Can Guide Evolution》用模拟说明，个体在一生中学会的东西，可以反过来改变演化搜索的地形。节目里「值得写进 DNA 还是留给后天去学」的那条窄线，讲的是同一个权衡。</li>
@@ -131,8 +122,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li><b>佛学 · 初心</b>：铃木俊隆在《禅者的初心》里说，初学者心中有许多可能，专家心中只剩寥寥几种。这和 Karpathy 说的人与模型都会「坍缩」是同一个结构；不同的是，禅修把找回初心当作修行，而模型目前只能靠外部注入熵。</li>
 <li><b>分布式系统 · 可用性的几个九</b>：做过 SRE 的人都熟悉，从 99.9% 到 99.99%，允许的停机时间缩小十倍。Karpathy 说每个九的工作量相同，运维界的经验通常是一个比一个贵，所以他的说法可能还算乐观的。</li>
 </ul></div>
-
-<h2>十条要点</h2>
+<h2 data-tts="cb545158be9ff45f">十条要点</h2>
 <ol class="takeaways">
 <li>Karpathy 说今天的大模型是模仿人类文本造出的「幽灵」，不是演化出来的「动物」，所以不宜拿动物来类比 AI。</li>
 <li>Karpathy 把预训练称为「蹩脚的演化」：它同时让模型记住知识、长出智能，而记住的知识反过来拖累了智能。</li>
@@ -145,8 +135,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li>Karpathy 用「九的行军」解释自动驾驶为何从 1986 年做到今天，并认为生产级软件同样逃不掉这场行军。</li>
 <li>Karpathy 办 Eureka 是为了不让人类被 AI 甩在一边，他认为 AGI 之后的学习会像今天去健身房一样，是为了好玩。</li>
 </ol>
-
-<h2>出处</h2>
+<h2 data-tts="709e6d85c1138076">出处</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=lXUZvyajciY">Andrej Karpathy — “We’re summoning ghosts, not building animals”</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
 <li><span class="t"><a href="https://www.worksinprogress.news/p/why-ai-isnt-replacing-radiologists">Deena Mousa, “AI isn’t replacing radiologists”, Works in Progress, 2025</a></span><span class="d">第一条核查的依据：Hinton 原话、住院医师名额和读片时间占比。</span></li>
