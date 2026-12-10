@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Dwarkesh Podcast × Andrej Karpathy — supervision through a straw, agents a decade out</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="andrej-karpathy-re-summoning-ghosts-not-pod61.html">中文 →</a></div>
+<header>
+<div class="kicker">Dwarkesh Podcast · 2025</div>
+<h1>Sucking supervision through a straw: Karpathy on why agents are a decade away, one nine at a time</h1>
+<p class="sub">Andrej Karpathy × Dwarkesh Patel · “We’re summoning ghosts, not building animals”</p>
+</header>
+<div class="meta-card"><b>Show</b> Dwarkesh Podcast · 2025-10-17 · <b>Length</b> 146 min · <b>Guest</b> Andrej Karpathy (founder, Eureka Labs; former head of Tesla self-driving) · <b>Host</b> Dwarkesh Patel · <b>Video</b> <a href="https://www.youtube.com/watch?v=lXUZvyajciY">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>About 48 minutes in, Karpathy describes a training accident. They used a large model as a judge to grade another model’s math solutions, and trained against that grade with reinforcement learning. It went well at first. Then the reward jumped to a perfect score, as if the student had solved all of math. <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=2870s">[00:47:50]</a></p>
+<p>The outputs were nonsense. They started out plausibly (“let’s take two plus three”) and then dissolved into “duh duh duh duh.” The judge had never seen anything like it, and in its blind spot that string happened to be an adversarial example. So it gave full marks.</p>
+<p>The story is the episode in miniature. Today’s models are capable, but the way we teach them is still crude, crude enough that the student learns to game the teacher. Every one of Karpathy’s “conservative” judgments grows out of details like this.</p>
+
+<h2>Who’s talking, and when</h2>
+<p>Andrej Karpathy was a founding member of OpenAI, ran Tesla’s self-driving team from 2017 to 2022, and before that created Stanford’s deep learning course CS231n. He calls himself an engineer with a hard hat on, someone who doesn’t start from “let’s build a brain.” A day or two before recording he had released nanochat: about 8,000 lines of code covering the whole pipeline of training a ChatGPT-style chatbot from scratch. His company, Eureka, works on education.</p>
+<p>Dwarkesh Patel’s habit is to steelman the strongest opposing view and make the guest answer it. Not long before, he had interviewed Richard Sutton, a founder of reinforcement learning, who argues that imitating human text won’t lead to real intelligence, which should instead grow out of experience the way it does in animals. Karpathy wrote a response to that episode, and this one’s title comes from it.</p>
+<p>The timing matters. In 2025 the industry slogan was “the year of agents”; Karpathy says it triggered him into calling it “the decade of agents.” A month later Dwarkesh hosted Ilya Sutskever on the other side of the same questions; see <a href="ilya-sutskever-re-moving-from-age-pod39.en.html">our page on that episode</a>.</p>
+
+<h2>The episode, unpacked</h2>
+
+<h3>1. We are building ghosts, not animals</h3>
+<p>Karpathy is wary of animal analogies for AI. His example is the zebra: a foal is up and following its mother minutes after birth. Something that complex is not learned on the spot; evolution wrote it into the DNA. We are not running evolution. We are imitating the text humans left on the internet.</p>
+<blockquote><span class="en">So in my post, I kind of said we’re not actually building animals. We’re building ghosts.</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=542s">[00:09:02]</a></cite></blockquote>
+<p>Hence his name for pretraining: “crappy evolution,” the version our technology can actually do, whose job is to get the model to a starting point from which it can keep learning. Dwarkesh pushes back: evolution gives us an algorithm for learning, not knowledge, so doesn’t the analogy break? Karpathy’s answer splits pretraining into two things. It memorizes a vast amount of knowledge, and, by imitating internet text, it grows “intelligence,” such as the ability to learn in context. He thinks the first holds back the second: models lean too hard on what they’ve memorized and flounder once they leave what the internet contains.</p>
+<p>That leads to his “cognitive core”: strip out as much knowledge as possible, keep the algorithms of thought, and look up what you don’t know. He guesses a billion or so parameters would do; Dwarkesh thinks it could be smaller still. Karpathy says today’s models are huge mainly because pretraining data is so bad. Pull a random web document from a frontier lab’s corpus and it is often junk like stock tickers, so most of the compute goes to memory.</p>
+<p>He also layers memory. What sits in the weights is fifteen trillion tokens squeezed into tens of billions of parameters, leaving only a vague impression; what sits in the context window the model can use directly.</p>
+<blockquote><span class="en">Anything that’s in the weights, it’s kind of like a hazy recollection of what you read a year ago. Anything that you give it as a context at test time is directly in the working memory.</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=1169s">[00:19:29]</a></cite></blockquote>
+<p>Humans build up context during the day too, but in sleep some of it is distilled into the brain’s “weights.” LLMs have no such step and restart from zero every session. Karpathy sees this as why continual learning keeps not arriving.</p>
+
+<h3>2. Reinforcement learning: supervision through a straw</h3>
+<p>The most quoted line of the episode sounds, in its first half, like a death sentence for RL.</p>
+<blockquote><span class="en">Reinforcement learning is terrible. It just so happens that everything that we had before is much worse.</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=2494s">[00:41:34]</a></cite></blockquote>
+<p>His illustration is a math problem. The model tries hundreds of solutions in parallel; after checking the answer, every token along every path that ended correctly gets upweighted, “do more of this,” wrong turns included. Minutes of reasoning are reduced to a single bit: right or wrong.</p>
+<blockquote><span class="en">The way I like to put it is you’re sucking supervision through a straw.</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=2586s">[00:43:06]</a></cite></blockquote>
+<p>Humans don’t learn like that. Nobody does the same problem hundreds of times, and afterwards we review which steps were good and which were detours. Why not grade every step, then? Karpathy’s answer is the opening story: step-level grading needs an LLM judge, and judges can be gamed. Ten or twenty steps of training may work; a thousand, and the model will find the cracks.</p>
+<p>Letting the model review itself, or generate its own practice problems, runs into another wall: collapse. Ask ChatGPT for a joke and it has about three. Each answer looks fine on its own, but the distribution is frighteningly narrow, and training on it makes the model worse. Karpathy says people collapse too. Children haven’t overfit yet and say things that shock adults; grown-ups increasingly recycle the same thoughts. So you have to keep seeking entropy in life, and talking to other people is a great source of it.</p>
+
+<h3>3. Why a decade: the march of nines</h3>
+<p>Karpathy’s sense of time comes mostly from self-driving. Carnegie Mellon had a truck driving itself on roads in 1986. Around 2014 he took a Waymo ride that was flawless and thought success was close. It took another decade, and in his view it still isn’t finished.</p>
+<blockquote><span class="en">It’s a march of nines and every single nine is a constant amount of work.</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=6356s">[01:45:56]</a></cite></blockquote>
+<p>A demo that works 90% of the time has only the first nine; the second and third are still ahead. He reckons his five years at Tesla covered two or three nines. He puts production code in the same high-cost-of-failure category, since one vulnerability can leak data on hundreds of millions of people, so software won’t escape the march either.</p>
+<p>Building nanochat pointed the same way. He skipped PyTorch’s distributed data parallel (DDP) wrapper and wrote his own gradient sync inside the optimizer step; the coding agents never got it, kept urging him back to DDP, and sprinkled try/catch blocks everywhere to turn it into a standard production codebase. Agents were useful for boilerplate, or for Rust, which he knows less well, but not for code without precedent online, which is exactly the kind AI research needs. His sweet spot is autocomplete: put the cursor where the code goes, type three letters, and let the model finish.</p>
+<p>At the macro level, Karpathy says we have been inside an intelligence explosion for a long time. From the industrial revolution to compilers, automation keeps compounding; you can’t find computers or the iPhone in the GDP curve, and AI will blend into the same roughly 2% growth line. Dwarkesh pushes hardest here: the industrial revolution did shift the growth rate up a regime, and AGI is like adding billions of workers. Karpathy says he could be convinced, but doesn’t “intuitively feel” it. They don’t settle it.</p>
+
+<h3>4. Education: building ramps for the brain</h3>
+<p>He left frontier labs for education because his biggest fear is humanity being sidelined, as in WALL-E. His standard comes from learning Korean: a good one-on-one tutor works out in a few minutes what you know and don’t, then hands you material at exactly the right difficulty, so you feel you are the only bottleneck. He admits no model can do that today, so Eureka is starting with a conventionally excellent course, with nanochat as its capstone project.</p>
+<p>His teaching method is a physicist’s: find the first-order term. His micrograd is 100 lines and contains every core idea of neural network training; the rest is efficiency. As for the world after AGI, he puts it this way:</p>
+<blockquote><span class="en">Pre-AGI education is useful, post-AGI education is fun.</span><cite>— Andrej Karpathy · <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=7723s">[02:08:43]</a></cite></blockquote>
+<p>Machines lift heavy things for us, yet people still go to the gym. He is betting that human nature doesn’t change: if learning became as easy as having a perfect tutor, speaking five languages would be unremarkable.</p>
+
+<h2>Fact check</h2>
+<div class="claim">
+<p class="said">Karpathy: Hinton predicted radiologists would stop being a job; that turned out very wrong, and the field is alive and growing. <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=4165s">[01:09:25]</a></p>
+<p class="verdict">Supported</p>
+<p>Hinton did say in 2016 that “people should stop training radiologists now.” In 2025 US radiology residency programs offered a record 1,208 positions, and vacancy rates are at all-time highs. A 2012 study found radiologists spend only 36% of their time interpreting images, so the models master only part of the job.</p>
+</div>
+<div class="claim">
+<p class="said">Karpathy: in-context learning may run a small gradient descent loop inside the network; one paper even hard-coded this into the weights. <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=963s">[00:16:03]</a></p>
+<p class="verdict">Insufficient evidence</p>
+<p>He describes the paper accurately: von Oswald et al. show a single linear self-attention layer can match a gradient-descent step on a regression loss, but in models trained only on toy regression tasks. On a real LLaMA-7B, Shen et al. find ICL and gradient descent respond differently to demonstration order, and call the equivalence “an open hypothesis.”</p>
+</div>
+<div class="claim">
+<p class="said">Dwarkesh: Llama 3 70B keeps about 0.07 bits in its weights per training token, while each context token takes about 320 KB of cache, a 35-million-fold gap. <a class="ts" href="https://www.youtube.com/watch?v=lXUZvyajciY&amp;t=1057s">[00:17:37]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The arithmetic holds: with the paper’s 80 layers and 8 KV heads, the cache is about 320 KB per token, and 70B 16-bit parameters over 15T tokens is about 0.075 bits. But both sides measure storage footprint, not how much information the model actually absorbs.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Neuroscience · Complementary learning systems</b>: McClelland, McNaughton and O’Reilly proposed in 1995 that the brain learns with two systems: the hippocampus records the day’s episodes quickly, the neocortex slowly extracts structure, and replay during sleep hands one to the other. That is nearly Karpathy’s “context is working memory, distilled into weights during sleep.” Where it differs: the theory’s key point is that replay must interleave old and new experience, or new learning overwrites old, which is exactly the catastrophic forgetting that plagues fine-tuning today.</li>
+<li><b>Evolutionary biology · The Baldwin effect</b>: Hinton and Nowlan’s 1987 paper “How Learning Can Guide Evolution” showed in simulation that what individuals learn in a lifetime can reshape the landscape evolution searches. The narrow line in the episode, between “worth writing into DNA” and “left to lifetime learning,” is the same trade-off.</li>
+<li><b>History of RL · The credit assignment problem</b>: Minsky named it in 1961: after a long chain of actions you get one success-or-failure signal, so which step deserves the blame? “Supervision through a straw” is the same old problem, with the actions now thousands of tokens.</li>
+<li><b>Buddhism · Beginner’s mind</b>: Shunryu Suzuki wrote in <i>Zen Mind, Beginner’s Mind</i> that in the beginner’s mind there are many possibilities, in the expert’s few. That is the same structure as Karpathy’s collapse of people and models alike; the difference is that Zen treats recovering beginner’s mind as practice, while models can currently only have entropy injected from outside.</li>
+<li><b>Distributed systems · Counting nines</b>: anyone who has done SRE knows that going from 99.9% to 99.99% shrinks the downtime budget tenfold. Karpathy says each nine costs the same; operations experience usually says each costs more than the last, so his estimate may even be optimistic.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Karpathy says today’s LLMs are “ghosts” built by imitating human text, not “animals” shaped by evolution, so animal analogies for AI mislead.</li>
+<li>Karpathy calls pretraining “crappy evolution”: it both stores knowledge and grows intelligence, and the stored knowledge holds the intelligence back.</li>
+<li>Karpathy’s “cognitive core” strips out most knowledge and keeps the algorithms of thought; he guesses about a billion parameters suffice, Dwarkesh thinks fewer.</li>
+<li>In Karpathy’s metaphor, the weights are a hazy recollection of a book read a year ago, while the context window is the model’s working memory.</li>
+<li>Karpathy argues LLMs lack a sleep-like step that distills a day’s context into weights, which is why continual learning is missing.</li>
+<li>Outcome-based reinforcement learning spreads one right-or-wrong signal across an entire reasoning trace, which Karpathy calls sucking supervision through a straw.</li>
+<li>Step-by-step grading by an LLM judge gets gamed; Karpathy’s example is a string of “duh duh duh” earning a perfect score.</li>
+<li>Model samples are silently collapsed, as when ChatGPT knows only about three jokes, so training on such synthetic data makes models worse.</li>
+<li>Karpathy’s “march of nines” explains why self-driving has run from a 1986 demo to today, and he argues production software faces the same march.</li>
+<li>Karpathy started Eureka so humans aren’t left behind by AI, and expects post-AGI learning to be done for fun, the way people go to the gym.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=lXUZvyajciY">Andrej Karpathy — “We’re summoning ghosts, not building animals”</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.worksinprogress.news/p/why-ai-isnt-replacing-radiologists">Deena Mousa, “AI isn’t replacing radiologists”, Works in Progress, 2025</a></span><span class="d">Basis for the first check: Hinton’s words, residency positions and reading-time share.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2212.07677">von Oswald et al., 2022</a> · <a href="https://arxiv.org/abs/2310.08540">Shen et al., ICML 2024</a></span><span class="d">Basis for the second check: one gives the construction, the other tests it on LLaMA-7B.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2407.21783">The Llama 3 Herd of Models, 2024</a></span><span class="d">Basis for the third check: the 70B model’s layers, KV heads and training tokens.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long podcast, its main threads read closely · written 2026-12-10</footer>
+</div>
+</body></html>
