@@ -64,29 +64,29 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="meta-card"><b>节目</b> The Peterman Pod · 2026-06-08 · <b>时长</b> 88 分钟 · <b>嘉宾</b> Simon Peyton Jones · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=xcB_LF3cdqw">YouTube</a></div>
 
 <h2>那一段</h2>
-<p>Ryan Peterman 翻出 Simon Peyton Jones 早年演讲里的一个段子：有一版 GHC（Haskell 的主力编译器），遇到类型不对的文件，会先报错，然后把这个文件删掉。Peterman 觉得这简直是在敌视用户。</p>
+<p>Ryan Peterman 翻出 Simon Peyton Jones 早年演讲里的一个段子。那时有一版 GHC（Haskell 的主力编译器），遇到类型不对的文件，会先报错，然后把这个文件删掉。Peterman 觉得这简直是在敌视用户。</p>
 <p>Peyton Jones 笑着纠正，那不是设计，是 bug。它只在 Windows 上、只在编译不在当前目录的模块时才会触发，所以才溜进了正式版。更妙的是用户的反应。有人写信告诉他「GHC 会这样」，接着说不用担心，自己的办法很简单：</p>
 <blockquote><span class="en">I just copy all my files somewhere else before I compile and then I copy them back.</span><span class="zh">我每次编译前先把所有文件拷到别处，编译完再拷回来。</span><cite>— Peyton Jones 转述一位早期用户 · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4075s">[01:07:55]</a></cite></blockquote>
-<p>Peyton Jones 讲它，是想说明 Haskell 早期的用户愿意为了原则忍受很多。他那句老口号「avoid success at all costs」有两种断句：一种是「不惜代价求成功」这件事要避免，另一种是「不惜代价，避免成功」，因为用户一多就改不动了。如今后一种断句应验了：他说最近一两年花了好几周，只为让「能用 GHC 10.0 编译的包，换到 10.2 也照样能编译」这条看似理所当然的性质成立，而 GHC 从来没有过这个性质。</p>
+<p>Peyton Jones 讲它，是想说明 Haskell 早期的用户愿意为了原则忍受很多。他那句老口号「avoid success at all costs」有两种断句。一种是「不惜代价求成功」这件事要避免，另一种是「不惜代价，避免成功」，因为用户一多就改不动了。如今后一种断句应验了。他说最近一两年花了好几周，只为让「能用 GHC 10.0 编译的包，换到 10.2 也照样能编译」这条看似理所当然的性质成立，而 GHC 从来没有过这个性质。</p>
 
 <h2>谁在聊，和那一年</h2>
 <p>Simon Peyton Jones 是 Haskell 的共同创造者，在微软研究院做了多年研究，现在在 Epic Games 设计一门叫 Verse 的函数式逻辑语言（functional logic language）。他讲 SK 组合子时会兴奋地反问主持人「你不觉得这很神奇吗」，还说要是能共享屏幕，就当场让编译器把一段程序变成一棵 S 和 K 组成的树给你看。他也给台下从 14 岁中学生到量子力学教授的听众讲过「一切都是比特」。</p>
-<p>主持人 Ryan Peterman 的节目专访资深工程师和系统的创造者。这一期他功课做得很足，问题大多来自 Peyton Jones 历年的演讲，比如一段画质粗糙的老视频：Peyton Jones 在白板上画两根轴，一根是「有用—没用」，一根是「安全—危险」，把 C 放在有用而危险的一角，把 Haskell 放在安全而没用的对角。</p>
-<p>这期发布于 2026 年 6 月。一个月前，C++ 之父 Bjarne Stroustrup 刚在同一档节目里<a href="creator-c-bell-labs-negative-overhead-pod21.html">为 C++ 的安全性辩护</a>；与此同时，大模型已经在替人写大量代码。所以 Peterman 的问题绕不开两件事：内存不安全的语言还该不该用，以及在 AI 写代码的年代，强类型语言是负担还是红利。</p>
+<p>主持人 Ryan Peterman 的节目专访资深工程师和系统的创造者。这一期他功课做得很足，问题大多来自 Peyton Jones 历年的演讲，比如一段画质粗糙的老视频，Peyton Jones 在白板上画两根轴，一根是「有用—没用」，一根是「安全—危险」，把 C 放在有用而危险的一角，把 Haskell 放在安全而没用的对角。</p>
+<p>这期发布于 2026 年 6 月。一个月前，C++ 之父 Bjarne Stroustrup 刚在同一档节目里<a href="creator-c-bell-labs-negative-overhead-pod21.html">为 C++ 的安全性辩护</a>；与此同时，大模型已经在替人写大量代码。所以 Peterman 的问题绕不开两件事，一是内存不安全的语言还该不该用，二是在 AI 写代码的年代，强类型语言是负担还是红利。</p>
 
 <h2>这期聊透</h2>
 
 <h3>一个想法跑了四十年：用值编程，懒惰逼出了纯</h3>
-<p>Peyton Jones 给函数式编程下的定义只有一句话：用值编程，而不是用修改（mutation）编程。他最喜欢的比方是电子表格。A1 里写着「= A2 × A3 + 7」，没有人会问它先算哪一步，也没有程序计数器，公式只是在说「这个格子的值是什么」。</p>
-<p>他认为这样做的真正好处要等程序老了才看得出来。一段十年前写的代码，作者早已离职，几处地方都在读写同一个全局变量，你调换两行的顺序，深处某个读取就可能拿到意料之外的值。共享的可变状态是一种<strong>看不见的耦合</strong>。函数式编程把这种耦合逼到明面上，因为明面上的耦合很难受，人们自然会把程序写成互不干扰的模块。他对命令式程序员说：你们也想要这种隔离，我只是想让它可以被证明，而不是「我尽力了」。</p>
+<p>Peyton Jones 给函数式编程下的定义只有一句话，就是用值编程，而不是用修改（mutation）编程。他最喜欢的比方是电子表格。A1 里写着「= A2 × A3 + 7」，没有人会问它先算哪一步，也没有程序计数器，公式只是在说「这个格子的值是什么」。</p>
+<p>他认为这样做的真正好处要等程序老了才看得出来。一段十年前写的代码，作者早已离职，几处地方都在读写同一个全局变量，你调换两行的顺序，深处某个读取就可能拿到意料之外的值。共享的可变状态是一种<strong>看不见的耦合</strong>。函数式编程把这种耦合逼到明面上，因为明面上的耦合很难受，人们自然会把程序写成互不干扰的模块。他对命令式程序员说，你们也想要这种隔离，他只是想让它可以被证明，而不是停留在「我尽力了」。</p>
 <p>Haskell 和 OCaml 的分岔，是这期讲得最清楚的一段因果。OCaml 是严格求值（strict），参数先算好再调用函数，求值顺序是确定的，所以在里面直接打印东西完全没问题。Haskell 是惰性求值（lazy），参数只是一张「需要时再算」的欠条。如果允许 f 的两个参数分别打印 hello 和 goodbye，输出可能是先 hello、先 goodbye，或者什么都不打印。于是：</p>
 <blockquote><span class="en">Laziness forced Haskell to stay pure.</span><span class="zh">是惰性逼着 Haskell 一直保持纯。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=1832s">[00:30:32]</a></cite></blockquote>
-<p>他说 OCaml 的不纯同样是无心之果，当时没人觉得这是个选择。被逼着保持纯的 Haskell 后来找到了 monad：一个类型为 int → int 的函数不可能做任何输入输出，类型为 int → IO int 的才可以。副作用没有被禁止，而是被写进了类型里。他承认这要交税。比如对列表 map 一个会做 IO 的函数，你得到的只是一串还没执行的动作，必须再说清楚按什么顺序执行。他的立场是先从函数式出发，必要时再做命令式；主流的做法正相反，两边正往中间靠拢。他用一句话概括自己的赌注：</p>
+<p>他说 OCaml 的不纯同样是无心之果，当时没人觉得这是个选择。被逼着保持纯的 Haskell 后来找到了 monad。一个类型为 int → int 的函数不可能做任何输入输出，类型为 int → IO int 的才可以。副作用没有被禁止，而是被写进了类型里。他承认这要交税。比如对列表 map 一个会做 IO 的函数，你得到的只是一串还没执行的动作，必须再说清楚按什么顺序执行。他的立场是先从函数式出发，必要时再做命令式；主流的做法正相反，两边正往中间靠拢。他用一句话概括自己的赌注：</p>
 <blockquote><span class="en">when the limestone of imperative programming is worn away, the granite of functional programming will be revealed underneath.</span><span class="zh">等命令式编程这层石灰岩被风化掉，底下露出来的会是函数式编程的花岗岩。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=344s">[00:05:44]</a></cite></blockquote>
-<p>这个赌注最出人意料的落点是 Excel。他把 Excel 的公式语言称作世界上用得最多的函数式语言：没有副作用，只有值，只是弱到连函数都不能自己定义。他在微软时把这当作战斗口号，用了二十年，Excel 终于加上了 <a href="https://www.microsoft.com/en-us/research/blog/lambda-the-ultimatae-excel-worksheet-function/">LAMBDA</a>，从此图灵完备。</p>
+<p>这个赌注最出人意料的落点是 Excel。他把 Excel 的公式语言称作世界上用得最多的函数式语言，因为它没有副作用，只有值，只是弱到连函数都不能自己定义。他在微软时把这当作战斗口号，用了二十年，Excel 终于加上了 <a href="https://www.microsoft.com/en-us/research/blog/lambda-the-ultimatae-excel-worksheet-function/">LAMBDA</a>，从此图灵完备。</p>
 
 <h3>函数式硬件：一次漂亮的失败</h3>
-<p>Peterman 问，有没有人给函数式语言造过专用硬件。Peyton Jones 的回答是：我造过，现在觉得这是个坏主意。1970 年代末，Fortran 的设计者 John Backus 在图灵奖演讲里号召大家转向函数式编程，还设想为它设计全新的机器。那个年代于是有了 Lisp 机、MIT Arvind 团队的数据流机器 Monsoon，以及英国同事们造的 SKIM。SKIM 的思路很美：任何 lambda 演算程序都能翻译成只由 S、K、I 三个组合子组成的大树，执行就是反复套用三条改写规则。今天 Lennart Augustsson 的 <a href="https://github.com/augustss/MicroHs">MicroHs</a> 仍在用这个办法跑 Haskell。</p>
+<p>Peterman 问，有没有人给函数式语言造过专用硬件。Peyton Jones 说他自己就造过，现在觉得这是个坏主意。1970 年代末，Fortran 的设计者 John Backus 在图灵奖演讲里号召大家转向函数式编程，还设想为它设计全新的机器。那个年代于是有了 Lisp 机、MIT Arvind 团队的数据流机器 Monsoon，以及英国同事们造的 SKIM。SKIM 的思路很美。任何 lambda 演算程序都能翻译成只由 S、K、I 三个组合子组成的大树，执行就是反复套用三条改写规则。今天 Lennart Augustsson 的 <a href="https://github.com/augustss/MicroHs">MicroHs</a> 仍在用这个办法跑 Haskell。</p>
 <p>这条路为什么没走通？他的诊断是：</p>
 <blockquote><span class="en">we were doing at run time what we could do instead at compile time. And that is always a bad idea.</span><span class="zh">我们在运行时做的事，本可以在编译时做掉。这永远是个坏主意。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=987s">[00:16:27]</a></cite></blockquote>
 <p>说到底，这些机器是把解释器做进了硬件。正确的做法是写编译器，把 lambda 项翻译成普通机器指令，再搭上 Intel 和 ARM 投入的海量人力。他说就算你当上 Intel 的 CEO，能为函数式语言加指令，也加不了多少，大概只有一点垃圾回收屏障之类的东西。他给自己年轻时的这段工作下了个结论：</p>
@@ -99,7 +99,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p>他的做法是先改几个类型，然后开始编译，类型错误会像波浪一样推着他把整个编译器该改的地方都改一遍。他最得意的设计也在这里。GHC 把有五十种节点的 Haskell 语法树压缩成一个只有大约八个构造子的内核语言 Core，Core 本质上就是 Girard 的 System F，一种带类型的 lambda 演算。35 年来 Haskell 变了很多，Core 几乎没变。而且 Core 每过一遍优化都可以重新做一次类型检查。既然输入本来就类型正确，为什么还要查？</p>
 <blockquote><span class="en">"So, why do you need to type check it?" Answer: to discover bugs in GHC.</span><span class="zh">那为什么还要做类型检查？答案是：为了找出 GHC 自己的 bug。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=3684s">[01:01:24]</a></cite></blockquote>
 <p>如果没有这道检查，某个优化 pass 出了错，你只会在运行时得到一个段错误，然后拿着 GDB 沿着长长的流水线一级一级往回找。他说据他所知，没有别的生产级编译器有这个性质。</p>
-<p>这套逻辑延伸到 AI，结论有两层。第一层，他认为大模型可能是静态类型语言多年来遇到的最好的事：模型可以自己跑编译器，在幕后迭代无数次，把不该运行的程序挡在门外。第二层，他不会因此放松审查。正因为类型是为十年后修改代码的人准备的，他对 AI 写的代码态度很明确：</p>
+<p>这套逻辑延伸到 AI，结论有两层。第一层，他认为大模型可能是静态类型语言多年来遇到的最好的事，因为模型可以自己跑编译器，在幕后迭代无数次，把不该运行的程序挡在门外。第二层，他不会因此放松审查。正因为类型是为十年后修改代码的人准备的，他对 AI 写的代码态度很明确：</p>
 <blockquote><span class="en">If somebody sends me a pile of AI-generated code to put into GHC, I'm not going to put it in.</span><span class="zh">要是有人发给我一堆 AI 生成的代码，让我合进 GHC，我不会合。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4662s">[01:17:42]</a></cite></blockquote>
 <p>除非有人审过。他的说法是「副驾驶需要正驾驶」，而审代码的人必须自己会写代码，所以编程仍然值得学。至于某个框架的上万个 API，交给大模型记就好。</p>
 
