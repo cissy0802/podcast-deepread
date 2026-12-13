@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Simon Peyton Jones — Laziness forced purity; types are for whoever edits the code in ten years</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="co-creator-haskell-useless-vs-useful-languages-pod64.html">中文 →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2026</div>
+<h1>Simon Peyton Jones: laziness forced purity, and types are for whoever edits the code in ten years</h1>
+<p class="sub">Simon Peyton Jones × Ryan Peterman · "Co-Creator of Haskell: Useless vs Useful Languages, Rust vs C, Functional Programming"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Peterman Pod · 2026-06-08 · <b>Length</b> 88 min · <b>Guest</b> Simon Peyton Jones · <b>Host</b> Ryan Peterman · <b>Episode</b> <a href="https://www.youtube.com/watch?v=xcB_LF3cdqw">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Ryan Peterman digs up a story from one of Simon Peyton Jones's old talks: one release of GHC, the main Haskell compiler, would report a type error in a file and then delete the file. Peterman calls this absurdly hostile to users.</p>
+<p>Peyton Jones laughs and corrects him. It wasn't a design decision, it was a bug, and it only fired on Windows when compiling a module outside the current directory, which is how it slipped into a release. The better part is how a user reacted. Someone wrote in to say, by the way, GHC does this, but don't worry about it, here's my workaround:</p>
+<blockquote><span class="en">"I just copy all my files somewhere else before I compile and then I copy them back."</span><cite>— an early user, as Peyton Jones retells it · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4075s">[01:07:55]</a></cite></blockquote>
+<p>He tells it to show that early Haskell users would put up with a lot for the sake of principle. His old slogan "avoid success at all costs" parses two ways: avoid "success at all costs," meaning don't sell out your principles for users; or, at all costs, avoid success, because once you have lots of users you can no longer change anything. The second reading has come true. He says he has spent weeks over the past year or two just making sure that a package which compiles with GHC 10.0 still compiles unchanged with 10.2, a property that sounds obvious and that GHC has never had.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Simon Peyton Jones co-created Haskell, spent many years at Microsoft Research, and now works at Epic Games on Verse, a functional logic language. Explaining SK combinators, he stops to ask the host, "Do you think that's rather amazing?" and says that with a shared screen he would have the compiler turn a program into a tree of S's and K's right there. He has also given a talk on "it's all just bits" to an audience ranging from 14-year-olds to professors of quantum mechanics.</p>
+<p>Ryan Peterman's show interviews senior engineers and the people who built the systems we use. He did his homework for this one: most questions come from Peyton Jones's past talks, including a grainy old video in which Peyton Jones draws two axes, useful–useless and safe–dangerous, and puts C in the useful-but-dangerous corner and Haskell in the safe-but-useless one.</p>
+<p>The episode came out in June 2026. A month earlier, Bjarne Stroustrup had been on the same show <a href="creator-c-bell-labs-negative-overhead-pod21.en.html">defending C++ on safety</a>, and by now language models were writing a large share of new code. So two questions frame the conversation: should we still be writing infrastructure in memory-unsafe languages, and in an age of AI-written code, is a strong type system a burden or a gift?</p>
+
+<h2>The episode, worked through</h2>
+
+<h3>One idea, forty years: programming with values, and how laziness forced purity</h3>
+<p>Peyton Jones defines functional programming in one line: programming with values instead of mutation. His favourite analogy is a spreadsheet. If A1 holds "= A2 × A3 + 7", nobody asks which step runs first; there is no program counter, only a statement of what the cell's value is.</p>
+<p>The real payoff, he argues, shows up as programs age. Take ten-year-old code whose author has left, with several places reading and writing the same global variable. Swap two lines and some read deep inside may now see a value nobody expected. Shared mutable state is <strong>invisible coupling</strong>. Functional programming drags that coupling into the open, and because visible coupling is painful, people naturally write modules that don't interfere. Imperative programmers want that isolation too, he says; he just wants it provable, rather than "I've done my best."</p>
+<p>The split between Haskell and OCaml is the clearest piece of cause and effect in the episode. OCaml is strict: arguments are evaluated before the call, in a defined order, so printing from inside an expression is perfectly fine. Haskell is lazy: an argument is an IOU to be evaluated if and when needed. If the two arguments to f printed "hello" and "goodbye," you might get hello first, goodbye first, or nothing at all. Hence:</p>
+<blockquote><span class="en">"Laziness forced Haskell to stay pure."</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=1832s">[00:30:32]</a></cite></blockquote>
+<p>OCaml's impurity, he says, was just as unintended; at the time nobody saw it as a choice. Forced to stay pure, Haskell later found monads: a function of type int → int cannot do any I/O, while one of type int → IO int can. Side effects aren't banned, they're written into the type. He admits there is a tax. Map an I/O-performing function over a list and you just get a list of unexecuted actions; you still have to say in what order to run them. His stance is to start functional and go imperative where necessary; the mainstream does the reverse, and the two are converging. He sums up his bet like this:</p>
+<blockquote><span class="en">"when the limestone of imperative programming is worn away, the granite of functional programming will be revealed underneath."</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=344s">[00:05:44]</a></cite></blockquote>
+<p>The most surprising place the bet landed is Excel. He calls Excel's formula language the world's most widely used functional language: no side effects, only values, just so weak that you couldn't define your own functions. At Microsoft he made that his war cry, and twenty years later Excel finally got <a href="https://www.microsoft.com/en-us/research/blog/lambda-the-ultimatae-excel-worksheet-function/">LAMBDA</a>, which made it Turing complete.</p>
+
+<h3>Functional hardware: a beautiful failure</h3>
+<p>Peterman asks whether anyone ever built hardware for functional languages. Peyton Jones: I did, and now I think it was a bad idea. In the late 1970s, John Backus, the designer of Fortran, used his Turing Award lecture to urge everyone toward functional programming and to imagine entirely new machines for it. That era produced Lisp machines, Monsoon, the dataflow machine from Arvind's group at MIT, and SKIM, built by colleagues in England. SKIM's idea was lovely: any lambda-calculus program can be translated into a big tree made only of the combinators S, K and I, and execution is just applying three rewrite rules over and over. Lennart Augustsson's <a href="https://github.com/augustss/MicroHs">MicroHs</a> still runs Haskell this way today.</p>
+<p>Why didn't it work out? His diagnosis:</p>
+<blockquote><span class="en">"we were doing at run time what we could do instead at compile time. And that is always a bad idea."</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=987s">[00:16:27]</a></cite></blockquote>
+<p>These machines were interpreters built in hardware. The right move was a compiler that turns lambda terms into ordinary machine instructions and rides on the enormous effort Intel and ARM pour into their chips. Even if you were Intel's CEO and could add instructions for functional languages, he says, you wouldn't add much, maybe a little support for garbage-collection barriers. His verdict on this chapter of his youth:</p>
+<blockquote><span class="en">"Inspiring mistake, fun mistake, I had a great time, but a mistake."</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=1094s">[00:18:14]</a></cite></blockquote>
+
+<h3>Types are written for the person who changes the code in ten years</h3>
+<p>A type system's job, Peyton Jones says, is to reject at compile time the programs that would fail at run time, but a weak type system gets in the way. In Pascal, a reverse function written for lists of integers can't be applied to lists of characters; you have to copy the code. So you need at least parametric polymorphism, "for all A, list of A to list of A," an idea born in ML that later became generics in Java.</p>
+<p>But the biggest value of types, to him, is not catching errors; it's <strong>maintainability</strong>. A program written 15 years ago in Perl or Ruby, whose authors have all left, becomes an untouchable blob that people can only patch around the edges. GHC itself is written in Haskell and is 35 years old:</p>
+<blockquote><span class="en">"I do large-scale systematic refactorings of it, you know, fearlessly, because the type system keeps me safe."</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=3101s">[00:51:41]</a></cite></blockquote>
+<p>He changes a few types, starts compiling, and a wave of type errors pushes him through every place in the compiler that needs to change. His proudest design lives here too. GHC squeezes a Haskell syntax tree with fifty kinds of node down into Core, a tiny language with about eight constructors that is essentially Girard's System F, a typed lambda calculus. Haskell has changed enormously in 35 years; Core has barely changed. And Core can be type-checked again after every optimization pass. If the input was type-correct to begin with, why check?</p>
+<blockquote><span class="en">"So, why do you need to type check it?" Answer: to discover bugs in GHC.</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=3684s">[01:01:24]</a></cite></blockquote>
+<p>Without that check, a faulty optimization pass shows up as a segfault at run time, and you're in GDB tracing back up a long pipeline stage by stage. He says he knows of no other production compiler with this property.</p>
+<p>Carried over to AI, the logic has two halves. First, he thinks language models may be the best thing to happen to statically typed languages in a long time: the model can run the compiler itself and iterate countless times behind the scenes, keeping programs that shouldn't run from ever running. Second, that doesn't relax review. Precisely because types serve whoever changes the code in ten years, he is blunt about AI-written code:</p>
+<blockquote><span class="en">"If somebody sends me a pile of AI-generated code to put into GHC, I'm not going to put it in."</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4662s">[01:17:42]</a></cite></blockquote>
+<p>Not unless someone has reviewed it. "Co-pilots need pilots," as he puts it, and reviewers have to be able to write code, so programming is still worth learning. The ten thousand functions of some framework's API, on the other hand, he's happy to let the model remember.</p>
+
+<h2>Fact-check</h2>
+<div class="claim">
+<p class="said">Peyton Jones: if internet software and operating systems were written in Haskell, OCaml or ML, "99% of all these exploits would be removed by construction." <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=1372s">[00:22:52]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The direction has hard data: about 70% of the vulnerabilities Microsoft assigns a CVE each year are memory-safety bugs, and as Android shifted new code to memory-safe languages that share fell from 76% in 2019 to 24% in 2024. But 70% is not 99%. The remaining third are logic and permission bugs that no language removes, exactly the "dump the whole database" case Peyton Jones himself concedes.</p>
+</div>
+<div class="claim">
+<p class="said">Peyton Jones: statically typed languages are a "huge boon" for LLMs, because the compiler throws out bad programs for the model. <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4294s">[01:11:34]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>A PLDI 2025 paper found that 94% of compilation errors in LLM-generated TypeScript were type-check failures, and type-constrained decoding cut compilation errors by more than half. But functional correctness rose only 3.5–5.5% in relative terms. The mechanism holds; "huge" still lacks a direct comparison between typed and untyped languages.</p>
+</div>
+
+<h2>Crossing over</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · the shared-database anti-pattern</b>: several microservices reading and writing the same tables is Peyton Jones's "invisible coupling" scaled up to services. The rule "each service owns its data, interact through explicit interfaces" is the same move as writing side effects into types: drag the coupling into the open and make it painful enough that you avoid it. The difference is that service boundaries are kept by discipline, types by the compiler.</li>
+<li><b>AI hardware · the TPU</b>: "don't build an interpreter in hardware" sounds like a verdict against all special-purpose chips, yet Google's <a href="https://arxiv.org/abs/1704.04760">TPU</a> won. The difference is what goes into silicon. SKIM and the dataflow machines moved control-flow dispatch into hardware, work a compiler could have done ahead of time; the TPU moves in dense, regular matrix multiplication, arithmetic no compiler can make disappear. So the sharper version of the principle is: don't accelerate at run time an overhead the compiler could have eliminated.</li>
+<li><b>Cell biology · cell-cycle checkpoints</b>: dividing cells pass checkpoints, such as G2/M, that halt the cycle if DNA is damaged rather than carry the error into the next stage. GHC re-type-checking Core after every pass is the same structure: check invariants between pipeline stages so an error surfaces where it happens, not much later and elsewhere as a segfault (or a tumour).</li>
+<li><b>Buddhism · momentariness</b>: Abhidharma schools taught that there is no enduring thing that changes over time, only a stream of momentary states, each arising and ceasing. Functional programming treats a "variable" much the same way: not one cell whose value changes, but a succession of values, each immutable. Where it differs: Haskell doesn't deny identity; it just asks you to write the thread of succession explicitly into the type.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Simon Peyton Jones defines functional programming as programming with values rather than mutation, and his best analogy is a spreadsheet formula.</li>
+<li>Peyton Jones sees shared mutable state as invisible coupling, and the value of functional programming as forcing that coupling into the open.</li>
+<li>Because Haskell chose lazy evaluation, it couldn't fix the order of side effects and was forced to stay pure; strict OCaml became impure almost by accident.</li>
+<li>Haskell's monads put side effects into types: an int → int function cannot do I/O, an int → IO int function can, at the price of some notational "tax."</li>
+<li>Peyton Jones calls Excel formulas the world's most widely used functional language, and pushed for twenty years until Excel added LAMBDA.</li>
+<li>Functional hardware such as Lisp machines, MIT's dataflow machines and SKIM failed because it did at run time, in silicon, work a compiler could do at compile time.</li>
+<li>Peyton Jones argues that weak type systems get in the way, and that static typing needs at least parametric polymorphism, an idea born in ML that became Java generics.</li>
+<li>Peyton Jones believes the biggest value of a type system is maintainability: 35-year-old GHC can still be refactored at scale by following type errors.</li>
+<li>GHC's core language, Core, is essentially System F and is re-type-checked after every optimization pass to catch bugs in the compiler itself.</li>
+<li>Cell-cycle checkpoints and GHC's stage-by-stage checking of Core share a structure: verify invariants between pipeline stages so errors surface where they occur.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=xcB_LF3cdqw">Co-Creator of Haskell: Useless vs Useful Languages, Rust vs C, Functional Programming | Simon Jones</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.microsoft.com/en-us/msrc/blog/2019/07/a-proactive-approach-to-more-secure-code">MSRC: A proactive approach to more secure code (2019)</a></span><span class="d">Basis for the first check: ~70% of CVEs are memory-safety issues.</span></li>
+<li><span class="t"><a href="https://security.googleblog.com/2024/09/eliminating-memory-safety-vulnerabilities-Android.html">Google Security Blog: Eliminating Memory Safety Vulnerabilities at the Source (2024)</a></span><span class="d">Basis for the first check: Android's drop from 76% to 24%.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2504.09246">Mündler et al., Type-Constrained Code Generation with Language Models (PLDI 2025)</a></span><span class="d">Basis for the second check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-13</footer>
+</div>
+</body></html>

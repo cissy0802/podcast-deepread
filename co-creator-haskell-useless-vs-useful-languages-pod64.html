@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Simon Peyton Jones — 懒惰逼出了纯，类型留给十年后的人</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="co-creator-haskell-useless-vs-useful-languages-pod64.en.html">English →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2026</div>
+<h1>Simon Peyton Jones：懒惰逼出了纯，类型是留给十年后的人的</h1>
+<p class="sub">Simon Peyton Jones × Ryan Peterman ·《Co-Creator of Haskell: Useless vs Useful Languages, Rust vs C, Functional Programming》</p>
+</header>
+<div class="meta-card"><b>节目</b> The Peterman Pod · 2026-06-08 · <b>时长</b> 88 分钟 · <b>嘉宾</b> Simon Peyton Jones · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=xcB_LF3cdqw">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>Ryan Peterman 翻出 Simon Peyton Jones 早年演讲里的一个段子：有一版 GHC（Haskell 的主力编译器），遇到类型不对的文件，会先报错，然后把这个文件删掉。Peterman 觉得这简直是在敌视用户。</p>
+<p>Peyton Jones 笑着纠正，那不是设计，是 bug。它只在 Windows 上、只在编译不在当前目录的模块时才会触发，所以才溜进了正式版。更妙的是用户的反应。有人写信告诉他「GHC 会这样」，接着说不用担心，自己的办法很简单：</p>
+<blockquote><span class="en">I just copy all my files somewhere else before I compile and then I copy them back.</span><span class="zh">我每次编译前先把所有文件拷到别处，编译完再拷回来。</span><cite>— Peyton Jones 转述一位早期用户 · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4075s">[01:07:55]</a></cite></blockquote>
+<p>Peyton Jones 讲它，是想说明 Haskell 早期的用户愿意为了原则忍受很多。他那句老口号「avoid success at all costs」有两种断句：一种是「不惜代价求成功」这件事要避免，另一种是「不惜代价，避免成功」，因为用户一多就改不动了。如今后一种断句应验了：他说最近一两年花了好几周，只为让「能用 GHC 10.0 编译的包，换到 10.2 也照样能编译」这条看似理所当然的性质成立，而 GHC 从来没有过这个性质。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Simon Peyton Jones 是 Haskell 的共同创造者，在微软研究院做了多年研究，现在在 Epic Games 设计一门叫 Verse 的函数式逻辑语言（functional logic language）。他讲 SK 组合子时会兴奋地反问主持人「你不觉得这很神奇吗」，还说要是能共享屏幕，就当场让编译器把一段程序变成一棵 S 和 K 组成的树给你看。他也给台下从 14 岁中学生到量子力学教授的听众讲过「一切都是比特」。</p>
+<p>主持人 Ryan Peterman 的节目专访资深工程师和系统的创造者。这一期他功课做得很足，问题大多来自 Peyton Jones 历年的演讲，比如一段画质粗糙的老视频：Peyton Jones 在白板上画两根轴，一根是「有用—没用」，一根是「安全—危险」，把 C 放在有用而危险的一角，把 Haskell 放在安全而没用的对角。</p>
+<p>这期发布于 2026 年 6 月。一个月前，C++ 之父 Bjarne Stroustrup 刚在同一档节目里<a href="creator-c-bell-labs-negative-overhead-pod21.html">为 C++ 的安全性辩护</a>；与此同时，大模型已经在替人写大量代码。所以 Peterman 的问题绕不开两件事：内存不安全的语言还该不该用，以及在 AI 写代码的年代，强类型语言是负担还是红利。</p>
+
+<h2>这期聊透</h2>
+
+<h3>一个想法跑了四十年：用值编程，懒惰逼出了纯</h3>
+<p>Peyton Jones 给函数式编程下的定义只有一句话：用值编程，而不是用修改（mutation）编程。他最喜欢的比方是电子表格。A1 里写着「= A2 × A3 + 7」，没有人会问它先算哪一步，也没有程序计数器，公式只是在说「这个格子的值是什么」。</p>
+<p>他认为这样做的真正好处要等程序老了才看得出来。一段十年前写的代码，作者早已离职，几处地方都在读写同一个全局变量，你调换两行的顺序，深处某个读取就可能拿到意料之外的值。共享的可变状态是一种<strong>看不见的耦合</strong>。函数式编程把这种耦合逼到明面上，因为明面上的耦合很难受，人们自然会把程序写成互不干扰的模块。他对命令式程序员说：你们也想要这种隔离，我只是想让它可以被证明，而不是「我尽力了」。</p>
+<p>Haskell 和 OCaml 的分岔，是这期讲得最清楚的一段因果。OCaml 是严格求值（strict），参数先算好再调用函数，求值顺序是确定的，所以在里面直接打印东西完全没问题。Haskell 是惰性求值（lazy），参数只是一张「需要时再算」的欠条。如果允许 f 的两个参数分别打印 hello 和 goodbye，输出可能是先 hello、先 goodbye，或者什么都不打印。于是：</p>
+<blockquote><span class="en">Laziness forced Haskell to stay pure.</span><span class="zh">是惰性逼着 Haskell 一直保持纯。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=1832s">[00:30:32]</a></cite></blockquote>
+<p>他说 OCaml 的不纯同样是无心之果，当时没人觉得这是个选择。被逼着保持纯的 Haskell 后来找到了 monad：一个类型为 int → int 的函数不可能做任何输入输出，类型为 int → IO int 的才可以。副作用没有被禁止，而是被写进了类型里。他承认这要交税。比如对列表 map 一个会做 IO 的函数，你得到的只是一串还没执行的动作，必须再说清楚按什么顺序执行。他的立场是先从函数式出发，必要时再做命令式；主流的做法正相反，两边正往中间靠拢。他用一句话概括自己的赌注：</p>
+<blockquote><span class="en">when the limestone of imperative programming is worn away, the granite of functional programming will be revealed underneath.</span><span class="zh">等命令式编程这层石灰岩被风化掉，底下露出来的会是函数式编程的花岗岩。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=344s">[00:05:44]</a></cite></blockquote>
+<p>这个赌注最出人意料的落点是 Excel。他把 Excel 的公式语言称作世界上用得最多的函数式语言：没有副作用，只有值，只是弱到连函数都不能自己定义。他在微软时把这当作战斗口号，用了二十年，Excel 终于加上了 <a href="https://www.microsoft.com/en-us/research/blog/lambda-the-ultimatae-excel-worksheet-function/">LAMBDA</a>，从此图灵完备。</p>
+
+<h3>函数式硬件：一次漂亮的失败</h3>
+<p>Peterman 问，有没有人给函数式语言造过专用硬件。Peyton Jones 的回答是：我造过，现在觉得这是个坏主意。1970 年代末，Fortran 的设计者 John Backus 在图灵奖演讲里号召大家转向函数式编程，还设想为它设计全新的机器。那个年代于是有了 Lisp 机、MIT Arvind 团队的数据流机器 Monsoon，以及英国同事们造的 SKIM。SKIM 的思路很美：任何 lambda 演算程序都能翻译成只由 S、K、I 三个组合子组成的大树，执行就是反复套用三条改写规则。今天 Lennart Augustsson 的 <a href="https://github.com/augustss/MicroHs">MicroHs</a> 仍在用这个办法跑 Haskell。</p>
+<p>这条路为什么没走通？他的诊断是：</p>
+<blockquote><span class="en">we were doing at run time what we could do instead at compile time. And that is always a bad idea.</span><span class="zh">我们在运行时做的事，本可以在编译时做掉。这永远是个坏主意。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=987s">[00:16:27]</a></cite></blockquote>
+<p>说到底，这些机器是把解释器做进了硬件。正确的做法是写编译器，把 lambda 项翻译成普通机器指令，再搭上 Intel 和 ARM 投入的海量人力。他说就算你当上 Intel 的 CEO，能为函数式语言加指令，也加不了多少，大概只有一点垃圾回收屏障之类的东西。他给自己年轻时的这段工作下了个结论：</p>
+<blockquote><span class="en">Inspiring mistake, fun mistake, I had a great time, but a mistake.</span><span class="zh">一个振奋人心的错误，一个好玩的错误，我玩得很开心，但它是个错误。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=1094s">[00:18:14]</a></cite></blockquote>
+
+<h3>类型是写给十年后的人的</h3>
+<p>Peyton Jones 说类型系统的本职是在编译时拒绝那些运行时会出错的程序，但弱的类型系统会碍事。Pascal 里给整数列表写的 reverse 不能用在字符列表上，你只能再抄一份代码。所以至少要有参数多态（parametric polymorphism），也就是「对任意 A，A 的列表变成 A 的列表」。这个想法生在 ML 里，后来变成了 Java 的泛型。</p>
+<p>不过他心里类型最大的价值不是抓错，而是<strong>可维护性</strong>。一个 15 年前用 Perl 或 Ruby 这类动态类型语言写的程序，作者走光了，就会变成谁也不敢动的「不可变的一坨」，大家只能在外围打补丁。GHC 本身用 Haskell 写成，已经 35 年了：</p>
+<blockquote><span class="en">I do large-scale systematic refactorings of it, you know, fearlessly, because the type system keeps me safe.</span><span class="zh">我对它做大规模的系统性重构，一点都不怕，因为类型系统护着我。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=3101s">[00:51:41]</a></cite></blockquote>
+<p>他的做法是先改几个类型，然后开始编译，类型错误会像波浪一样推着他把整个编译器该改的地方都改一遍。他最得意的设计也在这里。GHC 把有五十种节点的 Haskell 语法树压缩成一个只有大约八个构造子的内核语言 Core，Core 本质上就是 Girard 的 System F，一种带类型的 lambda 演算。35 年来 Haskell 变了很多，Core 几乎没变。而且 Core 每过一遍优化都可以重新做一次类型检查。既然输入本来就类型正确，为什么还要查？</p>
+<blockquote><span class="en">"So, why do you need to type check it?" Answer: to discover bugs in GHC.</span><span class="zh">那为什么还要做类型检查？答案是：为了找出 GHC 自己的 bug。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=3684s">[01:01:24]</a></cite></blockquote>
+<p>如果没有这道检查，某个优化 pass 出了错，你只会在运行时得到一个段错误，然后拿着 GDB 沿着长长的流水线一级一级往回找。他说据他所知，没有别的生产级编译器有这个性质。</p>
+<p>这套逻辑延伸到 AI，结论有两层。第一层，他认为大模型可能是静态类型语言多年来遇到的最好的事：模型可以自己跑编译器，在幕后迭代无数次，把不该运行的程序挡在门外。第二层，他不会因此放松审查。正因为类型是为十年后修改代码的人准备的，他对 AI 写的代码态度很明确：</p>
+<blockquote><span class="en">If somebody sends me a pile of AI-generated code to put into GHC, I'm not going to put it in.</span><span class="zh">要是有人发给我一堆 AI 生成的代码，让我合进 GHC，我不会合。</span><cite>— Simon Peyton Jones · <a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4662s">[01:17:42]</a></cite></blockquote>
+<p>除非有人审过。他的说法是「副驾驶需要正驾驶」，而审代码的人必须自己会写代码，所以编程仍然值得学。至于某个框架的上万个 API，交给大模型记就好。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Peyton Jones：如果互联网软件和操作系统都用 Haskell、OCaml 或 ML 写，「99% 的漏洞利用会从构造上消失」。<a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=1372s">[00:22:52]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>方向有硬数据：微软每年分配 CVE 的漏洞里约 70% 是内存安全问题；Android 把新代码转向内存安全语言后，这一比例从 2019 年的 76% 降到 2024 年的 24%。但 70% 不是 99%。剩下约三成是逻辑和权限类漏洞，换语言消不掉，Peyton Jones 自己举的「一条消息就吐出整个数据库」正是这一类。</p>
+</div>
+<div class="claim">
+<p class="said">Peyton Jones：静态类型语言是大模型的「巨大红利」，因为编译器能替模型挡掉大量坏程序。<a class="ts" href="https://www.youtube.com/watch?v=xcB_LF3cdqw&amp;t=4294s">[01:11:34]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>PLDI 2025 的一篇论文发现，大模型生成的 TypeScript 里，94% 的编译错误是类型检查失败；用类型约束解码，编译错误减少一半以上。但功能正确率只相对提高 3.5%–5.5%。机制成立，「巨大」还缺直接比较有类型和无类型语言的证据。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>分布式系统 · 共享数据库反模式</b>：几个微服务共用一个数据库、各自读写同一张表，正是 Peyton Jones 说的「看不见的耦合」放大到服务之间。微服务的老规矩「每个服务只拥有自己的数据，交互走显式接口」，和函数式把副作用写进类型是同一种思路：把耦合逼到明面上，让它难受到你不想要。不同的是服务边界靠纪律维持，类型靠编译器强制。</li>
+<li><b>AI 硬件 · TPU</b>：「别把解释器做进硬件」听起来像是在宣判一切专用芯片，但 Google 的 <a href="https://arxiv.org/abs/1704.04760">TPU</a> 恰恰赢了。区别在于做进硬件的是什么。SKIM 和数据流机器把控制流的调度搬进了硬件，这部分编译器本可以在编译期做掉；TPU 搬进去的是规整而稠密的矩阵乘法，编译器消不掉这些算术。所以那条原则更准确的说法是：编译期能消掉的开销，别留到运行期再用硬件加速。</li>
+<li><b>细胞生物学 · 细胞周期检查点</b>：细胞分裂途中有几道关卡（比如 G2/M 检查点），DNA 有损伤就停下来，不让错误带进下一阶段。GHC 在每一遍优化之后重新给 Core 做类型检查，也是在流水线的每一级之间检查不变量，让错误在它出现的那一级就暴露，而不是很久以后在别处以段错误（或癌变）的形式出现。</li>
+<li><b>佛学 · 刹那灭</b>：部派佛教有「刹那灭」之说，认为没有一个持续存在、随时间变化的东西，只有一串前后相续的瞬间状态。函数式编程对「变量」的处理很像：不是一个格子的值在变，而是一连串各自不变的值。不像的地方在于，Haskell 并不否认身份，它只是要求你在类型里把这条前后相续的线明着写出来。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Simon Peyton Jones 把函数式编程定义为用值编程而不是用修改编程，最贴切的比方是电子表格里的公式。</li>
+<li>Peyton Jones 认为共享的可变状态是一种看不见的耦合，函数式编程的价值在于把这种耦合逼到明面上。</li>
+<li>Haskell 选择惰性求值后无法规定副作用的执行顺序，于是被迫保持纯；严格求值的 OCaml 则顺带成了不纯的语言。</li>
+<li>Haskell 用 monad 把副作用写进类型：int → int 的函数不能做 IO，int → IO int 的才可以，代价是写法上的「税」。</li>
+<li>Peyton Jones 把 Excel 公式称为世界上用得最多的函数式语言，并推动了二十年，直到 Excel 加上 LAMBDA。</li>
+<li>函数式专用硬件（Lisp 机、MIT 数据流机器、SKIM）失败的原因，是把本可在编译时完成的工作放到了运行时的硬件里做。</li>
+<li>Peyton Jones 认为弱类型系统会碍事，静态类型至少要有参数多态，这个想法生于 ML，后来成了 Java 的泛型。</li>
+<li>Peyton Jones 认为类型系统最大的价值是可维护性：35 年的 GHC 仍能靠类型错误引导做大规模重构。</li>
+<li>GHC 的内核语言 Core 本质是 System F，每一遍优化后都重新做类型检查，用来抓编译器自己的 bug。</li>
+<li>细胞周期检查点和 GHC 对 Core 的逐级类型检查是同一种结构：在流水线每一级之间检查不变量，让错误就地暴露。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=xcB_LF3cdqw">Co-Creator of Haskell: Useless vs Useful Languages, Rust vs C, Functional Programming | Simon Jones</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://www.microsoft.com/en-us/msrc/blog/2019/07/a-proactive-approach-to-more-secure-code">MSRC：A proactive approach to more secure code（2019）</a></span><span class="d">第一条核查的依据：约 70% 的 CVE 是内存安全问题。</span></li>
+<li><span class="t"><a href="https://security.googleblog.com/2024/09/eliminating-memory-safety-vulnerabilities-Android.html">Google Security Blog：Eliminating Memory Safety Vulnerabilities at the Source（2024）</a></span><span class="d">第一条核查的依据：Android 从 76% 降到 24%。</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2504.09246">Mündler et al., Type-Constrained Code Generation with Language Models（PLDI 2025）</a></span><span class="d">第二条核查的依据。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-13</footer>
+</div>
+</body></html>
