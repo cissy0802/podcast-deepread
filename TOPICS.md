@@ -17,7 +17,7 @@ Making Sense 另加主题过滤：它的意识与哲学存货大半在付费墙�
 > - **本清单不写内容钩子**：钩子只能从标题猜，而猜出来的钩子会变成引擎的先入之见。
 >   引擎读到什么写什么。
 
-共 226 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
+共 222 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
 
 The Peterman Pod 不按播放量取，按嘉宾级别人工挑：图灵奖得主、编程语言与基础系统的创造者、业界最高职级（VP / Distinguished / IC9 / CTO / 总监）；
 职业发展类以高职级的人为主，另有 BigCat 逐期勾回的几期（IC7/IC8、M2 等）。
@@ -31,6 +31,8 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
 2026-11-08 加入 The Joe Rogan Experience 25 期，BigCat 在选片清单里确认（原定 15 个名额，看过候选后放开）：沿用 Diary of a CEO 的筛法，去掉 UFO / 外星人、阴谋论、健康恐慌、战争、两性话题、名人八卦，以及 MMA / 喜剧圈闲聊和打猎；同一嘉宾只留一期；再去掉已写过人物专题的嘉宾（Musk、黄仁勋、Naval）、本站已有专门节目的嘉宾（Sean Carroll、Huberman、Lex、Sam Harris）、本站已写过的嘉宾（Roger Penrose、Roman Yampolskiy）。剩下的按读者兴趣挑（意识、神经科学、心理、演化、物理、AI / 计算机，旁支商业），优先说法核查价值高的，兴趣相近时按播放量排。全部来自 PowerfulJRE 频道（@joerogan），频道 1815 期长节目全部查过播放量；Matthew Walker #1109、Paul Stamets #1035 已不在 YouTube 上。未写的部分按频道比例重新穿插。
 
 2026-12-14 加入 16 期 2026 年下半年重磅新访谈（BigCat 确认）：马斯克 5 期（Tim Pool、God Coded、NYT DealBook Summit、Baron Investment Conference、The Economist，灰行归入「Elon Musk 专题」）；其他人 11 期（Sam Altman × a16z 归入「Sam Altman 专题」、Demis Hassabis × MIT 归入「Demis Hassabis 专题」、Obama × Ezra Klein、Dwarkesh 3 期 [Paul Christiano / Kokotajlo & Erdil 辩论 / Robert Caro]、Lex #503 AI Crisis in Math、The Peterman Pod 3 期 [Venki Ramakrishnan / Thomas Dimson / Charlie O'Neill]、Acquired LEGO）。新期穿插排入未写队列前段。
+
+2026-12-14 卫生清理：删去 4 期违背 L31 筛选红线或跨节目重复嘉宾的未写条目（DOAC × Andrew Huberman、DOAC × Donald Hoffman、JRE #965 × Robert Sapolsky、JRE #1349 × David Sinclair，226 → 222 期），并修正 8 处未写条目的明显分类错标。
 
 ---
 
@@ -598,12 +600,6 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/creator-scala-comparing-languages-ai-will.txt`
   - slug: `creator-scala-comparing-languages-ai-will`
 
-- **The Diary of a CEO** — Top Psychologist, Donald Hoffman: Seeing True Reality Would Kill Us! I Can Prove It To You!
-  - 2025 · 121 分钟 · 8,872,531 播放 · 哲学 / 意识
-  - source: <https://www.youtube.com/watch?v=W0vTZrZny6A>
-  - transcript: `transcripts/top-psychologist-donald-hoffman-seeing-true.txt`
-  - slug: `top-psychologist-donald-hoffman-seeing-true`
-
 - **The Peterman Pod** — Nobel Prize Winner: AI’s Impact On Drug Discovery And Biology | Venki Ramakrishnan
   - 2026 · 43 分钟 · 57,821 播放 · 科学 / 生物
   - source: <https://www.youtube.com/watch?v=-1q0zA21AkY>
@@ -615,12 +611,6 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=MTM-8memDHs>
   - transcript: `transcripts/crisis-physics.txt`
   - slug: `crisis-physics`
-
-- **The Diary of a CEO** — Andrew Huberman: The Real Reason You Can't Get Deep Sleep & Wake Up Exhausted
-  - 2026 · 137 分钟 · 8,436,538 播放 · 神经科学 / 心理
-  - source: <https://www.youtube.com/watch?v=MGxcosNuC8k>
-  - transcript: `transcripts/andrew-huberman-real-reason-can-t.txt`
-  - slug: `andrew-huberman-real-reason-can-t`
 
 - **Acquired** — LEGO: The Greatest Toy of All Time (Audio)
   - 2026 · 241 分钟 · 31,002 播放 · 商业 / 投资
@@ -839,7 +829,7 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - slug: `most-expensive-mistake-outsourcing-tech-stack`
 
 - **Huberman Lab** — How Meditation Works & Science-Based Effective Meditations
-  - 2022 · 146 分钟 · 7,191,349 播放 · 思想 / 访谈
+  - 2022 · 146 分钟 · 7,191,349 播放 · 神经科学 / 心理
   - source: <https://www.youtube.com/watch?v=wTBSGgbIvsY>
   - transcript: `transcripts/meditation-works-science-based-effective-meditations.txt`
   - slug: `meditation-works-science-based-effective-meditations`
@@ -855,12 +845,6 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=Hrbq66XqtCo>
   - transcript: `transcripts/jensen-huang-will-nvidia-s-moat.txt`
   - slug: `jensen-huang-will-nvidia-s-moat`
-
-- **The Joe Rogan Experience** — Joe Rogan Experience #1349 - David Sinclair
-  - 2019 · 139 分钟 · 1,976,877 播放 · 健康 / 体能
-  - source: <https://www.youtube.com/watch?v=ZGLL77wYxe8>
-  - transcript: `transcripts/jre-1349-david-sinclair.txt`
-  - slug: `jre-1349-david-sinclair`
 
 - **The Peterman Pod** — The Co-Creator of Kubernetes: Engineering-Led Direction and Convincing Management | Brendan Burns
   - 2026 · 67 分钟 · 55,721 播放 · 计算机 / 系统
@@ -953,7 +937,7 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - slug: `anthropic-builds-engineering-will-change-soon`
 
 - **The Diary of a CEO** — Walter Isaacson: Elon Musk’s Father Was A Monster, He Ruined His Life
-  - 2023 · 93 分钟 · 6,435,866 播放 · 哲学 / 意识
+  - 2023 · 93 分钟 · 6,435,866 播放 · 思想 / 访谈
   - source: <https://www.youtube.com/watch?v=9BDmC5u_MLE>
   - transcript: `transcripts/walter-isaacson-elon-musk-s-father.txt`
   - slug: `walter-isaacson-elon-musk-s-father`
@@ -963,12 +947,6 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=bc6uFV9CJGg>
   - transcript: `transcripts/mark-zuckerberg-llama-10b-models-caesar.txt`
   - slug: `mark-zuckerberg-llama-10b-models-caesar`
-
-- **The Joe Rogan Experience** — Joe Rogan Experience #965 -  Robert Sapolsky
-  - 2017 · 67 分钟 · 1,652,775 播放 · 神经科学 / 心理
-  - source: <https://www.youtube.com/watch?v=obmt_PkIfBE>
-  - transcript: `transcripts/jre-965-robert-sapolsky.txt`
-  - slug: `jre-965-robert-sapolsky`
 
 - **Making Sense (Sam Harris)** — Final Thoughts on Free Will (Episode #241)
   - 2021 · 44 分钟 · 372,634 播放 · 意识 / 心智
@@ -1079,13 +1057,13 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - slug: `creator-lean-handwritten-math-will-change`
 
 - **Dwarkesh Podcast** — Why Leonardo was a saboteur, Gutenberg went broke, and Florence was weird – Ada Palmer
-  - 2026 · 122 分钟 · 824,677 播放 · 神经科学 / 心理
+  - 2026 · 122 分钟 · 824,677 播放 · 历史 / 考古
   - source: <https://www.youtube.com/watch?v=PAIhVfGbREA>
   - transcript: `transcripts/leonardo-was-saboteur-gutenberg-went-broke.txt`
   - slug: `leonardo-was-saboteur-gutenberg-went-broke`
 
 - **Huberman Lab** — The Science of Making & Breaking Habits
-  - 2022 · 110 分钟 · 5,587,806 播放 · 思想 / 访谈
+  - 2022 · 110 分钟 · 5,587,806 播放 · 神经科学 / 心理
   - source: <https://www.youtube.com/watch?v=Wcs2PFz5q6g>
   - transcript: `transcripts/science-making-breaking-habits.txt`
   - slug: `science-making-breaking-habits`
@@ -1103,7 +1081,7 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - slug: `child-attachment-expert-re-stressing-newborns`
 
 - **Lex Fridman Podcast** — Joe Rogan: Comedy, Controversy, Aliens, UFOs, Putin, CIA, and Freedom | Lex Fridman Podcast #300
-  - 2022 · 101 分钟 · 10,831,085 播放 · 宇宙 / 地外
+  - 2022 · 101 分钟 · 10,831,085 播放 · 思想 / 访谈
   - source: <https://www.youtube.com/watch?v=gk4tEO4jDUM>
   - transcript: `transcripts/joe-rogan-comedy-controversy-aliens-ufos.txt`
   - slug: `joe-rogan-comedy-controversy-aliens-ufos`
@@ -1175,7 +1153,7 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - slug: `scott-galloway-re-raising-most-unhappy`
 
 - **Huberman Lab** — How to Lose Fat with Science-Based Tools
-  - 2021 · 113 分钟 · 5,585,801 播放 · 思想 / 访谈
+  - 2021 · 113 分钟 · 5,585,801 播放 · 健康 / 体能
   - source: <https://www.youtube.com/watch?v=GqPGXG5TlZw>
   - transcript: `transcripts/lose-fat-science-based-tools.txt`
   - slug: `lose-fat-science-based-tools`
@@ -1199,7 +1177,7 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - slug: `world-leading-psychologist-detach-from-overthinking`
 
 - **Dwarkesh Podcast** — Richard Sutton – Father of RL thinks LLMs are a dead end
-  - 2025 · 67 分钟 · 790,432 播放 · 思想 / 访谈
+  - 2025 · 67 分钟 · 790,432 播放 · 人工智能
   - source: <https://www.youtube.com/watch?v=21EYKqUsPfg>
   - transcript: `transcripts/richard-sutton-father-rl-thinks-llms.txt`
   - slug: `richard-sutton-father-rl-thinks-llms`
@@ -1235,7 +1213,7 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - slug: `jre-2121-jonathan-haidt`
 
 - **Mindscape (Sean Carroll)** — Mindscape 158 | David Wallace on The Arrow of Time
-  - 2021 · 108 分钟 · 96,049 播放 · 思想 / 访谈
+  - 2021 · 108 分钟 · 96,049 播放 · 物理 / 宇宙学
   - source: <https://www.youtube.com/watch?v=ZusCQdM6ovw>
   - transcript: `transcripts/david-wallace-arrow-time.txt`
   - slug: `david-wallace-arrow-time`
