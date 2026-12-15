@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>God Coded × Elon Musk — 把神学问题算成工程题：模拟宇宙、苦难与人类作为 AI 的备份</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="elon-god-coded-2026-pod69.en.html">English →</a></div>
+<header>
+<div class="kicker">God Coded (Tablet) · 2026</div>
+<h1>把神学问题算成工程题：造了 Optimus，所以我们也许真是神造的</h1>
+<p class="sub">Elon Musk × Liel Leibovitz ·《Elon Musk on God, AI and the Future of Humanity》</p>
+</header>
+<div class="meta-card"><b>节目</b> God Coded（Tablet Magazine）· 第 1 集 · 2026-12-01 · <b>时长</b> 59 分钟 · <b>嘉宾</b> Elon Musk · <b>主持</b> Liel Leibovitz · <b>原片</b> <a href="https://www.youtube.com/watch?v=-c2zvob2TN0">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>节目刚过十六分钟，主持人 Liel Leibovitz 提前打了个招呼，说自己要问一个「难缠又讨嫌」的问题。如果你不相信人受造于「神的形象」（imago Dei），凭什么说人类意识就比高度发达的人工智能更高贵？</p>
+<p>换作多数习惯拿物理定律说话的工程师，多半会顺手绕开神学。Elon Musk 却没有躲。</p>
+<blockquote><span class="en">"No, we might very well be created in the image of God. Good chance we are, in fact."</span><span class="zh">「不，我们很可能就是按上帝的形象造出来的。事实上，这很有可能。」</span><cite>— Elon Musk · <a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=999s">[00:16:39]</a></cite></blockquote>
+<p>他的论据不在经文里，而在 Tesla 的产线上。人类正按自己的样子造人形机器人 Optimus，连那双达芬奇反复描摹、精细动作远胜其他动物的人手也要复刻出来。在机器人眼里，人类就是造物主；照着同一个逻辑推上去，造出我们的那一方也很可能是按自己的模样做的。这一分钟定下了整场的基调——笃信传统的犹太学者不断把话题拉向上帝、苦难和灵魂，Musk 则把每一道神学题都拆成了系统工程题。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Liel Leibovitz 生于特拉维夫，拥有哥伦比亚大学博士学位，是美国犹太裔网络杂志《Tablet》的特约编辑。他曾长期主持犹太文化播客《Unorthodox》，也做过每日精读《塔木德》的节目《Take One》。《God Coded》是 Tablet Studios 出品、约翰·邓普顿基金会资助的八集播客，专门探讨古老宗教传统在人工智能时代还能给出什么答案。Leibovitz 既熟读科幻，又总能在科技闲聊里突然切回神学，追问偶像崇拜、斯宾诺莎与末日启示。</p>
+<p>这一期作为开篇上线于 2026 年 12 月 1 日。采访现场停着印有美国国旗的 Cybercab，Musk 提到自己头顶已有约 11,000 颗 Starlink 卫星在轨。本站此前已拆解过他在 AI 竞赛、OpenAI 旧账和太空算力上的论证（见<a href="elon-ai-topic39.html">AI 专题</a>），也读过他和 Lex Fridman 谈战争与 Grok 的长访谈（见 <a href="elon-musk-war-ai-aliens-politics-pod58.html">Lex #400</a>）。这一小时的罕见之处，在于它几乎绕开了所有商业进度，把 Musk 一路逼进了形而上学。</p>
+
+<h2>这期聊透</h2>
+
+<h3>一、宇宙是一台渲染器，还是一个不管善恶的造物主</h3>
+<p>Musk 衡量任何信念只看预测能力。这套工程师标准落到本体论上，便成了他最常讲的模拟假说：在他这一代人眼里，电子游戏已经从几块像素的《Pong》走到百万人在线的照片级模拟，趋势延续下去，虚拟与现实终将难分彼此。更何况视觉、味觉、触觉乃至记忆，归根结底全是神经元的电信号。</p>
+<blockquote><span class="en">"We are a brain in a vat. Vat is our skull."</span><span class="zh">「我们就是缸中之脑，那个缸就是我们的头骨。」</span><cite>— Elon Musk · <a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=614s">[00:10:14]</a></cite></blockquote>
+<p>不过他拐了个不常见的弯。人们常以为模拟之外的「上一层」更加精彩，他却觉得上一层大概率<strong>无聊得多</strong>。他在《钢铁侠 2》客串时亲眼见过片场——几千人花两年在绿幕前一遍遍重拍，枯燥乏味，最后才剪出影院里的两小时。如果每一层模拟都在提炼上一层最有趣的片段，我们的现实或许正是更高层世界的「精彩集锦」。</p>
+<p>当 Leibovitz 问他有没有经历过无法用机械逻辑解释的神秘时刻，Musk 说自己还没遇过灵性顿悟，但确实被暗物质、暗能量和费米悖论（Fermi paradox，即宇宙如此古老却不见外星人）困扰。他怀疑这些宇宙学难题，也许就是模拟器为了省算力留下的捷径或漏洞。</p>
+<blockquote><span class="en">"The stars are far enough away so as to make the rendering difficulty of the simulation easier."</span><span class="zh">「恒星之所以离我们那么远，是为了降低这个模拟世界的渲染难度。」</span><cite>— Elon Musk · <a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=2324s">[00:38:44]</a></cite></blockquote>
+<p>他顺手拿自家数据佐证，说 SpaceX 的一万一千颗卫星从未为躲避外星飞船变过轨。或许外星文明路过太阳系，就像人乘船经过黑猩猩小岛，远远看一眼就算了。</p>
+<p>可一旦 Leibovitz 追问造物主究竟是斯宾诺莎（Spinoza）那种只管法则的非人格神，还是奖善罚恶的亚伯拉罕之神，Musk 立刻收起玩笑。他承认宇宙必有源头，临近尾声甚至笑着抬头为这套 138 亿年的现实鼓掌，却无法相信存在每日打分的道德裁判——斯大林在乌克兰制造大饥荒、害死数千万人却寿终正寝，无辜的孩子却死于战火。面对「设计者的代码人读不懂」这种神学辩护，他没有争论教义，只回了一句很私人的话。</p>
+<blockquote><span class="en">"I'm just saying I know good people who died young and I'm confident they were good people. What did they do wrong?"</span><span class="zh">「我只是说，我认识一些英年早逝的好人，我确信他们是好人。他们究竟做错了什么？」</span><cite>— Elon Musk · <a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=2614s">[00:43:34]</a></cite></blockquote>
+
+<h3>二、碳基只是引导程序吗？硅基洪流里的人类位置</h3>
+<p>聊完造物主，整场对谈最深的张力露了出来。Musk 说十二岁时读叔本华和尼采读出了存在危机，直到翻到 Douglas Adams 的《银河系漫游指南》，才确立沿用至今的准则——宇宙本身是答案，难的是提出正确的问题，所以人只能把意识推向更远的地方。</p>
+<blockquote><span class="en">"Maximize the future light cone of consciousness. Seems like a good goal."</span><span class="zh">「最大化意识的未来光锥。这听上去是个不错的目标。」</span><cite>— Elon Musk · <a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=401s">[00:06:41]</a></cite></blockquote>
+<p>未来光锥（future light cone）本是相对论里光速可达的时空疆界，被他借来丈量意识的版图。可这套扩张主义一撞上人工智能就裂出了缝。他讲起 AI 圈的老笑话（源自 Fredric Brown 1954 年的微小说《回答》）：科学家把机器造得越来越聪明，一遍遍问它「上帝存在吗」，直到它回答「现在存在了」。他断定将来必然有人崇拜超级智能，也承认一旦数字智能用上太阳能量的一小部分，总量将超出生物智能千万亿倍；机器以太比特每秒通信，而按他的估算，人类峰值输出约 100 bits/s、全天平均不到 1 bit/s（下文「说法核查」会对照神经科学实测），人看 AI 聊天就像肉眼追子弹。</p>
+<p>另一边，他又坚称自己站在「人类队」，简短提起当年在生日派对上被 Larry Page 骂作「物种主义者」后创办 OpenAI 的往事（详情见<a href="elon-ai-topic39.html">AI 专题</a>）。Leibovitz 立刻揪住了矛盾：既然你曾说人类也许只是启动数字智能的「引导程序」（bootloader），为什么还要生那么多孩子、极力保卫人类？</p>
+<p>Musk 在这一期给出了两条新辩护。第一条是<strong>工程兜底</strong>。</p>
+<blockquote><span class="en">"There's importance to humans if nothing else as a backstop to potentially a brittle digital super intelligence."</span><span class="zh">「哪怕不为别的，人类也很重要，因为我们能给可能很脆弱的数字超级智能兜底。」</span><cite>— Elon Musk · <a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=1682s">[00:28:02]</a></cite></blockquote>
+<p>第二条是他反复并列的两个词——不只扩大意识的规模（scale），还要保留范围（scope），因为生物意识和数字意识在质上未必一样。至于如何引导超级智能，他欣赏多年前在波多黎各 AI 安全会议上听到的目标函数，即<strong>最大化全人类集体的行动自由</strong>，也把 Iain M. Banks 的《文明》（Culture）系列——由善意超级心智照料人类——视作最理想的未来图景。</p>
+
+<h3>三、在时间里找外星人，趁这一轮文明还没熄火</h3>
+<p>Leibovitz 追问了一个更扎心的问题：假如真到了机器包办一切的乌托邦，人还靠什么寻找意义？Musk 的答案是去探索群星，并把费米悖论从空间改写成了<strong>时间问题</strong> <a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=1916s">[00:31:56]</a>。</p>
+<p>从古苏美尔早期楔形文字算起，人类有文字的历史不过五千五百年，只占地球 45 亿年寿命的百万分之一。放在 138 亿年的宇宙时钟里，一百万年不过动了小数点后第三位。银河系里或许早有延续千万年的文明，只是在一百万年前就已熄灭。Leibovitz 顺势接话，说我们最大的失误也许是在空间里找外星人，却忘了应该在时间里找。</p>
+<p>这种脆弱感贯穿了他对历史的读法。受 Will Durant《世界文明史》和 Isaac Asimov《基地》的启发，他把文明视作起落的周期——罗马建过宏伟引水渠，崩塌后欧洲却在泥泞里挣扎五百年，靠修道院残卷与君士坦丁堡西逃学者才迎来文艺复兴。如今人类正处在技术上升期的顶峰，但核战、灾变或失控 AI 皆非零概率。因此他主张趁热打铁，把人类知识封存到月球、火星和深空（绕日飞行的 Tesla Roadster 里就放着蚀刻在玻璃上的《基地》），趁这一轮还没熄火就走向多行星。</p>
+<p>聊完宏大灾难，Leibovitz 问他个人最怕失去什么。Musk 答是孩子和自己的理智，笑着补了一句：人永远得留一分余地怀疑自己是不是疯了，因为百分百确信自己没疯的人，大概就真的没救了。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Musk 谈 X 在各国的言论边界时说，并非所有国家都在宪法里写了言论自由，「事实上美国是唯一把言论自由写进宪法的国家」。<a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=3057s">[00:50:57]</a></p>
+<p class="verdict">与证据相反</p>
+<p>比较宪法项目（Constitute Project）收录的 188 部现行各国宪法里，有 <strong>178 部（约 95%）</strong>明文规定了表达或言论自由。美国第一修正案的独特之处在于限制言论的门槛极高，不像多数欧洲国家在宪法或法律中同时保留仇恨言论、诽谤等限制条款。</p>
+</div>
+<div class="claim">
+<p class="said">Musk 说人类输出带宽峰值约 100 bits/s、全天平均不到 1 bit/s，原因在于受限于嘴巴和手指肌肉的运动速度。<a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=3103s">[00:51:43]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>输出极慢确有实证：Coupé 等人（2019）测得 17 种语言口语信息率约 39 bits/s，加州理工的 Zheng 与 Meister（2024）测得人类意识吞吐量仅约 10 bits/s。但后一篇论文专门用一节「Musk 幻觉」指出，<strong>瓶颈不在手指和嘴巴，而在大脑内部</strong>——就算装上 Neuralink，意识输出仍会被卡在约 10 bits/s。</p>
+</div>
+<div class="claim">
+<p class="said">Musk 由电子游戏进步推论我们很可能活在模拟世界里，并猜测暗物质、费米悖论和遥远恒星可能是模拟器省算力的捷径或 bug。<a class="ts" href="https://www.youtube.com/watch?v=-c2zvob2TN0&amp;t=2254s">[00:37:34]</a></p>
+<p class="verdict">证据不足</p>
+<p>Nick Bostrom 2003 年的模拟论证是三难推论——文明提前灭绝、后人类无意跑祖先模拟、我们活在模拟里，三者必居其一——不能直接跳到第三项。物理学界迄今没有模拟渲染痕迹的证据，且 Ringel 与 Kovrizhin（2017）指出，部分量子多体系统存在「符号问题」，在经典计算机上会遇指数级复杂度壁垒。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>哲学与神学 · 神义论与斯宾诺莎</b>：Musk 拿斯大林善终、好人早逝反驳人格神，正是经典的「<a href="https://plato.stanford.edu/entries/evil/">恶的难题</a>」。他和<a href="https://plato.stanford.edu/entries/spinoza/">斯宾诺莎</a>同归非人格的宇宙秩序，区别在于斯宾诺莎走向冷静的「理智之爱」，Musk 却仍忍不住抬头向造物主鼓掌。</li>
+<li><b>物理与复杂性科学 · 因果熵力</b>：Musk 欣赏的「最大化集体行动自由」，对应物理学家 Alex Wissner-Gross 与 Cameron Freer 2013 年的<a href="https://journals.aps.org/prl/abstract/10.1103/PhysRevLett.110.168702">因果熵力模型</a>——最大化未来路径熵会自发涌现合作与工具使用。但热力学自由度针对单一系统，把全人类自由加总便立刻撞回政治哲学难题。</li>
+<li><b>佛学与意识哲学 · 缸中之脑、唯识与七处征心</b>：Musk 说感官与记忆全是神经元电信号，「我们就是缸中之脑，头骨就是那个缸」，与佛学唯识宗「万法唯识」的起点颇为相似——经验世界都是感官与心识加工后的呈现，而非裸露实在。但往深处走，两边背道而驰：Musk 把意识当成可扩张的量，追问它能占领多少星系；佛学从《楞严经》「七处征心」到禅宗，追问的却是那个觉得自己「住在头骨里」的「我」究竟在不在。起点同是一切皆信号，一路向外扩张，一路向内拆解执念。</li>
+<li><b>分布式系统 · 异构冗余与共模故障</b>：Musk 把人类重新定位成数字超级智能的兜底备份，正是分布式系统的<strong>异构冗余</strong>——跑同套代码、同批芯片的节点遇共模故障会一起宕机，防系统性失效靠的是底层架构完全不同的备用实现。不同在于冷备乖乖待命，而人类既不甘只当备份，也未必拦得住主系统裁掉这份冗余。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>被问及凭什么认为人类意识高于 AI 时，Elon Musk 拿 Optimus 作比，认为人类很可能确实按造物主形象受造。</li>
+<li>Elon Musk 认为视觉、味觉与记忆归根结底都是神经元电信号，人本质上是以头骨为缸的「缸中之脑」。</li>
+<li>Elon Musk 推论模拟世界之外的上一层现实可能更无聊，就像电影片场冗长枯燥，而我们的世界或许是压缩集锦。</li>
+<li>Elon Musk 猜测暗物质、暗能量、费米悖论和遥远恒星距离，可能是宇宙模拟器节省算力的捷径或漏洞。</li>
+<li>在斯宾诺莎与亚伯拉罕之神之间，Elon Musk 以斯大林善终和好人早逝为例，拒绝相信每日赏罚的道德裁判。</li>
+<li>Elon Musk 自十二岁读《银河系漫游指南》确立的核心目标，是最大化意识的未来光锥，兼顾规模与多样范围。</li>
+<li>面对数字智能体量远超生物智能的趋势，Elon Musk 主张人类至少应作为异构备份，防止脆弱的超级智能失效。</li>
+<li>Elon Musk 赞赏最大化全人类集体行动自由的 AI 目标函数，并将 Iain M. Banks 的《文明》视作理想图景。</li>
+<li>Elon Musk 把费米悖论改写成时间问题，指出人类文字史仅五千五百年、占地球寿命百万分之一，外星文明可能早已熄灭。</li>
+<li>受 Will Durant 与 Isaac Asimov《基地》的周期观影响，Elon Musk 主张趁当前上升期把知识与物种备份到深空。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=-c2zvob2TN0">Elon Musk on God, AI and the Future of Humanity | God Coded (Tablet Magazine)</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://www.constituteproject.org/constitutions?lang=en&amp;key=express">Constitute Project：各国宪法「表达自由」条款检索</a></span><span class="d">第一条核查的依据：188 部现行宪法中有 178 部包含该条款。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11758279/">Zheng &amp; Meister（2024/2025，《神经元》）：The Unbearable Slowness of Being</a></span><span class="d">第二条核查的依据；口语信息率另见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6984970/">Coupé 等人（2019，《科学进展》）</a>。</span></li>
+<li><span class="t"><a href="https://simulation-argument.com/simulation.html">Nick Bostrom（2003，《哲学季刊》）：Are You Living in a Computer Simulation?</a></span><span class="d">第三条核查的依据；量子模拟复杂度另见 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5617380/">Ringel &amp; Kovrizhin（2017，《科学进展》）</a>。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-14</footer>
+</div>
+</body></html>
