@@ -17,7 +17,7 @@ Making Sense 另加主题过滤：它的意识与哲学存货大半在付费墙�
 > - **本清单不写内容钩子**：钩子只能从标题猜，而猜出来的钩子会变成引擎的先入之见。
 >   引擎读到什么写什么。
 
-共 210 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
+共 226 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
 
 The Peterman Pod 不按播放量取，按嘉宾级别人工挑：图灵奖得主、编程语言与基础系统的创造者、业界最高职级（VP / Distinguished / IC9 / CTO / 总监）；
 职业发展类以高职级的人为主，另有 BigCat 逐期勾回的几期（IC7/IC8、M2 等）。
@@ -29,6 +29,8 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
 2026-11-01 加入 The Diary of a CEO 39 期：先按主题筛掉健康恐慌、战争、UFO、阴谋论、两性和名人八卦，同一嘉宾只留一期，再按播放量排；BigCat 在选片面板里决定全部收下。未写的部分按频道比例重新穿插。
 
 2026-11-08 加入 The Joe Rogan Experience 25 期，BigCat 在选片清单里确认（原定 15 个名额，看过候选后放开）：沿用 Diary of a CEO 的筛法，去掉 UFO / 外星人、阴谋论、健康恐慌、战争、两性话题、名人八卦，以及 MMA / 喜剧圈闲聊和打猎；同一嘉宾只留一期；再去掉已写过人物专题的嘉宾（Musk、黄仁勋、Naval）、本站已有专门节目的嘉宾（Sean Carroll、Huberman、Lex、Sam Harris）、本站已写过的嘉宾（Roger Penrose、Roman Yampolskiy）。剩下的按读者兴趣挑（意识、神经科学、心理、演化、物理、AI / 计算机，旁支商业），优先说法核查价值高的，兴趣相近时按播放量排。全部来自 PowerfulJRE 频道（@joerogan），频道 1815 期长节目全部查过播放量；Matthew Walker #1109、Paul Stamets #1035 已不在 YouTube 上。未写的部分按频道比例重新穿插。
+
+2026-12-14 加入 16 期 2026 年下半年重磅新访谈（BigCat 确认）：马斯克 5 期（Tim Pool、God Coded、NYT DealBook Summit、Baron Investment Conference、The Economist，灰行归入「Elon Musk 专题」）；其他人 11 期（Sam Altman × a16z 归入「Sam Altman 专题」、Demis Hassabis × MIT 归入「Demis Hassabis 专题」、Obama × Ezra Klein、Dwarkesh 3 期 [Paul Christiano / Kokotajlo & Erdil 辩论 / Robert Caro]、Lex #503 AI Crisis in Math、The Peterman Pod 3 期 [Venki Ramakrishnan / Thomas Dimson / Charlie O'Neill]、Acquired LEGO）。新期穿插排入未写队列前段。
 
 ---
 
@@ -404,6 +406,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/science-eating-health-fat-loss-lean.txt`
   - slug: `science-eating-health-fat-loss-lean`
 
+- **Tim Pool Show** — The Singularity is Here with Elon Musk
+  - 2026 · 94 分钟 · 3,870,030 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=JtqP8AufO64>
+  - transcript: `transcripts/elon-tim-pool-2026.txt`
+  - slug: `elon-tim-pool-2026`
+
 - **The Diary of a CEO** — The Man Who Calls BS On AI: They’re LYING About AI, 2027 Is When It All Breaks! | Ed Zitron
   - 2026 · 148 分钟 · 9,727,489 播放 · 人工智能
   - source: <https://www.youtube.com/watch?v=Lf5oqGOCRCM>
@@ -415,6 +423,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=e5O1Y-5phEU>
   - transcript: `transcripts/daron-acemoglu-liberalism-automation-educated-elite.txt`
   - slug: `daron-acemoglu-liberalism-automation-educated-elite`
+
+- **The a16z Show** — OpenAI CEO on Where AI Takes Us Next
+  - 2026 · 46 分钟 · 885,750 播放 · AI / 科技
+  - source: <https://www.youtube.com/watch?v=oXqDllZfe5g>
+  - transcript: `transcripts/sam-altman-a16z-singularity-2026.txt`
+  - slug: `sam-altman-a16z-singularity-2026`
 
 - **The Pragmatic Engineer** — Distributed databases with Peter Mattis
   - 2026 · 102 分钟 · 186,743 播放 · 计算机 / 系统
@@ -428,6 +442,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/jre-2234-marc-andreessen.txt`
   - slug: `jre-2234-marc-andreessen`
 
+- **The Ezra Klein Show** — Obama on A.I., the Filibuster and the Feeling That No One’s in Control | The Ezra Klein Show
+  - 2026 · 99 分钟 · 887,125 播放 · 政治 / 社会
+  - source: <https://www.youtube.com/watch?v=yIUOejRifIQ>
+  - transcript: `transcripts/barack-obama-ezra-klein-ai-2026.txt`
+  - slug: `barack-obama-ezra-klein-ai-2026`
+
 - **The Peterman Pod** — Ex-Stripe CTO: Hiring Without Leetcode, Career Growth, Coding as a Leader (Career Story)
   - 2025 · 126 分钟 · 94,488 播放 · 职业 / 管理
   - source: <https://www.youtube.com/watch?v=hl6Ryc_NUm8>
@@ -439,6 +459,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=pcPZ0Z0bO1o>
   - transcript: `transcripts/robert-sapolsky-behave-way-do.txt`
   - slug: `robert-sapolsky-behave-way-do`
+
+- **God Coded (Tablet)** — Elon Musk on God, AI and the Future of Humanity
+  - 2026 · 59 分钟 · 2,433,705 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=-c2zvob2TN0>
+  - transcript: `transcripts/elon-god-coded-2026.txt`
+  - slug: `elon-god-coded-2026`
 
 - **The Diary of a CEO** — How To Make Money..."Do Not Buy A House!" 10 Ways To Make REAL Money: Ramit Sethi
   - 2023 · 98 分钟 · 9,112,396 播放 · 商业 / 投资 / 职业
@@ -452,6 +478,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/paul-rosolie-amazon-jungle-uncontacted-tribes.txt`
   - slug: `paul-rosolie-amazon-jungle-uncontacted-tribes`
 
+- **MIT / McGovern Institute** — Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)
+  - 2026 · 48 分钟 · 324,867 播放 · AI / 科技
+  - source: <https://www.youtube.com/watch?v=G7MF3xXwti8>
+  - transcript: `transcripts/demis-hassabis-mit-kornbluth-2026.txt`
+  - slug: `demis-hassabis-mit-kornbluth-2026`
+
 - **The Peterman Pod** — Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings | Adam Ernst
   - 2026 · 40 分钟 · 92,028 播放 · 职业 / 管理
   - source: <https://www.youtube.com/watch?v=YA_OYJF3Mmw>
@@ -463,6 +495,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=8JDMKyTpXWc>
   - transcript: `transcripts/pete-buttigieg-crank-realignment.txt`
   - slug: `pete-buttigieg-crank-realignment`
+
+- **Dwarkesh Podcast** — AIs might overthrow the government within a year – Paul Christiano
+  - 2026 · 99 分钟 · 694,395 播放 · AI / 科技
+  - source: <https://www.youtube.com/watch?v=SyHM5hNPAEo>
+  - transcript: `transcripts/paul-christiano-dwarkesh-2026.txt`
+  - slug: `paul-christiano-dwarkesh-2026`
 
 - **A Life Engineered** — Why This Amazon Director Walked Away From Everything at 42 | Dave Anderson
   - 2025 · 48 分钟 · 69,956 播放 · 职业 / 管理
@@ -476,6 +514,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/mark-zuckerberg-interview.txt`
   - slug: `mark-zuckerberg-interview`
 
+- **NYT DealBook Summit** — Elon Musk Says He’s ‘Not MAGA’
+  - 2026 · 47 分钟 · 829,249 播放 · 商业 / 投资
+  - source: <https://www.youtube.com/watch?v=zWeT91uH7LI>
+  - transcript: `transcripts/elon-dealbook-2026.txt`
+  - slug: `elon-dealbook-2026`
+
 - **The Diary of a CEO** — The ADHD Doctor: “I’ve Scanned 250,000 Brains” You (Steven Bartlett) Have ADHD!!! Dr Daniel Amen
   - 2023 · 109 分钟 · 8,994,084 播放 · 神经科学 / 心理
   - source: <https://www.youtube.com/watch?v=ycTZ_t-aiuU>
@@ -487,6 +531,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=xJ6Ym719urg>
   - transcript: `transcripts/jre-1385-paul-stamets.txt`
   - slug: `jre-1385-paul-stamets`
+
+- **The Peterman Pod** — Ex-OpenAI Eng Lead: Building Sora, IG’s Algorithm, Career Growth & Promos
+  - 2026 · 135 分钟 · 57,740 播放 · 职业 / 管理
+  - source: <https://www.youtube.com/watch?v=zpWpkD8PCSs>
+  - transcript: `transcripts/peterman-thomas-dimson-sora-2026.txt`
+  - slug: `peterman-thomas-dimson-sora-2026`
 
 - **Huberman Lab** — What Alcohol Does to Your Body, Brain & Health
   - 2022 · 121 分钟 · 7,993,023 播放 · 神经科学 / 心理
@@ -500,6 +550,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/ajeya-cotra-might-be-clearest-warning.txt`
   - slug: `ajeya-cotra-might-be-clearest-warning`
 
+- **Dwarkesh Podcast** — An honest conversation about what's happening in AI
+  - 2026 · 96 分钟 · 971,712 播放 · AI / 科技
+  - source: <https://www.youtube.com/watch?v=TbKkN1cesTo>
+  - transcript: `transcripts/kokotajlo-erdil-debate-dwarkesh-2026.txt`
+  - slug: `kokotajlo-erdil-debate-dwarkesh-2026`
+
 - **The Peterman Pod** — Turing Award Winner: Data Abstraction, Dijkstra, Distributed Systems | Barbara Liskov
   - 2026 · 34 分钟 · 91,974 播放 · 计算机 / 系统
   - source: <https://www.youtube.com/watch?v=T9CGjbPZeaM>
@@ -511,6 +567,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=R6xbXOp7wDA>
   - transcript: `transcripts/dopamine-expert-doing-once-fixes-dopamine.txt`
   - slug: `dopamine-expert-doing-once-fixes-dopamine`
+
+- **Baron Investment Conference** — Elon Musk & Ron Baron: Terafab, Starship & Data Centers in Space | Baron Investment Conference 2026
+  - 2026 · 62 分钟 · 281,916 播放 · 商业 / 投资
+  - source: <https://www.youtube.com/watch?v=ir-DFO_5yPw>
+  - transcript: `transcripts/elon-ron-baron-2026.txt`
+  - slug: `elon-ron-baron-2026`
 
 - **In Depth (First Round)** — Twitter's former CEO on rebuilding the web for AI | Parag Agrawal (Co-founder and CEO of Parallel)
   - 2025 · 65 分钟 · 74,821 播放 · 职业 / 管理
@@ -524,6 +586,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/jre-1506-james-nestor.txt`
   - slug: `jre-1506-james-nestor`
 
+- **Lex Fridman Podcast** — AI Crisis in Math: Navier-Stokes, Riemann Hypothesis & Complexity Theory | Lex Fridman Podcast #503
+  - 2026 · 214 分钟 · 1,978,788 播放 · 计算机 / 系统
+  - source: <https://www.youtube.com/watch?v=ZAzWPE9CItg>
+  - transcript: `transcripts/lex-503-ai-crisis-in-math-2026.txt`
+  - slug: `lex-503-ai-crisis-in-math-2026`
+
 - **The Peterman Pod** — Creator of Scala: Comparing Languages And How AI Will Impact Them | Martin Odersky
   - 2026 · 57 分钟 · 87,980 播放 · 计算机 / 系统
   - source: <https://www.youtube.com/watch?v=LdN4sPWM-WY>
@@ -535,6 +603,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=W0vTZrZny6A>
   - transcript: `transcripts/top-psychologist-donald-hoffman-seeing-true.txt`
   - slug: `top-psychologist-donald-hoffman-seeing-true`
+
+- **The Peterman Pod** — Nobel Prize Winner: AI’s Impact On Drug Discovery And Biology | Venki Ramakrishnan
+  - 2026 · 43 分钟 · 57,821 播放 · 科学 / 生物
+  - source: <https://www.youtube.com/watch?v=-1q0zA21AkY>
+  - transcript: `transcripts/peterman-venki-ramakrishnan-2026.txt`
+  - slug: `peterman-venki-ramakrishnan-2026`
 
 - **Mindscape (Sean Carroll)** — Mindscape 245 | Solo: The Crisis in Physics
   - 2023 · 262 分钟 · 169,642 播放 · 物理 / 宇宙学
@@ -548,6 +622,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/andrew-huberman-real-reason-can-t.txt`
   - slug: `andrew-huberman-real-reason-can-t`
 
+- **Acquired** — LEGO: The Greatest Toy of All Time (Audio)
+  - 2026 · 241 分钟 · 31,002 播放 · 商业 / 投资
+  - source: <https://www.youtube.com/watch?v=1F9aMrQKhA0>
+  - transcript: `transcripts/acquired-lego-2026.txt`
+  - slug: `acquired-lego-2026`
+
 - **The Peterman Pod** — Intern to Microsoft Distinguished Engineer in 11 Promotions (Career Story)
   - 2025 · 92 分钟 · 77,461 播放 · 职业 / 管理
   - source: <https://www.youtube.com/watch?v=d8tRM8RJ52M>
@@ -559,6 +639,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=_bN4spt3744>
   - transcript: `transcripts/jre-1366-richard-dawkins.txt`
   - slug: `jre-1366-richard-dawkins`
+
+- **The Economist** — The full-length interview with Elon Musk | The Economist
+  - 2026 · 85 分钟 · 8,616,742 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=XuoqKYxDHVc>
+  - transcript: `transcripts/elon-economist-2026.txt`
+  - slug: `elon-economist-2026`
 
 - **Huberman Lab** — Effects of Fasting & Time Restricted Eating on Fat Loss & Health | Huberman Lab Podcast #41
   - 2021 · 146 分钟 · 7,497,290 播放 · 健康 / 体能
@@ -572,6 +658,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - transcript: `transcripts/david-kipping-alien-civilizations-habitable-worlds.txt`
   - slug: `david-kipping-alien-civilizations-habitable-worlds`
 
+- **Dwarkesh Podcast** — What Robert Caro learned about power after studying it for 50 years
+  - 2026 · 61 分钟 · 403,694 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=f0J_EeW42Lo>
+  - transcript: `transcripts/robert-caro-dwarkesh-2026.txt`
+  - slug: `robert-caro-dwarkesh-2026`
+
 - **Acquired** — Lockheed Martin (Audio)
   - 2023 · 218 分钟 · 215,681 播放 · 商业 / 投资
   - source: <https://www.youtube.com/watch?v=atMrnp_EVcI>
@@ -583,6 +675,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=AaeXt_ocDKY>
   - transcript: `transcripts/paul-gillingham-mexico-stays-together.txt`
   - slug: `paul-gillingham-mexico-stays-together`
+
+- **The Peterman Pod** — Head of Model Training: A Primer On Key Concepts In AI Research | Charlie O’Neill
+  - 2026 · 70 分钟 · 118,839 播放 · 计算机 / 系统
+  - source: <https://www.youtube.com/watch?v=dyeea15BcH8>
+  - transcript: `transcripts/peterman-charlie-oneill-ai-2026.txt`
+  - slug: `peterman-charlie-oneill-ai-2026`
 
 - **The Pragmatic Engineer** — Scaling Uber with Thuan Pham (Uber’s first CTO)
   - 2026 · 99 分钟 · 270,506 播放 · 计算机 / 系统

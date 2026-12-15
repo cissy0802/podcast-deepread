@@ -13,8 +13,8 @@ BigCat 想**系统地读他**：按主题把他亲口说过的东西理成体系
 ## 和 NAVAL.md 不一样的地方
 
 - **素材**（私有仓 `../podcast-transcripts/`）：
-  - **访谈转写**（YouTube ASR，轮次不带名字）：`transcripts/elon-*.txt`，即 Joe Rogan #1470（2020）/ #2223（2024）/ #2404（2025）、TED 2017、TED 超级工厂对谈（2022）、Starbase 巡游上下两集（Everyday Astronaut，2021）、Starfactory 巡游（Everyday Astronaut）、Nikhil Kamath（People by WTF）、All-In Summit 2024、Peter Diamandis #220（2026）、Ron Baron 投资大会（2022）；外加 `TOPICS.md` 里本来就有的三期：`elon-musk-spacex-mars-tesla-autopilot`（Lex #252，2021）、`elon-musk-war-ai-aliens-politics`（Lex #400，2023）、`elon-musk-months-cheapest-place-put`（Dwarkesh，2026）。头部有 upload_date，年份以它为准。
-  - **文字**：`elon/*.md`，Tesla 宏图计划第一部（2006，Musk 署名博客）、第二部（2016，同上）、第三部（2023，Tesla 公司白皮书，**不是他本人署名**，引用时写「Tesla 的白皮书」）。第四部没抓到，要用就去公开页面读，读不到不写。
+  - **访谈转写**（YouTube ASR，轮次不带名字）：`transcripts/elon-*.txt`，即 Joe Rogan #1470（2020）/ #2223（2024）/ #2404（2025）、TED 2017、TED 超级工厂对谈（2022）、Starbase 巡游上下两集（Everyday Astronaut，2021）、Starfactory 巡游（Everyday Astronaut）、Nikhil Kamath（People by WTF，2025）、All-In Summit 2024、Peter Diamandis #220（2026-01）、Ron Baron 投资大会（2022）；外加 `TOPICS.md` 里收录的单期：`elon-musk-spacex-mars-tesla-autopilot`（Lex #252，2021）、`elon-musk-war-ai-aliens-politics`（Lex #400，2023）、`elon-musk-months-cheapest-place-put`（Dwarkesh，2026-02），以及 **2026-12-14 新增的五场 2026 下半年新访谈**：`elon-economist-2026`（The Economist，2026-07）、`elon-ron-baron-2026`（Baron Investment Conference，2026-11）、`elon-dealbook-2026`（NYT DealBook Summit，2026-11）、`elon-god-coded-2026`（God Coded / Tablet，2026-12）、`elon-tim-pool-2026`（Tim Pool Show，2026-12）。头部有 upload_date，年份以它为准。
+  - **文字**：`elon/*.md`，Tesla 宏图计划第一部（2006，Musk 署名博客）、第二部（2016，同上）、第三部（2023，Tesla 公司白皮书，**不是他本人署名**，引用时写「Tesla 的白皮书」）、第四部（`2025-09-01-master-plan-4.md`，Tesla 发布）。
   - Lex / Dwarkesh 那三期将来会有单期精读页（由主引擎按 `TOPICS.md` 写）。本专题可以用它们的转写，但**不复述成单期摘要**；那三页若已存在（`ls elon-musk-*-pod*.html`），在正文里链接过去。
 - **说话人**：Rogan、Lex、Dwarkesh 都会长篇插话；All-In、Diamandis 是多人。**只把 Musk 本人说的算在他头上**，拿不准就转述。
 - **数字和时间表是他的核心体裁。** 他几乎每场访谈都给数字（成本、产量、年份）。引用时写明**说的日期**，「边界」优先拿他的数字和时间表去对后来的公开数据（财报、FAA/SpaceX 发布记录、交付量）。预测不判「对错」，判「到期了没有、兑现了多少」。
