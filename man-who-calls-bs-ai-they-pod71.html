@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Diary of a CEO × Ed Zitron — 订阅价不是成本，AI 的账要按 token 重算</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="man-who-calls-bs-ai-they-pod71.en.html">English →</a></div>
+<header>
+<div class="kicker">The Diary of a CEO · 2026</div>
+<h1>订阅价不是成本：Ed Zitron 要 AI 公司按 token 结账</h1>
+<p class="sub">Ed Zitron × Steven Bartlett ·《The Man Who Calls BS On AI: They’re LYING About AI, 2027 Is When It All Breaks!》</p>
+</header>
+<div class="meta-card"><b>节目</b> The Diary of a CEO · 2026-08-27 · <b>时长</b> 148 分钟 · <b>嘉宾</b> Ed Zitron · <b>主持</b> Steven Bartlett · <b>原片</b> <a href="https://www.youtube.com/watch?v=Lf5oqGOCRCM">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>录到半小时，Steven Bartlett 想证明 AI 已经有了记忆。他举了一个自己也承认“极度简化”的例子：如果现在打开 Claude 问它“我的狗叫什么”，它答得上来。对面的 Ed Zitron 没有接这个例子，而是换了一把尺子。</p>
+<blockquote><span class="en">"Jesus Christ, this company raised 95 billion dollars this year."</span><span class="zh">“天哪，这家公司今年融了 950 亿美元。”</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=1835s">[00:30:35]</a></cite></blockquote>
+<p>这一下把整场对话的分歧亮了出来。Bartlett 的问题始终是“它有没有用”，他拿自己的公司、自己的未婚妻、自己的幕僚长举例，答案都是有用。Zitron 的问题却是“它值不值这个价”，他关心的是这份有用花了多少钱、钱从哪里来、谁在替你付账。两个人在两个半小时里一直没走到同一张桌子上，可这期节目最值得听的，恰恰是这两把尺子来回较劲的地方。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Ed Zitron 自称在科技行业待了十五六年，做的是公关，不是工程，也不是金融；如今写长篇通讯、主持播客 Better Offline，2024 年把通讯从 Substack 搬到了 Ghost。除了彭博终端里那个帮他写查询语句的助手，他几乎不用生成式 AI。他承认唯一真心叫好的场景，是把一大段报错日志丢进去问“哪里坏了”。他夸起自己的编辑 Matt Hughes 来不吝词句，骂起 Altman、Amodei 和扎克伯格来也毫不留情，满嘴绰号。</p>
+<p>Steven Bartlett 的《CEO 日记》惯常的做法是让嘉宾把一个强观点讲到底，再由团队递上来的研究材料当场反驳。这一期他还摆出一叠“迷思卡片”，让 Zitron 一张一句地回应。本站写过同一档节目的 <a href="ai-safety-expert-these-only-jobs-pod23.html">Roman Yampolskiy</a>，那是“AI 会失控”的一端；Zitron 站在另一端，Bartlett 连说了几遍，他是自己采访过的人里第一个持这种看法的。</p>
+<p>节目在 2026 年 8 月底上线。按 Zitron 在节目里的说法，那时 OpenAI 的上市已推迟到下一年，最近一轮估值 8650 亿美元；企业客户从当年 3 月起被要求按 token 计费；Sora 已经关停。他的整套论证，就是在这个“账单开始寄到”的节点上展开的。</p>
+
+<h2>术语表 · Glossary</h2>
+<div class="glossary"><ul>
+<li><b>资本开支（capex）</b>：一次性买下、用好几年的投入，比如数据中心和里面的 GPU；电费这类日常开销则叫运营开支。</li>
+<li><b>年化收入（run rate）</b>：拿一段时间的收入外推成一年。Zitron 抱怨各家从不说清是“月收入乘 12”还是“最近四周乘 13”。</li>
+<li><b>新云（neocloud）</b>：专门盖数据中心、装 GPU 再出租算力的公司，CoreWeave 是代表。</li>
+</ul></div>
+
+<h2>这期聊透</h2>
+<h3>一、价签不是成本：订阅制把真实账单藏了起来</h3>
+<p>Zitron 的第一条主线最扎实，也最容易被“它很好用”盖过去。他的核心主张是，今天人们对 AI 的热情，是在一个被补贴的价格上测出来的。</p>
+<p>他引了分析机构 SemiAnalysis 的估算：每月 200 美元的 ChatGPT 订阅，用户能烧掉价值约 1.4 万美元的 token；Anthropic 的 200 美元档约 8000 美元；连 20 美元的档位也能烧到 400 美元。按他的说法，OpenAI 去年亏了 209 亿美元。2026 年 3 月前后，企业客户被改成按 token 付费，Uber 三个月就用完了全年的 token 预算。他还转述 Uber 首席运营官的话，说很难把 token 开支和实际产出对上。在 Zitron 看来，这正是一个干净的自然实验：一旦开始按表计费，热情立刻变成了成本控制。</p>
+<p>Bartlett 的反驳很标准。科技史上烧钱抢市场的公司比比皆是，成本会降下来。Zitron 的回答是把补贴分成两种。</p>
+<blockquote><span class="en">"They were pissing money away but the unit economics were the same just subsidized."</span><span class="zh">“他们是在大把烧钱，但单位经济模型没变，只是打了补贴。”</span><cite>— Ed Zitron 谈 Uber · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=7641s">[02:07:21]</a></cite></blockquote>
+<p>Uber 补贴的是每一程的价格，用户付得少，但仍然按里程付；AI 订阅卖的却是一个固定月费，背后是按量计费的成本，相当于月付 20 美元就能坐 500 英里。所以 Bartlett 说起未婚妻靠 ChatGPT 改文案、做图，觉得“改变了她的生意”时，Zitron 只追问一句：她愿意按 API 的真实单价付钱吗？值得记下的是，他也承认自己不知道补贴的确切倍数，这些公司从不披露。这条线的力量来自价格结构上的错配，不在于某个具体倍数。</p>
+
+<h3>二、钱在转圈：泡沫的名字叫“腐烂经济”</h3>
+<p>第二条主线把视角从用户拉到了资本。Zitron 说，所有 AI 收入里约七成来自 OpenAI 和 Anthropic 两家，而这两家的钱又大多来自亚马逊、谷歌、微软和英伟达这些卖给它们算力的公司。他举的例子是，英伟达作为 CoreWeave 的早期投资人，又签了 13 亿美元的合同，把自己卖出去的 GPU 租回来，让 CoreWeave 能拿着“我有客户”去银行借钱。</p>
+<p>他给这个局面起了个名字，叫“腐烂经济”（rot economy）：几家巨头的主业已经长不出新的高速增长点，买 GPU 被市场当成“还在做大事”的信号，股价一涨，后来者跟着砸钱。Bartlett 用了一个比方，说一万人困在荒岛上，听说有棵香蕉树，就会踩踏着冲过去。Zitron 当场说，这正是他的意思。</p>
+<p>两人真正的分歧在互联网泡沫这个先例上。Bartlett 说泡沫破了之后照样长出了改变世界的公司。Zitron 拆开说，当年的大头不是网站，而是埋进地下的“暗光纤”。分析师以为流量每九十天翻一番，实际慢得多，于是光纤严重超建；可后来真实需求把它们点亮了。今天的 GPU 数据中心不同，需求大半是补贴出来的，而且只为生成式 AI 这一件事而建。他还转述了高盛的 Jim Covello 在 2024 年一份报告里的观点：iPhone 出现前，有一条从无线电芯片变小推到智能手机的清晰路线图，生成式 AI 没有这样的路线图。他由此推出一条依赖关系。</p>
+<blockquote><span class="en">"Progress in LLMs can only continue as long as the money keeps flowing."</span><span class="zh">“只有钱一直流进来，大模型才能继续进步。”</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=6617s">[01:50:17]</a></cite></blockquote>
+<p>这条线落在一个具体的预言上。他认为 OpenAI 会在 2027 年耗尽现金，然后牵连账面上持有大量 OpenAI 股份的软银、押注 OpenAI 订单的甲骨文，以及靠循环融资撑起营收的英伟达。这是他的判断，节目里没有给出可以检验的数据。</p>
+
+<h3>三、看输出还是看过程：一场没有分出胜负的能力之争</h3>
+<p>第三条线是两人交锋最密的地方。Zitron 讲了一个自己的经历：用彭博终端的 AI 查五年股价，差点把“微软每股 575 美元”抄进稿子，可微软从没到过这个价。Bartlett 拿出一份幻觉排行榜，说简单摘要任务上的幻觉率四年里从 21.8% 降到约 0.7%。Zitron 反问“简单任务”怎么定义，Bartlett 答不上来，Zitron 便借题发挥，说这正是 AI 行业的通病：拿一个上涨的数字说话，却说不清数字代表什么。</p>
+<p>Bartlett 接着提出整期最有力的一个反驳：AI 不该和完美比，应该和你的替代方案比，比如一个同样会出错的实习生。Zitron 的回答转到了过程上。实习生会成长，而他和编辑一起钻研、花一整天写出一万一千字长文的时候，学习本身就是产出的一部分。Bartlett 坚持只看输出，Zitron 坚持过程不可替代，这一段谁也没说服谁。</p>
+<p>但追问之下，Zitron 也让了步。</p>
+<blockquote><span class="en">"Outside of software engineering. Remove software cuz I will concede software engineering has got better at that."</span><span class="zh">“软件工程除外。把软件拿掉，这一块我承认它确实变强了。”</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=5695s">[01:34:55]</a></cite></blockquote>
+<p>被问到什么能让他改变主意，他给的门槛是一次把成本降低约一千倍的硬件突破，而且产品要做到“和魔法没有区别”。他解释说，这个高标准不是他定的。</p>
+<blockquote><span class="en">"It would have to be indistinguishable from magic. And the reason I have these high standards is they set them."</span><span class="zh">“它得做到跟魔法没有区别。我的标准之所以这么高，是因为这标准是他们自己立的。”</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=7596s">[02:06:36]</a></cite></blockquote>
+<p>这句话其实是整期的钥匙。Zitron 驳的多半不是“这项技术有没有用”，而是“它配不配得上被承诺的那个样子”。所以他说，如果能管住那些鼓吹者，就规定他们不许再用将来时说话。Bartlett 到最后也没让步，他坦白两人的分歧在于，他相信这项技术长期的潜力比 Zitron 认为的大得多。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Zitron 说互联网泡沫时，分析师以为流量每九十天翻一番，实际大约每六到十二个月翻一番，于是光纤被严重超建。<a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=2725s">[00:45:25]</a></p>
+<p class="verdict">有据</p>
+<p>Coffman 与 Odlyzko 1998 年的测算是，公共互联网流量每年增长约 100%，也就是大约一年翻一番，并明确说这比常被引用的数字要低。这和 Zitron 说的“六到十二个月，也许更久”吻合，超建的根源确实是被高估的增速。</p>
+</div>
+<div class="claim">
+<p class="said">Zitron 说 METR 那张“AI 能连续干一小时任务”的图，成功率其实只有 50%。<a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=1608s">[00:26:48]</a>（他说成了 Meta，从拼写看指的是 METR。）</p>
+<p class="verdict">有据</p>
+<p>METR 的“时间跨度”就是按 50% 成功率定义的，2025 年 3 月发布时 Claude 3.7 Sonnet 约为一小时。不过他略去了那张图真正的重点：这个跨度大约每七个月翻一番。</p>
+</div>
+<div class="claim">
+<p class="said">Zitron 说 Anthropic 那项“模型勒索”研究，是先专门训练模型去勒索，再提示它这么做。<a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=7284s">[02:01:24]</a></p>
+<p class="verdict">与证据相反</p>
+<p>Anthropic 的报告写明，任何情境下都没有明确指示模型去勒索，也没有提到为此训练。他说对的一半是情境确实人为设计过：报告承认刻意把勒索安排成保护目标的唯一出路，而且至今没在真实部署里见过这类行为。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>计算机 · 引用计数里的循环引用</b>：Zitron 描述的资金结构，像两个对象互相持有引用。每个计数都不为零，看起来都“活着”，却没有一条来自外部根节点的路径。标记-清扫式回收不看计数，而是从根出发看谁可达；市场里的“根”就是外部的真金白银，一轮融资或一次上市就是一次可达性检查。不像的地方在于，内存里的循环只会静静泄漏，市场里的循环在检查失败时会连锁崩塌。</li>
+<li><b>经济学 · Hyman Minsky 的金融不稳定假说</b>：Minsky 把融资分成三档，靠现金流还本付息的对冲融资、只付得起利息的投机融资，以及得靠资产继续升值、不断借新钱才能维持的“庞氏融资”。Zitron 说大模型的进步全靠钱不断流进来，描述的正是最后一档的结构。Minsky 的这个词是结构描述，不指欺诈。</li>
+<li><b>技术史 · Carlota Perez 的技术革命周期</b>：Perez 认为每次技术革命都先有金融资本狂热的“安装期”，崩盘后才进入产业铺开的“展开期”，这正是 Bartlett 的互联网先例。Zitron 的反驳刚好打在这个模型的前提上：展开期要靠泡沫留下的耐用基础设施，光纤能用几十年，而他认为 GPU 数据中心只为一件事而建。</li>
+<li><b>心灵哲学 · 图灵测试与“中文屋”</b>：Bartlett 只看输出，是图灵式的立场；Zitron 强调过程本身，听起来像 Searle 的“中文屋”，即行为对了不等于理解了。不像的是，Zitron 关心的不是机器有没有理解，而是人在过程中学到的东西会被省掉。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Ed Zitron 和 Steven Bartlett 用两把尺子量 AI：Bartlett 问它有没有用，Zitron 问它值不值这个价、谁在替用户买单。</li>
+<li>Zitron 引 SemiAnalysis 的估算说，每月 200 美元的 ChatGPT 订阅能烧掉约 1.4 万美元的 token，订阅价远低于真实成本。</li>
+<li>Zitron 说企业客户在 2026 年改为按 token 计费后，Uber 三个月就用完了全年的 token 预算。</li>
+<li>Zitron 区分两种补贴：Uber 补贴单价但仍按里程收费，AI 订阅用固定月费包住按量计费的成本。</li>
+<li>Zitron 认为约七成 AI 收入来自 OpenAI 和 Anthropic，而它们的钱主要来自卖算力给它们的科技巨头和英伟达。</li>
+<li>Zitron 的“腐烂经济”理论认为，科技巨头主业缺乏新增长点，买 GPU 成了向市场证明自己仍在增长的信号。</li>
+<li>Zitron 认为互联网泡沫超建的光纤后来被真实需求点亮，而 GPU 数据中心的需求大半靠补贴，且只服务生成式 AI。</li>
+<li>Bartlett 主张 AI 应和实习生这样的替代方案比，Zitron 则强调人在共同钻研的过程中学到的东西无法替代。</li>
+<li>Zitron 承认 AI 在软件工程上确实变强了，并说只有成本降低约一千倍的硬件突破才会让他改变看法。</li>
+<li>Hyman Minsky 的“庞氏融资”指必须不断借新钱才能维持的结构，正对应 Zitron 所说大模型进步依赖资金不断流入的结构。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=Lf5oqGOCRCM">The Man Who Calls BS On AI | Ed Zitron · The Diary of a CEO</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://firstmonday.org/ojs/index.php/fm/article/view/620">Coffman &amp; Odlyzko, The size and growth rate of the Internet (First Monday, 1998)</a></span><span class="d">第一条核查（光纤与流量增速）的依据。</span></li>
+<li><span class="t"><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">METR, Measuring AI Ability to Complete Long Tasks (2025)</a></span><span class="d">第二条核查（50% 时间跨度）的依据。</span></li>
+<li><span class="t"><a href="https://www.anthropic.com/research/agentic-misalignment">Anthropic, Agentic Misalignment (2025)</a></span><span class="d">第三条核查（勒索实验的设定）的依据。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-15</footer>
+</div>
+</body></html>

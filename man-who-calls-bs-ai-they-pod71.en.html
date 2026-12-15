@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Diary of a CEO × Ed Zitron — The price is not the cost</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="man-who-calls-bs-ai-they-pod71.html">中文 →</a></div>
+<header>
+<div class="kicker">The Diary of a CEO · 2026</div>
+<h1>The price is not the cost: Ed Zitron wants AI billed by the token</h1>
+<p class="sub">Ed Zitron × Steven Bartlett · "The Man Who Calls BS On AI: They’re LYING About AI, 2027 Is When It All Breaks!"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Diary of a CEO · 2026-08-27 · <b>Length</b> 148 min · <b>Guest</b> Ed Zitron · <b>Host</b> Steven Bartlett · <b>Video</b> <a href="https://www.youtube.com/watch?v=Lf5oqGOCRCM">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Half an hour in, Steven Bartlett tries to show that AI now has memory. He offers an example he admits is "extreme simplified": open Claude, ask it what his dog is called, and it knows. Ed Zitron doesn't engage with the dog. He reaches for a different ruler.</p>
+<blockquote><span class="en">"Jesus Christ, this company raised 95 billion dollars this year."</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=1835s">[00:30:35]</a></cite></blockquote>
+<p>That exchange lays bare the split that runs through the whole episode. Bartlett keeps asking whether the thing is useful, and his examples (his company, his fiancée, his chief of staff) all say yes. Zitron keeps asking whether it is worth the price: what that usefulness costs, where the money comes from, and who is quietly paying the bill. Over two and a half hours the two never quite sit at the same table, and the friction between those two rulers is exactly what makes the episode worth reading closely.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Zitron describes himself as fifteen or sixteen years into the tech industry, in PR rather than engineering or finance. He writes long newsletters, hosts the podcast Better Offline, and moved the newsletter from Substack to Ghost in 2024. Apart from the query helper inside his Bloomberg terminal he barely uses generative AI; the one use he genuinely praises is pasting a giant troubleshooting log and asking what broke. He is lavish about his editor, Matt Hughes, and merciless about Altman, Amodei and Zuckerberg, nicknames included.</p>
+<p>Bartlett's habit on The Diary of a CEO is to let a guest run a strong thesis to the end, then push back with research his team hands him mid-conversation. This time he also brings a stack of "myth cards" for Zitron to answer one sentence at a time. This site has covered the same show's <a href="ai-safety-expert-these-only-jobs-pod23.en.html">Roman Yampolskiy</a> episode, the "AI will escape control" end of the spectrum. Zitron sits at the other end; Bartlett says more than once that he is the first guest with this view.</p>
+<p>The episode went up at the end of August 2026. By Zitron's account, OpenAI's IPO had slipped to the following year after a last round at an $865 billion valuation, enterprise customers had been moved to per-token billing that March, and Sora had been shut down. His whole argument is pitched at the moment the bills start arriving.</p>
+
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>Capex</b>: capital expenditure, long-lived purchases such as data centers and the GPUs inside them, as opposed to running costs like electricity.</li>
+<li><b>Run rate</b>: a slice of revenue extrapolated to a year. Zitron's complaint is that companies never say whether it means a month times 12 or the last four weeks times 13.</li>
+<li><b>Neocloud</b>: a company that builds data centers, fills them with GPUs and rents out the compute; CoreWeave is the archetype.</li>
+</ul></div>
+
+<h2>The episode, in depth</h2>
+<h3>1. The price is not the cost: subscriptions hide the real bill</h3>
+<p>Zitron's first thread is his most solid, and the one most easily drowned out by "but it's so useful." His core claim is that today's enthusiasm for AI has been measured at a subsidized price.</p>
+<p>He cites SemiAnalysis estimates: a $200-a-month ChatGPT plan can burn about $14,000 worth of tokens, Anthropic's $200 tier about $8,000, and even the $20 tier about $400. By his account OpenAI lost $20.9 billion last year. When enterprise customers were moved onto per-token pricing around March 2026, Uber ran through its annual token budget in three months, and he relays Uber's COO saying it is hard to connect token spend to useful outcomes. To Zitron this is a clean natural experiment: the moment the meter starts running, enthusiasm turns into cost control.</p>
+<p>Bartlett's rebuttal is the standard one. Tech history is full of companies that lost money to grab share and then brought costs down. Zitron answers by separating two kinds of subsidy.</p>
+<blockquote><span class="en">"They were pissing money away but the unit economics were the same just subsidized."</span><cite>— Ed Zitron, on Uber · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=7641s">[02:07:21]</a></cite></blockquote>
+<p>Uber discounted each ride, but you still paid by the mile. An AI subscription sells a flat monthly fee on top of a metered cost, as if $20 a month bought you 500 miles of rides. So when Bartlett says ChatGPT transformed his fiancée's business, Zitron asks only one question: would she pay the real per-token API rate? Worth noting: he admits he doesn't know the actual subsidy ratio, because the companies don't disclose it. The force of the argument is the mismatch in the price structure, not any particular multiple.</p>
+
+<h3>2. Money going in circles: the "rot economy"</h3>
+<p>The second thread pulls back from users to capital. Zitron says roughly 70% of all AI revenue comes from OpenAI and Anthropic, and that those two are funded largely by the very companies selling them compute: Amazon, Google, Microsoft and Nvidia. His example is Nvidia, an early CoreWeave investor, signing a $1.3 billion contract to rent back GPUs it had sold, so that CoreWeave could go to a bank and say it had a customer.</p>
+<p>He calls the broader pattern the "rot economy": the giants' core businesses have run out of hypergrowth ideas, buying GPUs became the market's signal that they were still doing something big, the stocks rose, and everyone else piled in. Bartlett offers an analogy, ten thousand people on a desert island stampeding toward a rumored banana tree, and Zitron says on the spot that this is exactly his point.</p>
+<p>Their real disagreement is over the dot-com precedent. Bartlett says the bubble burst and generational companies were born anyway. Zitron takes it apart: the big money then was not websites but "dark fiber." Analysts believed traffic was doubling every ninety days, it was growing far more slowly, fiber was massively overbuilt, and real demand later lit it up. Today's GPU data centers are different, he argues, because most of the demand is subsidized and the buildings serve one purpose only. He also relays Goldman Sachs' Jim Covello's 2024 point that before the iPhone there was a visible roadmap from shrinking radios to a smartphone, and that generative AI has no such roadmap. From there he draws a dependency.</p>
+<blockquote><span class="en">"Progress in LLMs can only continue as long as the money keeps flowing."</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=6617s">[01:50:17]</a></cite></blockquote>
+<p>The thread lands on a specific forecast: OpenAI runs out of cash in 2027 and drags down SoftBank, with its large paper stake, Oracle, with its OpenAI-dependent buildout, and Nvidia, whose revenue he sees as propped up by circular financing. This is his forecast; the episode offers no testable data for it.</p>
+
+<h3>3. Output or process: a capability fight with no winner</h3>
+<p>The third thread is where they clash most often. Zitron tells a story of his own: he used his Bloomberg terminal's AI to pull five years of stock prices and nearly pasted "Microsoft at $575 a share" into a newsletter, though Microsoft has never traded there. Bartlett produces a hallucination leaderboard showing rates on simple summarization tasks falling from 21.8% to about 0.7% in four years. Zitron asks how "simple tasks" are defined; Bartlett doesn't know, and Zitron runs with it as a symptom of the whole industry: point at a number going up without being able to say what it measures.</p>
+<p>Bartlett then makes his strongest move: AI should be compared not with perfection but with your alternative, such as an intern who also makes mistakes. Zitron shifts to process. An intern grows, and on the day he and his editor dug through research and wrote an 11,000-word piece together, the learning was part of the output. Bartlett holds that only output matters; Zitron holds that the process can't be replaced. Neither convinces the other.</p>
+<p>Under pressure, though, Zitron does concede ground.</p>
+<blockquote><span class="en">"Outside of software engineering. Remove software cuz I will concede software engineering has got better at that."</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=5695s">[01:34:55]</a></cite></blockquote>
+<p>Asked what would change his mind, he sets the bar at a hardware breakthrough that cuts costs by something like a thousandfold, plus a product that lives up to the pitch. He explains that the bar isn't his.</p>
+<blockquote><span class="en">"It would have to be indistinguishable from magic. And the reason I have these high standards is they set them."</span><cite>— Ed Zitron · <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=7596s">[02:06:36]</a></cite></blockquote>
+<p>That line is the key to the episode. What Zitron mostly attacks is not whether the technology is useful but whether it deserves the version of itself that was promised. Hence his wish that AI boosters be banned from speaking in the future tense. Bartlett never gives way either; at the end he names their disagreement plainly: he believes the technology's long-term promise is much bigger than Zitron does.</p>
+
+<h2>Fact check</h2>
+<div class="claim">
+<p class="said">Zitron says that during the dot-com bubble analysts thought traffic was doubling every 90 days, when it was really doubling every 6 to 12 months, so fiber was massively overbuilt. <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=2725s">[00:45:25]</a></p>
+<p class="verdict">Supported</p>
+<p>Coffman and Odlyzko's 1998 measurement put public internet traffic growth at about 100% a year, roughly a yearly doubling, and said explicitly that this was lower than often cited. That fits Zitron's "6 to 12 months, maybe longer": the overbuild did rest on an inflated growth rate.</p>
+</div>
+<div class="claim">
+<p class="said">Zitron says the famous chart showing AI working on hour-long tasks counts only a 50% success rate. <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=1608s">[00:26:48]</a> (He says "Meta"; from his spelling he means METR.)</p>
+<p class="verdict">Supported</p>
+<p>METR defines its "time horizon" at 50% success, and at publication in March 2025 Claude 3.7 Sonnet sat at about one hour. He leaves out the chart's actual headline, though: that horizon has been doubling roughly every seven months.</p>
+</div>
+<div class="claim">
+<p class="said">Zitron says Anthropic's "model blackmail" study worked by explicitly training a model to blackmail and then prompting it to. <a class="ts" href="https://www.youtube.com/watch?v=Lf5oqGOCRCM&amp;t=7284s">[02:01:24]</a></p>
+<p class="verdict">Contradicted by the evidence</p>
+<p>Anthropic's report states that in no scenario were models explicitly instructed to blackmail, and it describes no such training. Zitron's correct half: the scenarios were engineered, with blackmail deliberately framed as the only way to protect the model's goal, and the authors report no such behavior in real deployments.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Computer science · Reference cycles</b>: the funding structure Zitron describes looks like two objects holding references to each other. Neither count drops to zero, so both look alive, yet there is no path from an external root. A mark-and-sweep collector ignores counts and asks what is reachable from the roots; in markets the root is outside cash, and every funding round or IPO is a reachability check. The difference: a cycle in memory just leaks quietly, while a cycle in markets collapses in a cascade when the check fails.</li>
+<li><b>Economics · Hyman Minsky's financial instability hypothesis</b>: Minsky sorted borrowers into hedge finance (cash flow covers principal and interest), speculative finance (it covers only interest) and "Ponzi finance," which survives only on rising asset prices and fresh borrowing. Zitron's claim that LLM progress lasts only as long as the money flows describes that last stage. Minsky's term describes a structure, not fraud.</li>
+<li><b>History of technology · Carlota Perez's surge cycles</b>: Perez argues each technological revolution has a frenzied, finance-led "installation period," then a crash, then a "deployment period." That is Bartlett's dot-com precedent. Zitron's rebuttal hits the model's premise: deployment runs on durable infrastructure left behind by the bubble, and fiber lasts decades, while he sees GPU data centers as built for a single purpose.</li>
+<li><b>Philosophy of mind · The Turing test and the Chinese Room</b>: Bartlett's output-only stance is Turing's; Zitron's insistence on process sounds like Searle's Chinese Room, where the right behavior is not the same as understanding. The difference is that Zitron isn't asking whether the machine understands, but what the human stops learning.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Ed Zitron and Steven Bartlett measure AI with different rulers: Bartlett asks whether it is useful, Zitron asks whether it is worth the price and who is paying.</li>
+<li>Citing SemiAnalysis, Zitron says a $200-a-month ChatGPT plan can burn about $14,000 of tokens, so subscription prices sit far below real costs.</li>
+<li>Zitron says that after enterprise customers moved to per-token billing in 2026, Uber used up its annual token budget in three months.</li>
+<li>Zitron separates two subsidies: Uber discounted fares but still charged by the mile, while AI subscriptions wrap a metered cost in a flat fee.</li>
+<li>Zitron argues about 70% of AI revenue comes from OpenAI and Anthropic, whose money comes largely from the tech giants and Nvidia selling them compute.</li>
+<li>Zitron's "rot economy" thesis holds that big tech has run out of growth ideas and buys GPUs to signal to the market that it is still growing.</li>
+<li>Zitron argues dot-com fiber was later lit up by real demand, while GPU data-center demand is mostly subsidized and serves generative AI alone.</li>
+<li>Bartlett says AI should be compared with alternatives such as an intern; Zitron says what people learn by working through a problem together can't be replaced.</li>
+<li>Zitron concedes AI has improved at software engineering and says only a roughly thousandfold hardware cost breakthrough would change his mind.</li>
+<li>Hyman Minsky's "Ponzi finance" is a structure that survives only on fresh borrowing, matching Zitron's picture of LLM progress that depends on money flowing in.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=Lf5oqGOCRCM">The Man Who Calls BS On AI | Ed Zitron · The Diary of a CEO</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://firstmonday.org/ojs/index.php/fm/article/view/620">Coffman &amp; Odlyzko, The size and growth rate of the Internet (First Monday, 1998)</a></span><span class="d">Basis for the first check (fiber and traffic growth).</span></li>
+<li><span class="t"><a href="https://metr.org/blog/2025-03-19-measuring-ai-ability-to-complete-long-tasks/">METR, Measuring AI Ability to Complete Long Tasks (2025)</a></span><span class="d">Basis for the second check (the 50% time horizon).</span></li>
+<li><span class="t"><a href="https://www.anthropic.com/research/agentic-misalignment">Anthropic, Agentic Misalignment (2025)</a></span><span class="d">Basis for the third check (how the blackmail experiments were set up).</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-15</footer>
+</div>
+</body></html>
