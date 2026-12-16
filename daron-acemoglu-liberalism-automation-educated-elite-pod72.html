@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Conversations with Tyler × Daron Acemoglu — 自动化不是敌人，只会自动化才是</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="daron-acemoglu-liberalism-automation-educated-elite-pod72.en.html">English →</a></div>
+<header>
+<div class="kicker">Conversations with Tyler · 2026</div>
+<h1>Daron Acemoglu：自动化不是敌人，只会自动化才是</h1>
+<p class="sub">Daron Acemoglu × Tyler Cowen ·《Daron Acemoglu on Liberalism, Automation, and the Educated Elite》</p>
+</header>
+<div class="meta-card"><b>节目</b> Conversations with Tyler · 2026-08-12 · <b>时长</b> 63 分钟 · <b>嘉宾</b> Daron Acemoglu · <b>主持</b> Tyler Cowen · <b>原片</b> <a href="https://www.youtube.com/watch?v=e5O1Y-5phEU">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>开场十一分钟，Tyler Cowen 把自己的底牌摊在桌上。他说，每个国家都有一群受教育的精英，由他们决定谁拿诺贝尔奖、谁在 MIT 拿终身教职、顶刊的论文怎么审，而且大多数时候他们是对的。其余的人只要觉得自己被纳入、不至于掀桌子就行。</p>
+<blockquote><span class="en">"But actual outcomes and policies we do as much as possible want to be decided by the educated elite."</span><span class="zh">“但真正的结果和政策，我们希望尽可能由受过教育的精英来定。”</span><cite>— Tyler Cowen · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=702s">[00:11:42]</a></cite></blockquote>
+<p>他接着补了一句：这跟我的看法很接近，你呢？Acemoglu 的回答先是一个反问。</p>
+<blockquote><span class="en">"How many hours do we have?"</span><span class="zh">“我们有几个小时？”</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=737s">[00:12:17]</a></cite></blockquote>
+<p>笑声过后，他说 Cowen 刚才用三句话概括的，正是他这本新书想解释的东西：不是自由主义的答案，而是自由主义危机的病因。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Daron Acemoglu 是 MIT 的经济学家，2024 年和 Simon Johnson、James Robinson 一起<a href="https://www.nobelprize.org/prizes/economic-sciences/2024/summary/">拿了诺贝尔经济学奖</a>。他生在土耳其，母语却是亚美尼亚语；节目里 Cowen 劝他对高技能移民更友好些，他插了一句：我自己就是拿 H-1B 签证来的。</p>
+<p>Tyler Cowen 是乔治梅森大学的经济学家，这档节目的风格是快：问题从斜刺里切进来，常常先抛出自己的立场让嘉宾去顶，最后还要问几句吃喝和旅行。这一期他几乎每个问题都站在 Acemoglu 的对面，自称比对方更相信精英、更喜欢自动化、更看好 AI。</p>
+<p>录制时，Acemoglu 的新书<a href="https://www.penguinrandomhouse.com/books/815318/what-happened-to-liberal-democracy-by-daron-acemoglu/9798217182169/">《What Happened to Liberal Democracy?》</a>刚在 2026 年 8 月出版。在这之前，他 2024 年那篇估算 AI 宏观效应的论文给出的数字很小，被业界反复拿来争论；Cowen 在节目里直接追问他要不要改口。</p>
+
+<h2>术语表 · Glossary</h2>
+<div class="glossary"><ul>
+<li><b>劳动份额（labor share）</b>：一个经济体创造的收入里，以工资等形式付给劳动者的比例。工资可以涨，份额同时下降。</li>
+<li><b>任务框架（task-based framework）</b>：把一份工作拆成许多「任务」，技术要么把任务从人手里拿走（自动化），要么创造新任务给人做。Acemoglu 和 Pascual Restrepo 的招牌模型。</li>
+<li><b>全要素生产率（TFP）</b>：产出增长里扣掉多投入的资本和劳动之后剩下的那一块，常被当成技术进步的度量。</li>
+<li><b>非支配（non-domination）</b>：源自罗马共和传统的自由观，不只要求不被国家干涉，还要求不受比你强得多的人摆布。</li>
+</ul></div>
+
+<h2>这期聊透</h2>
+<h3>一、没有那本「终极之书」，只有临时的共识</h3>
+<p>Cowen 开场先问哲学：你为什么反对社会契约论？Acemoglu 的回答是，契约论绕开了最难的问题。卢梭的「公意」（general will）一旦被定义出来，就压过社群里任何实际达成的共识；在他看来，Rawls 也往这个方向走了一段。Cowen 追问：那功利主义呢，价值冲突时算效用总可以吧？Acemoglu 说，问题一模一样：谁来决定怎么把东西换算成效用？到头来还是得有一本书，而他不相信这本书存在。</p>
+<p>他愿意先认下的只有一件事：个人要有「有意义的自由」，不只是可以祈祷，还要能把想法说给别人听、变成行动。在这之上，规则交给社会慢慢商量出一本「临时的书」，像科学一样一点点、不确定地往前走。Cowen 抓住了这里的软肋：可我们现在明明没有越来越一致。Acemoglu 承认，而且把一大半责任算在他自己所属的左翼自由主义头上。他用罗马打比方：罗马不是被蛮族打垮的，是先从内部烂出了缺口。</p>
+<p>回到开场那个问题，他对精英的批评也就顺理成章了。在他的叙事里，后工业经济让受教育精英变得更多、更有权，哲学上又越来越把权力让给他们。</p>
+<blockquote><span class="en">"Because we cannot have true freedom and true flourishing of a population when there is a clear hierarchy. Whether it is by education, it is by race, it is by income."</span><span class="zh">“一旦存在一条清楚的等级线，一个社会的人就不可能真正自由、真正兴旺。不管这条线划在学历上、种族上，还是收入上。”</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=743s">[00:12:23]</a></cite></blockquote>
+<p>但他并不反专家，毕竟他自己就在 MIT。他要反对的是一种封闭、过度自信、看不起别人的技术官僚。移民问题上同样如此：他说自己喜欢 H-1B，真正让他不安的是精英觉得缺什么技能都能进口，于是放弃了教育本国的孩子。他口中的「工人阶级」也被重新定义过，不是产业工人，而是所有主要靠劳动市场挣钱的人。照这个定义，Cowen 打趣说，MIT 评终身教职也算工人阶级的决定。</p>
+
+<h3>二、自动化不坏，坏在只做自动化</h3>
+<p>全期交锋最硬的一段，是 Cowen 念出书里的一句话：自动化切断了大规模生产和共同富裕之间的联系。他说他以为 Acemoglu 漏了个字。</p>
+<blockquote><span class="en">"Now, I view automation as creating the link between mass production and shared prosperity."</span><span class="zh">“我的看法正相反：正是自动化把大规模生产和共同富裕连在了一起。”</span><cite>— Tyler Cowen · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=859s">[00:14:19]</a></cite></blockquote>
+<p>Acemoglu 先把两件事拆开：劳动份额和工资。自动化的定义就是把原来由人做的任务交给机器和算法，人做的事少了，劳动份额就会下降，这是一阶效应；但工资未必跌，只要别处还有足够的活儿。Cowen 立刻反击：美国工资很高，劳动份额就算从 62% 掉到 60%，也谈不上悲剧。Acemoglu 的回答是，战后工资之所以涨得快，主要靠的不是自动化，而是同时冒出来的大量新任务，被挤出去的工人有地方去。真正危险的是只有自动化、没有新任务的时期。他举了九十年代到两千年代的工业机器人，焊接、喷漆这些岗位上的工人工资明显下降（<a href="https://news.mit.edu/2020/how-many-jobs-robots-replace-0504">他和 Restrepo 的估计</a>是每千名工人多一台机器人，工资降约 0.4%）。</p>
+<p>Cowen 又追了一刀：新任务往往就是机器带来的。Acemoglu 完全同意，并把论证落到「选择」上。</p>
+<blockquote><span class="en">"When Japanese and South Korean and to some extent German car manufacturers, for example, were introducing robots, they also redesigned jobs to create many new tasks that American companies didn't do. So, there's a lot of choice in that endeavor."</span><span class="zh">“日本、韩国，某种程度上还有德国的车厂，引进机器人的同时也重新设计了岗位，造出很多新任务，美国公司没这么做。所以这里面有很大的选择空间。”</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1305s">[00:21:45]</a></cite></blockquote>
+<p>他还自己补了一个更乐观的例子：他和合作者的新论文发现，年轻劳动力稀缺的地方会催生更多创新，人均收入反而上升。这时候自动化是在应对短缺，是增长的发动机。Cowen 拿卢卡斯批判（Lucas critique）反问：今天巴西、印度的生育率一路下跌，历史上从没见过，你凭什么照搬过去的数据？Acemoglu 爽快承认，论文最后一段就是这么写的。</p>
+
+<h3>三、AI 的三笔账：增长、集中、算法</h3>
+<p>第一笔是增长。Acemoglu 2024 年的论文<a href="https://shapingwork.mit.edu/research/the-simple-macroeconomics-of-ai">《The Simple Macroeconomics of AI》</a>估计，十年内 AI 对全要素生产率的提升不超过 0.66%。Cowen 问他要不要改口。他说会往上调一点，但不会大改：模型比他预想的进步快，可建立在模型上、能让中小企业拿来就用的应用发展得很慢。Cowen 拿 1995 到 1998 年的 IT 热潮作比，Acemoglu 则说那几年的快速增长背后是此前二十年的投资，他预计未来十年也会有一两年特别快，平均下来不会改天换地。</p>
+<blockquote><span class="en">"But it's not going to be the kind of game-changer that you know, McKinsey or OpenAI or Anthropic are thinking about."</span><span class="zh">“但它不会是麦肯锡、OpenAI 或 Anthropic 想象中那种改天换地的东西。”</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=2312s">[00:38:32]</a></cite></blockquote>
+<p>第二笔是集中。Cowen 说开源模型满街都是，市场竞争激烈得停不下来，何必担心权力集中？Acemoglu 说他自己也在两头摇摆，给「价值流向芯片和应用、而不是基础模型」这个情景大约三成的概率，并坦白这个数是拍脑袋的。但大语言模型的思路本身是集中式的，用上所有数据，一个模型通吃。他在这里点了 Hayek 的名：支撑自由的社会需要分散，所以他更看好用高质量数据训练的领域专用模型。他口中的「亲工人 AI」（pro-worker AI）也不是让监管者逐个审批，而是让护士、记者、电工能做以前做不了的事。</p>
+<p>第三笔是算法。Acemoglu 自称言论自由的绝对派，同时又主张监管社交媒体。他解释这两件事并不矛盾：</p>
+<blockquote><span class="en">"The free speech is when Tyler says something. I never want to take your right away, but I want to regulate what other people take your statement and how they use it."</span><span class="zh">“言论自由，是 Tyler 说出一句话。你说话的权利我永远不想拿走，我想管的是别人怎么拿你的话、拿去怎么用。”</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1576s">[00:26:16]</a></cite></blockquote>
+<p>Cowen 反问：印刷术和图书市场把马克思、列宁的书推了几十年，后果比社交媒体严重得多，你为什么不去管出版社？Acemoglu 的回答是时间：印刷术刚出现时也被用在宗教战争里，社会花了很长时间才适应；而能看穿「Tyler 在哪件事上最没抵抗力」再去煽风的推荐算法，人类在演化上毫无准备。他开的方子是只按时间顺序显示你关注的人和朋友的帖子，这样的信息流人很快就能适应。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">Acemoglu 说，至少在企业和行业层面，自动化降低劳动份额的证据「非常清楚」。<a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=968s">[00:16:08]</a></p>
+<p class="verdict">有据</p>
+<p>他和 Lelarge、Restrepo 研究了 55,390 家法国企业：2010–2015 年引进机器人的 598 家，劳动份额和生产工人占比都显著下降。但这些企业自己的就业是增加的，减少的是竞争对手的岗位，所以「份额降」不能直接读成「工作没了」。</p>
+</div>
+<div class="claim">
+<p class="said">Acemoglu 引 David Autor 等人的研究说，美国今天的人类工作里约 40%–50% 与战后出现的新任务有关。<a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1209s">[00:20:09]</a></p>
+<p class="verdict">有据</p>
+<p>Autor、Chin、Salomons、Seegmiller 2024 年的论文结论是，当今的就业中<strong>过半</strong>落在 1940 年以后才出现的职业细类里。论文数的是新职业名目，不是「任务」，口径略有不同；若照论文，他的数字反而说少了。</p>
+</div>
+<div class="claim">
+<p class="said">Acemoglu 说，美国大约一半的初中生读写水平落后两个年级左右。<a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1953s">[00:32:33]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>最权威的全国测评 NAEP 2024 年显示，约三分之一的八年级学生阅读低于「基础」线，是有记录以来最高；达到「熟练」的不到三分之一。NAEP 并不按「落后几个年级」计量，「一半」取决于把线划在哪里。方向没错，数字是挑过的。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>分布式系统 · 共识与 FLP 不可能性</b>：Acemoglu 不要卢梭那本「终极之书」，而要社会一轮轮商量出「临时的书」，这像是把单点权威换成了多数派共识（quorum）：没有哪个节点天然正确，值靠投票定下来。不像的地方在于，Paxos 和 Raft 只要求就一个值达成一致，社会却要在不断变化的价值上反复达成一致；FLP 定理说，异步系统里哪怕只有一个进程可能失效，确定性的共识协议也无法保证终止。Cowen 问的「可我们现在没有越来越一致」，正是这个终止性问题。</li>
+<li><b>哲学 · Neurath 之船</b>：Otto Neurath 说我们像在海上修船的水手，没有船坞，只能一块木板一块木板地换。Acemoglu 把道德进步比作科学，渐进、不确定、没有外部支点，是同一幅图景。</li>
+<li><b>计算机体系结构 · Amdahl 定律</b>：Acemoglu 那篇 AI 论文的算法是，总体收益约等于受影响任务的占比乘以每项任务省下的成本。这和 Amdahl 定律一个模子：只加速了一小块，整体提速就被那一小块封顶。不同在于，新任务会让分母本身变大。</li>
+<li><b>演化生物学 · 超常刺激</b>：Tinbergen 发现，鸟会更爱去孵比自己的蛋更大、更鲜艳的假蛋。Acemoglu 说人在演化上没准备好应对推荐算法，说的是同一种失配；但文化和教育的适应比基因快得多，这也是他留的那句「也许十年后我会改变看法」。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Tyler Cowen 公开主张政策应尽量由受教育精英决定，Daron Acemoglu 认为这正是自由主义危机的病根。</li>
+<li>Acemoglu 反对社会契约论和功利主义的共同理由是：两者都预设了一本裁决价值冲突的书，而谁来写这本书没有答案。</li>
+<li>Acemoglu 只先认定「有意义的个人自由」，其余规则交给社会像科学进步那样逐步商量出临时共识。</li>
+<li>Acemoglu 把左翼自由主义的衰落比作罗马：不是外敌太强，而是掌权几十年后从内部烂出了缺口。</li>
+<li>Acemoglu 说自己喜欢 H-1B，不满的是精英以为技能缺口都能靠移民填补，从而放弃了本国孩子的教育。</li>
+<li>在任务框架里，自动化必然压低劳动份额，但工资涨不涨，要看同时有没有足够多的新任务给人做。</li>
+<li>Acemoglu 认为机器人引进是可以选择的：日韩车厂引进机器人时重新设计了岗位，美国公司没有这样做。</li>
+<li>Acemoglu 说他会把 2024 年那篇 AI 增长估计往上调一点，理由是模型进步快，但能落地的应用跟得很慢。</li>
+<li>Acemoglu 主张言论自由绝对化，同时监管社交媒体的推荐算法，因为算法能盯住每个人的弱点去放大别人的话。</li>
+<li>Acemoglu 从卢梭那里退出来、改走临时共识，形状像分布式共识，而 Cowen 那句「我们并没有越来越一致」问的正是共识能否终止。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=e5O1Y-5phEU">Daron Acemoglu on Liberalism, Automation, and the Educated Elite</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://www.aeaweb.org/articles?id=10.1257/pandp.20201003">Acemoglu, Lelarge &amp; Restrepo, “Competing with Robots: Firm-Level Evidence from France”（AEA P&amp;P, 2020）</a></span><span class="d">第一条核查的依据。</span></li>
+<li><span class="t"><a href="https://blueprintlabs.mit.edu/research/new-frontiers-the-origins-and-content-of-new-work-1940-2018/">Autor, Chin, Salomons &amp; Seegmiller, “New Frontiers: The Origins and Content of New Work, 1940–2018”（QJE, 2024）</a></span><span class="d">第二条核查的依据。</span></li>
+<li><span class="t"><a href="https://www.nagb.gov/news-and-events/news-releases/2025/nations-report-card-decline-in-reading-progress-in-math.html">National Assessment Governing Board：2024 年 NAEP 成绩发布</a></span><span class="d">第三条核查的依据。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-16</footer>
+</div>
+</body></html>

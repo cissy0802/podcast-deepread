@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Conversations with Tyler × Daron Acemoglu — automation alone is the problem</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="daron-acemoglu-liberalism-automation-educated-elite-pod72.html">中文 →</a></div>
+<header>
+<div class="kicker">Conversations with Tyler · 2026</div>
+<h1>Daron Acemoglu: automation isn't the enemy — automation alone is</h1>
+<p class="sub">Daron Acemoglu × Tyler Cowen · “Daron Acemoglu on Liberalism, Automation, and the Educated Elite”</p>
+</header>
+<div class="meta-card"><b>Show</b> Conversations with Tyler · 2026-08-12 · <b>Length</b> 63 min · <b>Guest</b> Daron Acemoglu · <b>Host</b> Tyler Cowen · <b>Video</b> <a href="https://www.youtube.com/watch?v=e5O1Y-5phEU">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>Eleven minutes in, Tyler Cowen lays his own cards on the table. Every country, he says, has an educated elite that decides who gets the Nobel Prize, who gets tenure at MIT, and how papers at the top journals are refereed — and for the most part they know best. Everyone else needs only to feel included enough not to bring the system down.</p>
+<blockquote><span class="en">"But actual outcomes and policies we do as much as possible want to be decided by the educated elite."</span><cite>— Tyler Cowen · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=702s">[00:11:42]</a></cite></blockquote>
+<p>That's close to my view, he adds — is it yours? Acemoglu answers with a question.</p>
+<blockquote><span class="en">"How many hours do we have?"</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=737s">[00:12:17]</a></cite></blockquote>
+<p>Once the laughter dies down, he says Cowen has just summarized, in three sentences, exactly what his new book is trying to explain — not liberalism's answer, but the cause of liberalism's crisis.</p>
+
+<h2>Who's talking, and when</h2>
+<p>Daron Acemoglu is an MIT economist who <a href="https://www.nobelprize.org/prizes/economic-sciences/2024/summary/">shared the 2024 Nobel Prize in economics</a> with Simon Johnson and James Robinson. He was born in Turkey, but his first language was Armenian; when Cowen nudges him to be warmer toward high-skilled immigration, he cuts in: I came here on an H-1B.</p>
+<p>Tyler Cowen is an economist at George Mason University, and his show moves fast: questions come in at an angle, he often stakes out his own position for the guest to push against, and he usually ends with food and travel. In this episode he sits opposite Acemoglu on almost everything — more trusting of elites, fonder of automation, more bullish on AI.</p>
+<p>The conversation was recorded as Acemoglu's new book, <a href="https://www.penguinrandomhouse.com/books/815318/what-happened-to-liberal-democracy-by-daron-acemoglu/9798217182169/"><em>What Happened to Liberal Democracy?</em></a>, came out in August 2026. Before that, his 2024 paper estimating AI's macroeconomic effect had produced a strikingly small number that the industry kept arguing with; Cowen asks him point-blank whether he wants to revise it.</p>
+
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>Labor share</b>: the fraction of an economy's income paid to workers as wages and benefits. Wages can rise while the share falls.</li>
+<li><b>Task-based framework</b>: treat a job as a bundle of tasks; technology either takes tasks away from people (automation) or creates new tasks for them. The signature model of Acemoglu and Pascual Restrepo.</li>
+<li><b>Total factor productivity (TFP)</b>: the part of output growth left over after accounting for more capital and labor — a common proxy for technological progress.</li>
+<li><b>Non-domination</b>: a conception of freedom from the Roman republican tradition — not just being left alone by the state, but not being at the mercy of someone far more powerful than you.</li>
+</ul></div>
+
+<h2>The episode, in depth</h2>
+<h3>1. No final rulebook — only a provisional consensus</h3>
+<p>Cowen opens with philosophy: what's your objection to social contract theory? Acemoglu's answer is that contractarianism dodges the hardest question. Once Rousseau's "general will" is defined, it overrides whatever consensus a community actually reaches — and, in his view, even Rawls drifts that way. Cowen presses: what about utilitarianism — when values clash, just compare utility? Same problem, says Acemoglu: who decides how things get converted into utils? In the end you still need a book, and he doesn't believe the book exists.</p>
+<p>The one thing he will grant up front is meaningful individual freedom — not just the freedom to pray, but to share an idea with others and act on it. Above that floor, the rules are left for society to negotiate into a "temporary book," advancing the way science does: gradually and uncertainly. Cowen finds the soft spot: but we are plainly not converging. Acemoglu agrees, and puts much of the blame on his own camp, left liberalism. Rome, he says, didn't fall because the barbarians were too strong; it rotted from inside first.</p>
+<p>His critique of the elite follows from there. In his telling, the post-industrial economy made the educated elite both more numerous and more powerful, and a philosophical shift kept handing them more authority.</p>
+<blockquote><span class="en">"Because we cannot have true freedom and true flourishing of a population when there is a clear hierarchy. Whether it is by education, it is by race, it is by income."</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=743s">[00:12:23]</a></cite></blockquote>
+<p>He is not anti-expert — he works at MIT, after all. What he objects to is a technocracy that is insular, overconfident, and looks down on everyone else. Immigration gets the same treatment: he loves the H-1B, he says; what troubles him is an elite that thinks any skill gap can be filled by importing people, and so gives up on educating its own children. Even "working class" is redefined: not industrial workers, but everyone who lives mainly off the labor market. By that definition, Cowen teases, an MIT tenure decision is a working-class decision.</p>
+
+<h3>2. Automation isn't bad — doing only automation is</h3>
+<p>The sharpest exchange comes when Cowen reads a sentence from the book: automation severs the link between mass production and shared prosperity. He says he almost thought Acemoglu had left out a word.</p>
+<blockquote><span class="en">"Now, I view automation as creating the link between mass production and shared prosperity."</span><cite>— Tyler Cowen · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=859s">[00:14:19]</a></cite></blockquote>
+<p>Acemoglu first separates two things: labor share and wages. Automation, by definition, hands tasks once done by people to machines and algorithms. People do fewer things, so the labor share falls — a first-order effect. Wages need not fall, as long as there is enough work elsewhere. Cowen fires back: American wages are high, and if the labor share slips from 62% to 60%, that's hardly a tragedy. Acemoglu's reply is that fast post-war wage growth came mainly not from automation but from the flood of new tasks arriving alongside it, which gave displaced workers somewhere to go. The danger is a period of automation without new tasks. His example is industrial robots in the 1990s and 2000s, when wages for workers in welding and painting fell markedly (<a href="https://news.mit.edu/2020/how-many-jobs-robots-replace-0504">his estimate with Restrepo</a>: one more robot per thousand workers, wages down about 0.4%).</p>
+<p>Cowen pushes again: the new tasks often come from machines. Acemoglu agrees completely, and lands the argument on choice.</p>
+<blockquote><span class="en">"When Japanese and South Korean and to some extent German car manufacturers, for example, were introducing robots, they also redesigned jobs to create many new tasks that American companies didn't do. So, there's a lot of choice in that endeavor."</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1305s">[00:21:45]</a></cite></blockquote>
+<p>He even offers a sunnier case of his own: a new paper with co-authors finds that where young workers are scarce, innovation is induced and per-capita income rises. There, automation answers a shortage and becomes an engine of growth. Cowen counters with the Lucas critique: fertility in Brazil and India is falling to levels never seen before — why trust past data? Acemoglu readily concedes; the paper's last paragraph says exactly that.</p>
+
+<h3>3. Three ledgers for AI: growth, concentration, algorithms</h3>
+<p>First, growth. Acemoglu's 2024 paper, <a href="https://shapingwork.mit.edu/research/the-simple-macroeconomics-of-ai">"The Simple Macroeconomics of AI,"</a> estimated that AI would raise TFP by no more than 0.66% over ten years. Will he revise? A little upward, he says, but not radically: the models have improved faster than he expected, but the applications built on them — the off-the-shelf tools small and mid-sized firms could adopt — have been sluggish. Cowen cites the 1995–98 IT boom; Acemoglu answers that those years rode on twenty years of prior investment, and he expects the coming decade to look similar — a year or two of very fast growth, but no transformation on average.</p>
+<blockquote><span class="en">"But it's not going to be the kind of game-changer that you know, McKinsey or OpenAI or Anthropic are thinking about."</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=2312s">[00:38:32]</a></cite></blockquote>
+<p>Second, concentration. Open-source models are everywhere, Cowen says; the market is ferociously competitive — why worry about centralized power? Acemoglu admits he goes back and forth, giving maybe 30% to a scenario where value flows to chips and applications rather than foundation models — and confesses he's making that number up. But the large-language-model approach is centralizing by design: take all the data, and one model rules it all. Here he invokes Hayek: a society that supports freedom needs decentralization, so he prefers domain-specific models trained on high-quality data. His "pro-worker AI" isn't a regulator approving each use, either; it's AI that lets nurses, journalists and electricians do things they couldn't before.</p>
+<p>Third, algorithms. Acemoglu calls himself a free-speech absolutist who also wants to regulate social media, and explains why that isn't a contradiction:</p>
+<blockquote><span class="en">"The free speech is when Tyler says something. I never want to take your right away, but I want to regulate what other people take your statement and how they use it."</span><cite>— Daron Acemoglu · <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1576s">[00:26:16]</a></cite></blockquote>
+<p>Cowen counters: the printing press and book markets pushed Marx and Lenin for decades, with consequences far worse than social media — why not regulate publishers? Acemoglu's answer is time. The printing press was also used in the wars of religion, and society took a long while to adjust; a recommender that learns exactly where Tyler is weakest and fans the flames is something humans are not evolutionarily prepared for. His remedy: feeds that show only posts from people you follow and friends, in chronological order — something people would adapt to quickly.</p>
+
+<h2>Fact check</h2>
+<div class="claim">
+<p class="said">Acemoglu says the evidence that automation lowers the labor share, at least at the firm and sector level, is "very clear." <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=968s">[00:16:08]</a></p>
+<p class="verdict">Supported</p>
+<p>With Lelarge and Restrepo he studied 55,390 French firms: the 598 that adopted robots in 2010–2015 saw their labor share and production-worker share fall significantly. But the adopters' own employment rose — the losses were at competitors — so "the share falls" doesn't read straight across to "the jobs vanish."</p>
+</div>
+<div class="claim">
+<p class="said">Citing work by David Autor and colleagues, Acemoglu says roughly 40–50% of human work in the US today is tied to new tasks that emerged after the war. <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1209s">[00:20:09]</a></p>
+<p class="verdict">Supported</p>
+<p>The 2024 paper by Autor, Chin, Salomons and Seegmiller finds that the <strong>majority</strong> of current employment is in job specialties introduced after 1940. It counts new job titles, not "tasks," so the measure differs slightly — and by the paper's count, his number is if anything too low.</p>
+</div>
+<div class="claim">
+<p class="said">Acemoglu says about half of US middle-schoolers read and write a couple of grades below level. <a class="ts" href="https://www.youtube.com/watch?v=e5O1Y-5phEU&amp;t=1953s">[00:32:33]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The national NAEP assessment for 2024 shows about a third of eighth-graders below "Basic" in reading — the largest share on record — and fewer than a third at "Proficient." NAEP doesn't measure "grades behind"; "half" depends on where you draw the line. Right direction, selectively chosen number.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · consensus and FLP impossibility</b>: Acemoglu rejects Rousseau's "final book" in favor of a "temporary book" that society negotiates round after round — swapping a single authority for a quorum: no node is right by fiat; the value is settled by vote. The difference: Paxos and Raft only need agreement on one value, while a society must keep agreeing on values that keep shifting. And FLP says that in an asynchronous system where even one process can fail, no deterministic consensus protocol is guaranteed to terminate. Cowen's "we're not converging" is precisely the termination question.</li>
+<li><b>Philosophy · Neurath's boat</b>: Otto Neurath likened us to sailors rebuilding their ship at sea, with no dry dock, one plank at a time. Acemoglu's picture of moral progress as science-like — gradual, uncertain, no external fulcrum — is the same image.</li>
+<li><b>Computer architecture · Amdahl's law</b>: Acemoglu's AI paper computes the aggregate gain as roughly the share of tasks affected times the cost saving per task. That's Amdahl's law in another costume: speed up a small slice and the whole is capped by that slice. The difference: new tasks can grow the denominator itself.</li>
+<li><b>Evolutionary biology · supernormal stimuli</b>: Tinbergen found birds would rather brood an oversized, brighter fake egg than their own. Acemoglu's claim that humans aren't evolutionarily ready for recommender algorithms is the same mismatch — though culture and education adapt far faster than genes, which is why he leaves room to change his mind in ten years.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Tyler Cowen openly argues that policy should be decided as much as possible by the educated elite; Daron Acemoglu sees that view as the root of liberalism's crisis.</li>
+<li>Acemoglu rejects both social contract theory and utilitarianism for one reason: each presupposes a book that settles value conflicts, with no answer to who writes it.</li>
+<li>Acemoglu commits only to meaningful individual freedom, leaving the remaining rules to a provisional consensus that society works out the way science progresses.</li>
+<li>Acemoglu compares left liberalism's decline to Rome's: not outside enemies being too strong, but decades in power hollowing it out from within.</li>
+<li>Acemoglu says he loves the H-1B; his complaint is an elite that assumes skill gaps can be filled by immigration and gives up on educating American children.</li>
+<li>In the task-based framework, automation necessarily lowers the labor share; whether wages rise depends on whether enough new tasks for people appear at the same time.</li>
+<li>Acemoglu argues robot adoption is a choice: Japanese and Korean carmakers redesigned jobs around robots, while American companies did not.</li>
+<li>Acemoglu would revise his 2024 AI growth estimate up a little, because models advanced fast while usable applications lagged far behind.</li>
+<li>Acemoglu holds free speech absolute while wanting to regulate social-media recommenders, because algorithms can target each person's weaknesses to amplify other people's words.</li>
+<li>Acemoglu's move from Rousseau to provisional consensus has the shape of distributed consensus, and Cowen's "we're not converging" is really the question of whether consensus terminates.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=e5O1Y-5phEU">Daron Acemoglu on Liberalism, Automation, and the Educated Elite</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
+<li><span class="t"><a href="https://www.aeaweb.org/articles?id=10.1257/pandp.20201003">Acemoglu, Lelarge &amp; Restrepo, “Competing with Robots: Firm-Level Evidence from France” (AEA P&amp;P, 2020)</a></span><span class="d">Basis for the first claim check.</span></li>
+<li><span class="t"><a href="https://blueprintlabs.mit.edu/research/new-frontiers-the-origins-and-content-of-new-work-1940-2018/">Autor, Chin, Salomons &amp; Seegmiller, “New Frontiers: The Origins and Content of New Work, 1940–2018” (QJE, 2024)</a></span><span class="d">Basis for the second claim check.</span></li>
+<li><span class="t"><a href="https://www.nagb.gov/news-and-events/news-releases/2025/nations-report-card-decline-in-reading-progress-in-math.html">National Assessment Governing Board: 2024 NAEP results release</a></span><span class="d">Basis for the third claim check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-16</footer>
+</div>
+</body></html>
