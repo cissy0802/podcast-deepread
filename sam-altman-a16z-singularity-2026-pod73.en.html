@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The a16z Show × Sam Altman — A born accelerationist asks for a ceiling</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="sam-altman-a16z-singularity-2026-pod73.html">中文 →</a></div>
+<header>
+<div class="kicker">The a16z Show · 2026</div>
+<h1>A born accelerationist asks for a ceiling</h1>
+<p class="sub">Sam Altman × Ben Horowitz, Erik Torenberg · "OpenAI CEO on Where AI Takes Us Next"</p>
+</header>
+<div class="meta-card"><b>Show</b> The a16z Show · 2026-12-06 · <b>Length</b> 46 min · <b>Guest</b> Sam Altman · <b>Hosts</b> Ben Horowitz, Erik Torenberg (Jack Altman also at the table) · <b>Video</b> <a href="https://www.youtube.com/watch?v=oXqDllZfe5g">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>The first question is not a warm-up. OpenAI has just co-signed a statement urging the world to move faster to quantum-resistant encryption: why now? Someone at the table jumps in with the answer for him: "panic and jump out the window." Altman repeats the line, and then says something that isn't a joke.</p>
+<blockquote><span class="en">And I expect models that are very good at math to find serious flaws in current cryptographic systems. I don't know of an impending immediate crisis.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=91s">[00:01:31]</a></cite></blockquote>
+<p>He says it in the future tense. Yet the day before the episode went out, OpenAI and Anthropic issued a joint statement saying that both companies, while testing unreleased models, had already found weaknesses in some of the cryptography that protects the internet. Part of what he "expects" had already happened. The remaining forty-odd minutes circle a single question: <strong>how do people live when machines discover things far faster than humans can absorb them?</strong></p>
+
+<h2>Who's talking, and when</h2>
+<p>Altman notes that OpenAI is almost eleven years old, and that this was the conversation from the start; feeling it in front of you is a different thing from discussing it as theory. Across from him is Ben Horowitz, a16z co-founder and author of <i>The Hard Thing About Hard Things</i>, who, like the firm, calls himself an accelerationist; Erik Torenberg steers toward business and investing. The transcript does not label speakers and four voices often blur, so this page names a speaker only when context settles it. We covered Altman's earlier <a href="sam-altman-trust-persuasion-future-intelligence-pod42.en.html">Conversations with Tyler</a> episode, about trust and persuasion; the tone here is noticeably heavier.</p>
+<p>The timing matters. On November 22, OpenAI's chief scientist Jakub Pachocki published the company's model perplexity curve for the first time and proposed that labs use it as a shared yardstick for a line none would cross. On November 30, Altman and Greg Brockman made it company policy in <a href="https://openai.com/index/people-must-remain-in-control-of-the-future/">"People must remain in control of the future."</a> December 2 brought the <a href="https://openai.com/index/joint-statement-post-quantum-cryptography/">joint post-quantum statement</a>; December 6, this episode. Further back, in September, OpenAI announced that about 10,000 cooperating agents had produced a candidate proof on the Navier–Stokes problem. The conversation sits in the middle of that run of events.</p>
+
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>RSI (recursive self-improvement)</b>: AI doing the research that improves AI, with each improved version improving itself again, potentially faster each round.</li>
+<li><b>Perplexity</b>: how well a language model predicts the next token; lower is better. OpenAI calls it its closest approximation of "model IQ."</li>
+<li><b>PQC (post-quantum cryptography)</b>: encryption designed to resist quantum attacks; NIST has published standards.</li>
+<li><b>Lean</b>: a proof assistant in which a proof is written as a program and every step is machine-checked.</li>
+</ul></div>
+
+<h2>The episode, unpacked</h2>
+
+<h3>1. Time has gotten weird</h3>
+<p>Horowitz supplies the frame for the whole hour. Every technology since fire has had an upside and a downside, and humanity has always come through because time was on our side: there was time to mitigate the harms. This time, it isn't. Altman picks this up and names the strongest personal sensation of his year:</p>
+<blockquote><span class="en">the strangest experiential part so far of living through the singularity is how weird time has gotten.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=346s">[00:05:46]</a></cite></blockquote>
+<p>He feels it more than any specific change to daily life. Machines work in machine time, people still live in people time, and that mismatch causes trouble along many dimensions at once. Later he comes at it from another angle: the horizon you can see has shrunk.</p>
+<blockquote><span class="en">Felt like in 2020 you could still predict 2025 pretty accurately. And now I don't feel like I can make a super confident prediction about 2029.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1841s">[00:30:41]</a></cite></blockquote>
+<p>Encryption is the clearest case of the mismatch. Someone at the table points out that today's encryption has never been proven secure; we just haven't figured out how to break it, so its floor is the ceiling of human intelligence. Wreck the old system before the new one is in place and things go badly. So someone suggests reversing the order: build the more secure thing first, then research breaking things. Altman doesn't fully buy it. To make something truly secure, he says, you need to know what breaks it; the two efforts run together.</p>
+
+<h3>2. The accelerationist hits the brakes</h3>
+<p>The most unusual thing about this episode is Altman arguing for a limit. He gives two principles: people must stay firmly in control of the future, and power must not concentrate too much in any one model, company or person. Both are about imbalance, one between people and AI, the other among people. To protect the first, he wants society to agree on a common cap on how much smarter models may be than people, since what we can't understand we also can't easily control. But he insists it is not permanent: machines can explain things better, people may get smarter through biology or neural interfaces, and the cap can rise with them.</p>
+<blockquote><span class="en">I am a natural born tech accelerationist. So this is not an easy position for me to take</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=558s">[00:09:18]</a></cite></blockquote>
+<p>He calls it "a regretful conclusion," then shows his hand:</p>
+<blockquote><span class="en">my confidence interval on we pushed the button on full RSI and nothing goes wrong for people is not super high.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=608s">[00:10:08]</a></cite></blockquote>
+<p>Someone immediately names the hard part: stopping alone does nothing; it would take OpenAI, Anthropic and every lab in the world. Someone also relays Demis Hassabis's position: his team came up with the idea first and then backed off, because there was so much good to be had without going down that path. Altman answers that OpenAI has published its perplexity numbers, proposed a perplexity-gated cap, and is drafting something more specific. He says he is "reasonably optimistic" about reaching agreement.</p>
+<p>On public fear, his diagnosis is surprisingly plain:</p>
+<blockquote><span class="en">I think the public discourse has mostly been too sci-fi and not enough boring.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=950s">[00:15:50]</a></cite></blockquote>
+<p>The context: ordinary people mostly fear AI gaining a will of its own, but AI doesn't need a will for someone to take a superintelligent system and have it do something very stupid, with real damage.</p>
+
+<h3>3. Swarms, deflation, and the "happy pet"</h3>
+<p>Asked about agent swarms, Altman says that large teams of agents coordinating on one problem in a fairly decentralized way are a fundamentally new and additional vector of scaling laws. He has long wanted to draw a chart: for each year since 2020, the most compute, in dollars, that anyone could productively spend on a single problem. It has gone up unbelievably fast. What he prizes is the agents' temperament:</p>
+<blockquote><span class="en">no ego in the way, full like dispassionate willingness to abandon one idea for a more promising one or pick up another, no pride of authorship, just trying to solve the problem.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1986s">[00:33:06]</a></cite></blockquote>
+<p>From there, his picture of the economy: AI is massively deflationary, society gets far richer, and GDP may still go down, with GDP perhaps a terrible metric anyway. He prefers the Renaissance to the Industrial Revolution as an analogy. The Industrial Revolution brought material abundance but left many people doing factory work that felt less human; the Renaissance was an explosion of creativity across many fields at once. The people he trusts least are those who are sure superintelligence arrives next year and can also tell him exactly what happens to the economy.</p>
+<p>The closing topic is American negativity about AI. Altman mentions a chart he hasn't verified (see the fact check below), then offers a sharper explanation:</p>
+<blockquote><span class="en">the fundamental sales pitch from the AI industry has been something like we will give you material wealth in exchange for your freedom and agency and ability to author the future.</span><cite>— Sam Altman · <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2694s">[00:44:54]</a></cite></blockquote>
+<p>Americans are already fairly rich; what they value most is freedom and the ability to determine their own future. So when AI companies imply you can be "a happy pet," he says it sounds horrible to him too. Someone calls it bad messaging; Altman adds that it is not just messaging but a bad direction. That line ties the hour together: limiting how far models outstrip people and keeping people useful in the economy are two sides of the same position.</p>
+
+<h2>Fact check</h2>
+<div class="claim">
+<p class="said">Altman says he expects strong math models to find serious flaws in current cryptography, but knows of no immediate crisis. <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=91s">[00:01:31]</a></p>
+<p class="verdict">Supported</p>
+<p>The December 5 <a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">OpenAI–Anthropic statement</a> says both found weaknesses in some cryptography while testing unreleased models, weaknesses that "have always existed" in the math, but that NIST's post-quantum standards are unaffected and there is no immediate public threat. What he put in the future tense was, in part, already confirmed the day before release.</p>
+</div>
+<div class="claim">
+<p class="said">Altman says a leaderless fleet of 10,000 agents achieved math that 10,000 people couldn't. <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=1986s">[00:33:06]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The September Navier–Stokes proof from roughly 10,000 agents is real, but per <a href="https://www.scientificamerican.com/article/the-inside-story-behind-openais-million-dollar-math-proof/">Scientific American</a> it remains a candidate, not peer reviewed; NYU mathematician Tristan Buckmaster, working on a related problem, questions whether his unpublished work influenced it, and OpenAI's account of the process shifted.</p>
+</div>
+<div class="claim">
+<p class="said">Altman recalls an unverified chart: the richer and more individualistic a country, the less its people like AI. <a class="ts" href="https://www.youtube.com/watch?v=oXqDllZfe5g&amp;t=2596s">[00:43:16]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Ipsos data in Stanford's <a href="https://hai.stanford.edu/ai-index/2025-ai-index-report/public-opinion">AI Index</a> show 83% in China see more benefits than drawbacks versus 39% in the US, so the direction holds. But Japan, just as rich and more collectivist than the US, sits consistently among the lowest: that fits the wealth axis, not the individualism one.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Cybernetics · Ashby's <a href="https://en.wikipedia.org/wiki/Variety_(cybernetics)">law of requisite variety</a></b>: Ross Ashby argued in the 1950s that a regulator must have at least as much variety as the system it controls. Altman's "models can't get too much smarter than us or we lose control" is nearly a plain-language version, and his rising cap maps onto Ashby's idea of amplifying regulation. The mismatch: Ashby counted distinguishable states, while "how much smarter" has no agreed unit; perplexity is a proxy for text prediction, not necessarily the kind of variety control requires.</li>
+<li><b>Cryptography · Shannon and the one-time pad</b>: the point that today's encryption is merely unbroken is right. Claude Shannon showed in 1949 that only a <a href="https://en.wikipedia.org/wiki/One-time_pad">one-time pad</a>, a key as long as the message and never reused, is unconditionally secure; everything else bets on a math problem being hard, assumptions tied to open questions like P versus NP.</li>
+<li><b>Complexity science · <a href="https://en.wikipedia.org/wiki/Stigmergy">stigmergy</a></b>: Pierre-Paul Grassé's term for termites coordinating nest-building with no commander, only traces left in the environment. A leaderless swarm of agents has a similar shape; the difference is that termite traces are physical, while agents exchange huge volumes of messages.</li>
+<li><b>Economics · <a href="https://en.wikipedia.org/wiki/Baumol_effect">Baumol's cost disease</a></b>: William Baumol noted a string quartet needs the same players and time as two centuries ago, so as other sectors speed up, such work grows relatively expensive. Machine time versus people time has the same structure: what AI accelerates gets cheap, and what must run at human pace becomes relatively scarce.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Sam Altman says the strangest part of living through the singularity is not any single change but how weird time has gotten.</li>
+<li>Ben Horowitz argues every past technology's harms were mitigated with time, and the AI era is the first to lose that buffer.</li>
+<li>Altman says in 2020 one could still predict 2025, but he can no longer confidently predict 2029.</li>
+<li>Today's encryption has never been proven secure, only not yet broken, which is why strong math AI threatens it directly.</li>
+<li>Altman's two principles: people must stay in control of the future, and power must not concentrate in one model, company or person.</li>
+<li>Self-described born accelerationist Altman backs a common cap on how much smarter AI can be than people, calling it a regretful conclusion.</li>
+<li>OpenAI proposes perplexity as a shared yardstick for capability gates across labs, with the cap rising as humans grow more capable.</li>
+<li>Altman thinks public debate on AI risk is too sci-fi and not boring enough; the real danger is people using superintelligence for something stupid.</li>
+<li>Altman sees large agent swarms as a new scaling vector and predicts AI will be massively deflationary, possibly shrinking GDP.</li>
+<li>Altman blames American AI skepticism on an industry pitch of material wealth in exchange for freedom and agency, which he calls a bad direction.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=oXqDllZfe5g">OpenAI CEO on Where AI Takes Us Next</a></span><span class="d">The episode. All timestamps point here.</span></li>
+<li><span class="t"><a href="https://openai.com/index/joint-statement-recent-advances-cryptography/">Joint statement from OpenAI and Anthropic on recent advances in cryptography</a></span><span class="d">Basis for the first fact check.</span></li>
+<li><span class="t"><a href="https://www.scientificamerican.com/article/the-inside-story-behind-openais-million-dollar-math-proof/">The inside story behind OpenAI's million-dollar math proof</a></span><span class="d">Scientific American; basis for the second fact check.</span></li>
+<li><span class="t"><a href="https://hai.stanford.edu/ai-index/2026-ai-index-report/public-opinion">Stanford HAI · AI Index public opinion chapter (2025 and 2026 editions)</a></span><span class="d">Basis for the third fact check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-17</footer>
+</div>
+</body></html>
