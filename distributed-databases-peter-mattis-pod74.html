@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>The Pragmatic Engineer × Peter Mattis — 手写过十几次 B 树的人，怎么和 AI 一起写数据库</title>
 <style>
@@ -58,37 +59,32 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="langbar"><a href="distributed-databases-peter-mattis-pod74.en.html">English →</a></div>
 <header>
 <div class="kicker">The Pragmatic Engineer · 2026</div>
-<h1>手写过十几次 B 树的人，第十几次只用了三十分钟</h1>
+<h1 data-tts="ac32577c2de5710c">手写过十几次 B 树的人，第十几次只用了三十分钟</h1>
 <p class="sub">Peter Mattis × Gergely Orosz ·《Distributed databases with Peter Mattis》</p>
 </header>
-<div class="meta-card"><b>节目</b> The Pragmatic Engineer · 2026-09-30 · <b>时长</b> 102 分钟 · <b>嘉宾</b> Peter Mattis（Cockroach Labs 联合创始人、CTO） · <b>主持</b> Gergely Orosz · <b>原片</b> <a href="https://www.youtube.com/watch?v=0GzwuYGvKA4">YouTube</a></div>
-
-<h2>那一段</h2>
+<div class="meta-card" data-tts="3002e9cbb8b94ebc"><b>节目</b> The Pragmatic Engineer · 2026-09-30 · <b>时长</b> 102 分钟 · <b>嘉宾</b> Peter Mattis（Cockroach Labs 联合创始人、CTO） · <b>主持</b> Gergely Orosz · <b>原片</b> <a href="https://www.youtube.com/watch?v=0GzwuYGvKA4">YouTube</a></div>
+<h2 data-tts="6c7c26168bff3d5a">那一段</h2>
 <p>节目过了一个多小时，Peter Mattis 自己说，今天已经聊了一大堆 B 树（B-tree），而他上个月又写了一棵。Gergely Orosz 接了一句「你当然又写了」。Peter 接着说：</p>
 <blockquote><span class="en">"And it took about 30 minutes to implement probably 10,000 lines of highly optimized Rust."</span><span class="zh">花了大概三十分钟，写出来差不多一万行高度优化的 Rust。</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=4371s">[01:12:51]</a></cite></blockquote>
 <p>这句话的分量，要放在他自己报的另一个数字旁边看。不用 AI 的年代，他最高产的年份一年写过十万行代码，在工程师里已经算极端。他说自己前后实现过十几次 B 树，从 Gmail 的后端一直写到 CockroachDB。这期节目的前一半讲他为什么一次次回到同一种数据结构，后一半讲第十几次为什么只用了半小时。两半其实在讲同一件事：<strong>懂行的人，到底懂的是什么</strong>。</p>
-
-<h2>谁在聊，和那一年</h2>
+<h2 data-tts="493481286c2f1299">谁在聊，和那一年</h2>
 <p>Peter Mattis 在伯克利读书时，和室友 Spencer Kimball 把一门编译器课的作业换成了一个更好玩的项目，开源图像编辑器 GIMP。后来 GIMP 用的 GTK 图形库，也主要是 Peter 写的。这位室友后来成了他两次创业的搭档。2001 年 Google 刚成立三年，约他去面试，他拒绝了，理由是不想从旧金山通勤到 Mountain View。一年后 Google 再次邀请，他去了，2002 年 4 月 1 日入职，赶上 Gmail 从零开始搭建。之后他参与了 Google 内部构建系统 Google3 的起步，又进了第二代分布式文件系统 Colossus 的创始团队。离开 Google 后，他和 Kimball 做了一家照片分享创业公司 Viewfinder，被 Square 人才收购，再在 Square 里孵化出 CockroachDB。</p>
 <p>主持人 Gergely Orosz 当过工程经理，现在专职写技术通讯 The Pragmatic Engineer。本站写过这档节目的 <a href="aws-s3-built-pod43.html">S3 那一期</a>。他的习惯是请嘉宾把每个术语讲给「不做数据库的人」听，这期还多了一个习惯：Peter 一说 AI 像带团队，他就反驳。</p>
 <p>节目 2026 年 9 月底上线。Peter 说自己 2022 到 2024 年几乎不写核心代码，2025 年感恩节假期重新上手，此后产量「有点离谱」。录节目时，Cockroach Labs 正在冲刺一次新的发布，他说其中很多代码出自 AI 辅助的工程师之手。</p>
-
-<h2>这期聊透</h2>
-<h3>B 树和哈希表：眯起眼看，什么都是这两样</h3>
+<h2 data-tts="934e9e8b4324cc4c">这期聊透</h2>
+<h3 data-tts="fbd0bd5d1502c46e">B 树和哈希表：眯起眼看，什么都是这两样</h3>
 <p>Peter 讲 B 树的方式很朴素。八个元素，最快的存法根本不是树，而是一个排好序的数组，线性扫一遍往往比二分查找还快。第九个元素来了，就劈成四个和五个两块，上面加一个父节点指向它们，再往上递归，这就是 B 树的全部思想。它赢在<strong>空间局部性</strong>。红黑树每往下走一层，都要跳到内存里另一条缓存行（cache line）；B 树把一串元素挨着放在同一个节点里，指针也少得多。</p>
 <p>他在 Google 时，有位同事发现管用户登录映射的系统 Gaia 里，C++ STL 的 map 吃掉了大量内存。键只是一个四字节的整数 ID，每个红黑树节点却要再背两个指针。Peter 认出这是 B 树能解决的问题，写了一个几乎兼容 STL map 语义的版本，又快又省。代价也说得很清楚：往 B 树节点里插入要挪动元素，所以给不了指针稳定性（pointer stability）。用户不需要这个保证，才能换来更紧凑的存储。</p>
 <p>十多年后他对哈希表做了同样的事。Google 工程师 2017 年提出了一种叫 Swiss Table 的哈希表设计，好几个人想把它搬进 Go 的内置 map，都没能打败 Go 运行时本来就很强的实现。Peter 在飞往班加罗尔的长途航班上接着琢磨，终于让一部分基准测试跑得更快，后来由 Go 团队接手做完。Go 官方博客写明，<a href="https://go.dev/blog/swisstable">Go 1.24 的内置 map「在很大程度上基于 Peter 的工作」</a>。</p>
 <p>到了分布式数据库，这个模式又出现了。按哈希分片，扩容时要大规模搬数据；CockroachDB 学的是 Bigtable 和 Spanner，把整个键空间看成一条连续的线，切成一段段区间（range），再在上面建一层索引，记录哪段在哪台机器上。Peter 说，眯起眼看，这层索引就是一棵 B 树。他引了一篇叫《无处不在的 B 树》（The Ubiquitous B-Tree）的论文，说它写于八十年代。其实 Douglas Comer 这篇综述发表于 1979 年，四十多年后标题依然成立。</p>
-
-<h3>从文件系统到数据库：先凑合，再还债</h3>
+<h3 data-tts="28f1e70f733d0d64">从文件系统到数据库：先凑合，再还债</h3>
 <p>第二条线是他职业生涯里的一连串工程取舍，每一处都是「先用现成的东西把系统撑起来」。</p>
 <p>做 Colossus 时，第一代 GFS 只有一个主节点（master），集群大约到一千台机器就顶到了瓶颈，Google 要的是一万台。团队决定把文件元数据存进 Bigtable，可 Bigtable 自己就是 GFS 最大的用户，也要跑在 Colossus 上。循环依赖的解法很土：单独留一套不用 Colossus 的「地基 Bigtable」，专门存 Colossus 的元数据。Peter 说这个设计让他「既骄傲又有点难为情」，但它跑了好多年。另一处是纠删码（erasure coding）。GFS 每份数据存三副本，Colossus 改用 Reed-Solomon 编码，他记得开销降到大约两倍，冗余反而更高。</p>
 <p>Spanner 建在 Colossus 上，而 Colossus 的文件只能追加、不能原地修改，于是数据库只好把数据写成不可变文件。这正是日志结构合并树（LSM-tree）的思路，从 LevelDB 到 RocksDB，再到 Peter 2019 年带头重写的 Pebble，CockroachDB 今天就跑在 Pebble 上。</p>
 <p>做 CockroachDB 的理由，他讲得最直接。单机数据库撑不住时，常规做法是手工分片，于是：</p>
 <blockquote><span class="en">"The application developer is becoming a database developer at that point and they're doing it poorly."</span><span class="zh">到了那一步，应用开发者就成了数据库开发者，而且干得很糟。</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=3076s">[00:51:16]</a></cite></blockquote>
 <p>他们在应用层重造分布式事务和索引，这份负担本该由数据库背。Peter 说很多客户是出了事才打来电话，比如一家大银行因为天气引发整个区域停电，CEO 随后下了死命令。为什么至少要三副本，他的解释也干净：只有两个副本时，崩溃恢复后谁也无法确定一笔写入到底有没有落到对方那里；有三个副本，任意两个就能拼出当时的真相。</p>
-
-<h3>回到键盘前：AI 偷懒的地方，正是人也偷懒的地方</h3>
+<h3 data-tts="8ab9d7191d74dd62">回到键盘前：AI 偷懒的地方，正是人也偷懒的地方</h3>
 <p>Peter 说，回去写代码的起因是要教工程师用 AI，而自己不用就教不了。真正让他转变的，是 2025 年感恩节假期的四天。他一直想做一个测试矩阵，在不同 CPU 数、磁盘数、节点数的组合下把 CockroachDB 跑一遍，以前排不上优先级，那四天里代码在他眼前「自己长了出来」。到了一月，他和模型一起摸索自动扩缩容，做出了一个他称为「研究突破」的东西。</p>
 <p>他对 AI 的批评很具体：模型在测试上偷懒，对性能看得不够仔细。不过他马上补了一句：</p>
 <blockquote><span class="en">"The agents are lazy. Humans are a little bit lazy, so getting the humans to actually be very disciplined about their testing is also challenging, and I think it's actually easier with the agents."</span><span class="zh">智能体会偷懒，人也有点懒。让人在测试上真正守纪律本来就难，我觉得对智能体反而容易些。</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=5074s">[01:24:34]</a></cite></blockquote>
@@ -98,8 +94,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p>这条线最后落在他的核心论点上：AI 放大的是原有的专长。他说，你不懂分布式数据库，让模型给你造一个 CockroachDB，出来的东西是空心的；懂行的人能说清存储层、网络层和该用的数据结构，结果才像样：</p>
 <blockquote><span class="en">"And if you know the magic incantations, the right words to say the right order, you actually get something kind of magical."</span><span class="zh">要是你知道那些咒语，知道该说哪些词、按什么顺序说，你就真能变出点魔法来。</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=5639s">[01:33:59]</a></cite></blockquote>
 <p>给年轻工程师的建议也从这里来。他早年在 Google 靠读 Jeff Dean 和 Sanjay Ghemawat 的代码变更学手艺，说 Sanjay 的代码总是很优雅，Jeff 的代码总是很快。现在可以让 AI 把高手的代码拆开讲给自己听，换不同深度讲，一直问到懂为止。他说过去一年学到的东西比之前五年加起来还多，也承认这种节奏有点累人。</p>
-
-<h2>说法核查</h2>
+<h2 data-tts="99b877d531936771">说法核查</h2>
 <div class="claim">
 <p class="said">Peter 说 AI 像把每个人的能力区间「拉开」，原来强的人被放大得更多。<a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=5524s">[01:32:04]</a></p>
 <p class="verdict">证据不足</p>
@@ -115,16 +110,14 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p class="verdict">有据</p>
 <p>伦敦大学学院 Mark Handley 2018 年的论文用 SpaceX 申报的星座参数做仿真，结论是星间激光链路在约 3000 公里以上的距离，能比任何可能铺设的光纤更快，因为真空中的光速比玻璃中快约 47%。Peter 提到纽约到芝加哥太近、高频交易用的是微波，也与论文吻合。需要注意，这是对规划中星座的仿真。</p>
 </div>
-
-<h2>越界 · 跨学科的联想</h2>
+<h2 data-tts="a6ff0679b3ec8c70">越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
 <li><b>演化生物学 · RNA 世界假说</b>：Colossus 要靠 Bigtable 存元数据，Bigtable 又要跑在 Colossus 上，解法是先搭一个临时的「地基 Bigtable」。生命起源也有同样的鸡生蛋难题：DNA 要靠蛋白质复制，蛋白质又要靠 DNA 编码。RNA 世界假说认为，最早是一种既能存信息、又能催化反应的分子搭了脚手架。不像的地方在于，Google 后来拆掉了脚手架，而生物没有拆：核糖体里负责连接氨基酸的催化核心至今仍是 RNA，那段临时方案成了永久结构。</li>
 <li><b>神经科学 · 互补学习系统</b>：LSM 树先把写入快速记进内存，再在后台慢慢合并、整理成有序的文件。McClelland 等人 1995 年提出的互补学习系统理论说，海马体快速记下新经历，再在睡眠等时段逐步巩固进新皮层。两者都是「快写、慢整理」。不像的是，合并（compaction）不丢信息，记忆巩固却会重构和遗忘。</li>
 <li><b>物理学 · 同时性的相对性</b>：CockroachDB 会出现「因果颠倒」，根源是各台机器的时钟对「现在」看法不一。狭义相对论说，相隔遥远的两个事件本来就没有绝对的先后。Lamport 说过，1978 年那篇讲逻辑时钟的论文就受了相对论启发。不同在于，时钟偏差是工程误差，可以花钱缩小，Spanner 就是靠原子钟加上等待来换取全局顺序；相对论里的那层不确定却是根本性的。</li>
 <li><b>认知心理学 · 专家的组块</b>：Chase 和 Simon 1973 年的实验发现，象棋大师看一眼真实棋局就能复盘，换成随机摆放的棋子，就和新手差不多。专长是一套成块的模式库。Peter 说的「咒语」很像这个：专家知道该让模型关心存储层、网络层、哪种数据结构，因为这些本来就是他脑子里的组块。</li>
 </ul></div>
-
-<h2>十条要点</h2>
+<h2 data-tts="44926149c0879085">十条要点</h2>
 <ol class="takeaways">
 <li>Peter Mattis 认为 B 树胜过红黑树的关键是空间局部性：元素挨着放在同一个节点里，红黑树却每走一层都跳到新的缓存行。</li>
 <li>Peter Mattis 在 Google 为 STL map 写的 B 树版本更快也更省内存，代价是放弃了指针稳定性。</li>
@@ -137,8 +130,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li>Gergely Orosz 反驳「用 AI 像当经理」，Peter Mattis 改口说，更像给三四十人的组织当亲自下场的技术负责人。</li>
 <li>Peter Mattis 的核心论点是 AI 放大原有专长：懂行的人知道该说哪些「咒语」，外行只能得到空心的系统。</li>
 </ol>
-
-<h2>出处</h2>
+<h2 data-tts="7812befa34a9808b">出处</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=0GzwuYGvKA4">Distributed databases with Peter Mattis</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
 <li><span class="t"><a href="https://arxiv.org/abs/2304.11771">Brynjolfsson, Li, Raymond: Generative AI at Work</a> · <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR 2025</a> · <a href="https://metr.org/blog/2026-02-24-uplift-update/">METR 2026 复测</a></span><span class="d">第一条核查的依据。</span></li>
