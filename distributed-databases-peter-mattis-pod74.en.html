@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Pragmatic Engineer × Peter Mattis — the man who hand-wrote a dozen B-trees, and the one that took thirty minutes</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="distributed-databases-peter-mattis-pod74.html">中文 →</a></div>
+<header>
+<div class="kicker">The Pragmatic Engineer · 2026</div>
+<h1>He hand-wrote a dozen B-trees. The latest one took thirty minutes</h1>
+<p class="sub">Peter Mattis × Gergely Orosz · "Distributed databases with Peter Mattis"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Pragmatic Engineer · 2026-09-30 · <b>Length</b> 102 min · <b>Guest</b> Peter Mattis (co-founder and CTO, Cockroach Labs) · <b>Host</b> Gergely Orosz · <b>Video</b> <a href="https://www.youtube.com/watch?v=0GzwuYGvKA4">YouTube</a></div>
+
+<h2>The moment</h2>
+<p>A little over an hour in, Peter Mattis observes that the two of them have been talking about B-trees a whole bunch, and mentions that he implemented another one last month. "Of course you did," Gergely Orosz replies. Peter goes on:</p>
+<blockquote><span class="en">"And it took about 30 minutes to implement probably 10,000 lines of highly optimized Rust."</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=4371s">[01:12:51]</a></cite></blockquote>
+<p>That line lands harder next to another number he gives. Before AI, his most productive years ran to about 100,000 lines of code, which is already extreme for an engineer. He reckons he has implemented B-trees about a dozen times, from the Gmail backend to CockroachDB. The first half of the episode is about why he keeps coming back to the same data structure; the second half is about why the latest one took half an hour. Both halves are really about one question: <strong>what is it that experts actually know?</strong></p>
+
+<h2>Who's talking, and when</h2>
+<p>As a Berkeley student, Peter Mattis and his roommate Spencer Kimball swapped a compiler-course project for something more fun: the open-source image editor GIMP. Peter also wrote most of GTK, the toolkit GIMP came to run on. Kimball went on to be his co-founder twice. In 2001, when Google was three years old, it invited Peter to interview; he said no because he didn't want to commute from San Francisco to Mountain View. A year later Google called again, and he started on April 1, 2002, just as Gmail was being built from scratch. He then helped start Google3, Google's internal build system, and joined the founding team of Colossus, the second-generation distributed file system. After Google, he and Kimball founded the photo-sharing startup Viewfinder, which Square acqui-hired; CockroachDB was incubated inside Square.</p>
+<p>Host Gergely Orosz is a former engineering manager who now writes The Pragmatic Engineer newsletter full time. This site has covered the show's <a href="aws-s3-built-pod43.en.html">S3 episode</a>. His habit is to ask guests to explain each term for "those of us not into databases." This time he added another: whenever Peter said working with AI is like managing a team, he pushed back.</p>
+<p>The episode went up at the end of September 2026. Peter says he barely touched the core code from 2022 to 2024, picked it back up over Thanksgiving 2025, and since then his output has been "a bit insane." At recording time Cockroach Labs was racing toward a new launch, much of it, he says, built by AI-assisted engineers.</p>
+
+<h2>The episode, in depth</h2>
+<h3>B-trees and hash tables: squint, and everything is one of the two</h3>
+<p>Peter explains B-trees plainly. For eight items, the fastest structure isn't a tree at all but a sorted array, and a linear scan often beats binary search. When the ninth item arrives, split into chunks of four and five, add a parent node pointing to both, and recurse upward. That is the whole idea. Its edge is <strong>spatial locality</strong>. Each step down a red-black tree jumps to a different cache line; a B-tree keeps a run of items side by side in one node, with far fewer pointers.</p>
+<p>At Google, a colleague noticed that C++ STL maps were eating a lot of memory in Gaia, the system that maps logins to users. The key was a four-byte integer ID, yet every red-black tree node carried two pointers on top. Peter recognized a B-tree problem and wrote a version that matched almost all of the STL map's semantics, faster and smaller. He is clear about the price: inserting into a B-tree node shifts elements around, so you lose pointer stability. That trade only works because the use case didn't need the guarantee.</p>
+<p>More than a decade later he did the same thing with hash tables. Google engineers had proposed a design called Swiss Tables in 2017, and several people had tried to bring it to Go's built-in map without beating the already excellent runtime implementation. Peter kept at it on a long flight to Bangalore until some benchmarks got faster, and the Go team took it over the finish line. The Go blog says plainly that <a href="https://go.dev/blog/swisstable">Go 1.24's built-in map "is heavily based on Peter's work."</a></p>
+<p>The pattern shows up again in distributed databases. Hash sharding means mass data movement when you grow. CockroachDB instead follows Bigtable and Spanner: treat the whole key space as one contiguous line, cut it into ranges, and build an index on top recording which range lives on which node. Squint, Peter says, and that index is a B-tree. He cites a paper called "The Ubiquitous B-Tree," placing it in the eighties. Douglas Comer's survey actually appeared in 1979, and more than forty years on its title still holds.</p>
+
+<h3>From file system to database: get it running, then pay the debt</h3>
+<p>The second thread is a chain of engineering trade-offs, each one about getting the system off the ground with whatever already exists.</p>
+<p>When they built Colossus, GFS had a single master and topped out around a thousand machines per cluster; Google wanted ten thousand. The team decided to store file metadata in Bigtable, but Bigtable was GFS's biggest user and also had to run on Colossus. The fix for the circular dependency was blunt: a separate "foundational" Bigtable that didn't use Colossus, holding Colossus's metadata. Peter says he is both proud of and a little embarrassed by that design, yet it ran for years. Erasure coding was another. GFS kept three full copies; Colossus switched to Reed-Solomon codes, which he recalls brought overhead down to about 2x while raising redundancy.</p>
+<p>Spanner was built on Colossus, whose files are append-only, so the database had to store its data as immutable files. That is the log-structured merge tree (LSM) idea, which runs from LevelDB to RocksDB to Pebble, the storage engine Peter led the rewrite of in 2019 and that CockroachDB runs on today.</p>
+<p>His reason for building CockroachDB is the most direct thing he says. When a single-node database runs out of room, the standard move is manual sharding, and then:</p>
+<blockquote><span class="en">"The application developer is becoming a database developer at that point and they're doing it poorly."</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=3076s">[00:51:16]</a></cite></blockquote>
+<p>They end up reinventing distributed transactions and indexes in the application layer, a burden he thinks belongs to the database. Many customers, he says, call after a disaster: a large bank lost a whole region to a weather-driven power outage, and the CEO issued a mandate. His explanation of why consensus needs at least three replicas is just as clean. With two, after a crash neither side can be sure whether a write reached the other; with three, any two can reconstruct what happened.</p>
+
+<h3>Back at the keyboard: the agents slack off where humans do</h3>
+<p>Peter says he went back to coding because he had to teach engineers to use AI, and you can't teach what you don't use. The turning point was four days over Thanksgiving 2025. He had long wanted a test matrix running CockroachDB across combinations of CPU counts, disks and nodes, something that never made the priority list; over those four days the code "materialized" in front of him. By January, exploring autoscaling with the models, he had what he calls a research breakthrough.</p>
+<p>His criticism of the models is specific: they skimp on testing and don't look hard enough at performance. Then he adds:</p>
+<blockquote><span class="en">"The agents are lazy. Humans are a little bit lazy, so getting the humans to actually be very disciplined about their testing is also challenging, and I think it's actually easier with the agents."</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=5074s">[01:24:34]</a></cite></blockquote>
+<p>The fix is to spell it out: use property-based testing, metamorphic testing, deterministic simulation testing. He gives a guardrail example. He wanted a zero-overhead abstraction that exists at test time and compiles out in production, and the model built itself a check that inspects the decompiled output on every change to confirm only a few extra instructions appear. From there he moves to code review, predicting that the scrutiny people give AI code will keep falling, the way it does for a trusted senior engineer:</p>
+<blockquote><span class="en">"I don't know if it's going to be this year or next that we're materially going to stop looking at the code in the same way that we don't look at assembly anymore."</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=5236s">[01:27:16]</a></cite></blockquote>
+<p>Here Gergely pushes back. Peter likens AI work to management; Gergely says the hard parts of management are conflict, performance reviews and meetings, none of which agents have, so it is closer to a tech lead orchestrating interns. Peter accepts the correction and reframes it as being the tech lead for a 30- or 40-person organization, a "hands-on architect."</p>
+<p>The thread ends on his core thesis: AI amplifies existing expertise. Ask a model to build you a CockroachDB without knowing distributed databases and you get something hollow; an expert who can name the storage layer, the networking layer and the right data structures gets something real:</p>
+<blockquote><span class="en">"And if you know the magic incantations, the right words to say the right order, you actually get something kind of magical."</span><cite>— Peter Mattis · <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=5639s">[01:33:59]</a></cite></blockquote>
+<p>His advice for younger engineers comes from the same place. At Google he learned by reading Jeff Dean's and Sanjay Ghemawat's changes: Sanjay's code always elegant, Jeff's always fast. Now you can ask an AI to take an expert's code apart for you, at whatever depth you need, and keep asking until you get it. He says he has learned more in the past year than in the previous five combined, and admits the pace is a little exhausting.</p>
+
+<h2>Fact-check</h2>
+<div class="claim">
+<p class="said">Peter says AI "stretches out" everyone's range of ability, amplifying the strong more. <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=5524s">[01:32:04]</a></p>
+<p class="verdict">Insufficient evidence</p>
+<p>The most rigorous studies mostly point the other way. Brynjolfsson and colleagues, studying 5,172 support agents, found novices and low-skilled workers gained most, while the most experienced barely sped up and slipped slightly on quality. In METR's randomized trial, experienced open-source developers were 19% slower with AI in early 2025; METR's 2026 follow-up concedes selection bias made the effect unmeasurable. No study yet splits the agent era by experience.</p>
+</div>
+<div class="claim">
+<p class="said">Gergely asks: in CockroachDB, if you write and immediately read, even from another node, do you see the new value? Peter says yes. Shortly before, he had called linearizability the "gold standard" of isolation. <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=3540s">[00:59:00]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Reading your own fresh write holds. But Cockroach Labs' own engineering blog says CockroachDB "only goes as far as to claim serializability," attributing linearizability to Spanner's TrueTime; under clock skew, causally related transactions on disjoint keys can appear out of order. CockroachDB does not reach the gold standard Peter himself named.</p>
+</div>
+<div class="claim">
+<p class="said">Peter says the fastest way to move data across the globe is to send it up to space, relay it between Starlink satellites, and bring it down on the other side. <a class="ts" href="https://www.youtube.com/watch?v=0GzwuYGvKA4&amp;t=1650s">[00:27:30]</a></p>
+<p class="verdict">Supported</p>
+<p>Mark Handley's 2018 UCL paper simulated SpaceX's filed constellation and found that laser inter-satellite links can beat any possible terrestrial fiber at distances above about 3,000 km, because light in vacuum is about 47% faster than in glass. Peter's aside that New York–Chicago is too short and HFT firms use microwave matches the paper. Note: it is a simulation of a planned constellation.</p>
+</div>
+
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Evolutionary biology · The RNA world</b>: Colossus needed Bigtable to store its metadata while Bigtable had to run on Colossus, so the team built a temporary "foundational" Bigtable. The origin of life has the same chicken-and-egg problem: DNA needs proteins to replicate, proteins need DNA to be encoded. The RNA world hypothesis proposes that a molecule able both to store information and to catalyze reactions served as the scaffold. The difference: Google eventually tore its scaffold down, and biology never did. The catalytic core of the ribosome, which joins amino acids, is still RNA; the workaround became permanent structure.</li>
+<li><b>Neuroscience · Complementary learning systems</b>: An LSM tree takes writes quickly in memory, then merges and reorganizes them into sorted files in the background. The complementary learning systems theory of McClelland and colleagues (1995) holds that the hippocampus records new experience fast and gradually consolidates it into the neocortex. Both are "write fast, organize slowly." Unlike compaction, which loses nothing, memory consolidation reconstructs and forgets.</li>
+<li><b>Physics · Relativity of simultaneity</b>: CockroachDB's "causal reverse" comes from machines disagreeing about what time it is. Special relativity says distant events have no absolute order to begin with, and Lamport has said his 1978 logical-clocks paper was inspired by relativity. The difference: clock skew is engineering error you can pay to shrink, as Spanner does with atomic clocks plus waiting, while relativity's uncertainty is fundamental.</li>
+<li><b>Cognitive psychology · Expert chunking</b>: Chase and Simon (1973) found chess masters could reconstruct a real position after a glance, but with randomly placed pieces did about as well as novices. Expertise is a library of chunked patterns. Peter's "incantations" look like this: an expert knows to make the model care about the storage layer, the networking layer and the data structures because those are the chunks already in their head.</li>
+</ul></div>
+
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Peter Mattis says B-trees beat red-black trees on spatial locality: items sit side by side in one node, while a red-black tree jumps to a new cache line at every level.</li>
+<li>The B-tree Peter Mattis wrote at Google to replace the STL map was faster and smaller, at the cost of giving up pointer stability.</li>
+<li>Go 1.24's built-in map uses the Swiss Table design, and the Go blog says it is heavily based on Peter Mattis's implementation.</li>
+<li>CockroachDB shards by contiguous key ranges rather than by hash, and the routing index above those ranges is, squinting, a B-tree.</li>
+<li>Colossus stored its metadata in a Bigtable that ran on Colossus itself, breaking the loop with a separate foundational Bigtable that lasted for years.</li>
+<li>The Colossus–Bigtable loop mirrors the DNA–protein chicken-and-egg problem in the origin of life; the RNA world hypothesis is biology's temporary scaffold.</li>
+<li>Peter Mattis says manual sharding forces application developers to become database developers who do it poorly, which is why CockroachDB exists.</li>
+<li>Peter Mattis finds AI agents skimp on testing, but making them use property-based and deterministic simulation testing is easier than disciplining humans.</li>
+<li>Gergely Orosz rejects "using AI is like managing," and Peter Mattis reframes it as being a hands-on tech lead for a 30- to 40-person organization.</li>
+<li>Peter Mattis's core thesis is that AI amplifies existing expertise: experts know which incantations to say, and outsiders get hollow systems.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=0GzwuYGvKA4">Distributed databases with Peter Mattis</a></span><span class="d">The episode. All timestamps on this page point here.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2304.11771">Brynjolfsson, Li, Raymond: Generative AI at Work</a> · <a href="https://metr.org/blog/2025-07-10-early-2025-ai-experienced-os-dev-study/">METR 2025</a> · <a href="https://metr.org/blog/2026-02-24-uplift-update/">METR 2026 update</a></span><span class="d">Basis for the first claim check.</span></li>
+<li><span class="t"><a href="https://www.cockroachlabs.com/blog/living-without-atomic-clocks/">Cockroach Labs: Living Without Atomic Clocks</a></span><span class="d">Basis for the second claim check.</span></li>
+<li><span class="t"><a href="https://discovery.ucl.ac.uk/id/eprint/10062262/7/Handley_hotnets.pdf">Mark Handley: Delay is Not an Option: Low Latency Routing in Space (HotNets 2018)</a></span><span class="d">Basis for the third claim check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads unpacked · written 2026-12-18</footer>
+</div>
+</body></html>
