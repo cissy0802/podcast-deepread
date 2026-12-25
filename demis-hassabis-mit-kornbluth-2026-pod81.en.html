@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MIT McGovern Institute × Demis Hassabis — Math Fell First Because Its Answers Can Be Checked</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+<body>
+<div class="wrap">
+<div class="langbar"><a href="demis-hassabis-mit-kornbluth-2026-pod81.html">中文 →</a></div>
+<header>
+<div class="kicker">MIT · McGovern Institute · 2026</div>
+<h1>Demis Hassabis: math fell first because its answers can be checked</h1>
+<p class="sub">Demis Hassabis × Sally Kornbluth · <i>Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)</i></p>
+</header>
+<div class="meta-card"><b>Show</b> MIT McGovern Institute public conversation · December 2026 · <b>Length</b> 48 min · <b>Guest</b> Demis Hassabis · <b>Host</b> Sally Kornbluth (President of MIT) · <b>Video</b> <a href="https://www.youtube.com/watch?v=G7MF3xXwti8">YouTube</a></div>
+<h2>The Moment</h2>
+<p>The conversation took place in MIT's Kresge Auditorium, which was full even though it was early in the morning. Kornbluth opened by saying the audience had sent in more than a hundred questions, and that they split in two. Half were eager technical questions. The other half were anxious: what should I study now, what is the point of human scientists, what is left for universities and for people. Reading them out, she said, was making her anxious too.</p>
+<p>Fifteen minutes in, she brought up the previous day's news. The US government had issued a warning, and a group of tech companies had backed it in a joint statement, urging an urgent move to <strong>post-quantum cryptography</strong> <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=898s">[00:14:58]</a>. What did he, as someone driving AI capabilities, make of it? Hassabis did not start with cryptography. He stepped back to the scale of human history:</p>
+<blockquote><span class="en">"I'd estimate this is going to be at least 10 times the impact of the Industrial Revolution and probably occurring 10 times faster. So over a decade instead of a century."</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=951s">[00:15:51]</a></cite></blockquote>
+<p>Only later did he come back to cryptography, listing it next to recent math breakthroughs as evidence that we are in the "foothills of the singularity." That is the tension running through the hour: the audience wanted to know what to do tomorrow, and the speaker habitually answers in decades and centuries.</p>
+<h2>Who's Talking, and When</h2>
+<p>As a teenager Hassabis played for England's junior chess teams. At training camps the players were meant to drill openings against early chess computers, the kind where you pressed LED squares and moved the pieces yourself. He lost interest in the openings and wanted to know who had programmed this "inanimate lump of plastic" to play. Later he wrote games: before going to Cambridge he worked on <a href="https://en.wikipedia.org/wiki/Theme_Park_(video_game)"><i>Theme Park</i></a>, where his job was the simulation and the "intelligence" of the thousands of little visitors. In 2009 he came to MIT's McGovern Institute as a visiting postdoc in computational neuroscience with Tommy Poggio, and left a year later to start DeepMind.</p>
+<p>The host, Sally Kornbluth, is a molecular biologist who was provost at Duke before becoming MIT's president in 2023. She does not chase technical detail the way a tech podcast would; she keeps steering toward what universities should do, what students should study, and trust between people.</p>
+<p>The timing matters. In August 2026 Hassabis stepped down as CEO of Google DeepMind to become its chair and Alphabet's chief scientist, with Koray Kavukcuoglu taking over day-to-day operations. In July he had published a long essay calling for a US-led standards body for frontier AI, in which he used the phrase "foothills of the singularity." On December 2, the NSA, CISA and the Office of the National Cyber Director warned that several AI companies had disclosed "recent discoveries that impact the security of some cryptographic systems currently in use"; the next day a group of tech companies backed the guidance. This conversation happened the day after that warning.</p>
+<h2>The Episode, Unpacked</h2>
+<h3>Why math and code fell first</h3>
+<p>Kornbluth asked how students in mathematics and theoretical physics, the fields AI is hitting fastest, should do research from now on. This is the most fully argued stretch of the hour. His answer: these fields move fast not because they are easy but because they are <strong>verifiable</strong>.</p>
+<p>He tied this to AlphaGo. Math, code, Go, even a molecule that binds a protein: all are huge combinatorial spaces. Brute force cannot cover them, but if a model learns the "topology" of the space from enough examples, it can guide search straight to the needle: the correct code, the expression that settles a conjecture, the winning move. Verifiability buys two more things. You can check during search whether you have found an answer, and you can make unlimited synthetic data, with one system posing problems and another solving them, the results training the next version. That is how AlphaZero worked: roughly every 100,000 self-play games a new version was trained, each a little stronger. He called it a version of recursive self-improvement, the most remarkable part and potentially the most worrying.</p>
+<p>Push the frame into the physical world and it hits a wall. Hypotheses in chemistry, materials and biology must eventually be tested in a wet lab, so you need a "lab in the loop," and automated labs have a long way to go. His example: if you had never seen superconductivity experimentally, how would a model discover it? For at least the next five to ten years, he thinks, we lack the data to build simulations accurate enough to find new physical properties.</p>
+<p>From there he gave his two reasons we are not at AGI yet. One is inconsistency:</p>
+<blockquote><span class="en">"they're brilliant in certain dimensions, but they can still fail on elementary things if you prompt them in a certain way."</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=2051s">[00:34:11]</a></cite></blockquote>
+<p>The other is the lack of genuine invention. He put it bluntly:</p>
+<blockquote><span class="en">"It's much harder to come up with the Riemann hypothesis than it is to solve it, right?"</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=1962s">[00:32:42]</a></cite></blockquote>
+<p>That line marks the edge of the whole frame: a verifier helps you find answers, but not decide which questions to ask. So his advice to young mathematicians is to head for applied areas such as complexity theory and game theory, and to study how to design systems with many agents, or humans and agents in one economy, so that cooperation emerges. When Kornbluth offered the word "taste," he agreed at once: AI does not have it yet, and that is what people bring.</p>
+<h3>The CERN in the plan, the oil field in reality</h3>
+<p>The second thread came out of "what did you see in 2010?" DeepMind was then a few people in an attic near Russell Square in London, and the pitch to investors was:</p>
+<blockquote><span class="en">"step one solve intelligence, step two use it to solve everything else."</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=375s">[00:06:15]</a></cite></blockquote>
+<p>They planned it as a twenty-year project, and he says that twenty years on they are still on track. But the route differs sharply from what he imagined. He had pictured the general technology being built slowly in a CERN-like international scientific body, with everyone checking each other's work, while society enjoyed narrow results like AlphaFold that carried the upside without the risks of general models.</p>
+<p>Language broke the plan. He admits he thought language would be harder, that it would need some grasp of abstract concepts first. Instead, once Transformers and reinforcement learning from human feedback (RLHF) arrived, the text humanity had spent twenty years putting online became ready-made fuel. His analogy: it was as if, just after the equations of electromagnetism were worked out, oil happened to be sitting in the ground; without it, the nineteenth century would have had to invent nuclear or solar directly.</p>
+<blockquote><span class="en">"for whatever reason the earth was configured in a way where a lot of fuel was just there under the ground."</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=1192s">[00:19:52]</a></cite></blockquote>
+<p>Fuel arriving early pushed the technology into the commercial arena ahead of schedule. The race now has layers: between companies, between research groups, between the US and China. And it comes just as international institutions are far weaker than in the 1990s, with the world more fragmented than at any time in twenty or thirty years. The thread lands on a division of labor for academia. Building models takes tens of billions of dollars, which universities don't have. But benchmarks, testing and formal verification are badly underdone, by a factor of ten or a hundred, and would be better done by neutral parties outside the labs. Economics and philosophy need to catch up too: if the technology goes right, how should the gains be shared and what should society look like?</p>
+<h3>From Theme Park to a virtual cell</h3>
+<p>The third thread is his constant goal: AI as the ultimate tool for science. At MIT he would cross the road to CSAIL to argue with more symbolic-minded figures like Patrick Winston and Rodney Brooks. Most were skeptical of learning approaches; his confidence came from the brain:</p>
+<blockquote><span class="en">"obviously in the limit that must work because that's what we do."</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=861s">[00:14:21]</a></cite></blockquote>
+<p>AlphaFold is the most visible result of that bet. He passes on his biologist friends' rule of thumb: a PhD student might spend a whole PhD solving one protein structure. Isomorphic Labs is the next step. Knowing a protein's shape, you still need a small molecule that fits the right spot and binds nothing else in the body, since that would be a toxic side effect. Further out, he dreams of a "virtual cell": run experiments in silico, move most of the search onto chips, perhaps a tenfold speed-up, then confirm in the wet lab. That loops back to the first thread: biology is the least verifiable domain, so the lab in the loop cannot be skipped.</p>
+<p>Kornbluth's last probe: what stands between these medicines and patients? He named two bottlenecks: too little data on ADME (absorption, distribution, metabolism, excretion) and toxicity, and the slowness of clinical trials. "Then you have to speed up the regulatory process," she added; that, he said, may be harder. Stepping down as CEO, he explained, was about giving time back to science and to Isomorphic. Running the unit that powers almost all of Google's products had kept him away from research for three or four years.</p>
+<h2>Claim Check</h2>
+<div class="claim">
+<p class="said">Isomorphic will be getting to clinical trials "soon," hopefully with its first drug candidates <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=2678s">[00:44:38]</a></p>
+<p class="verdict">Not enough evidence</p>
+<p>"Soon" has already slipped twice. In January 2025 at <a href="https://swissinfo.ch/eng/deepminds-hassabis-sees-ai-designed-drug-trials-this-year/88758789">Davos</a> he said trials by year-end; in January 2026 that <a href="https://whbl.com/2026/01/20/google-backed-ai-drug-discovery-startup-isomorphic-labs-delays-clinical-trial-timeline/">became</a> end of 2026. In November 2026 Isomorphic's president Max Jaderberg said the work was still preclinical, and the $5 billion Series C that month named no candidate and no trial date.</p>
+</div>
+<div class="claim">
+<p class="said">Since AlphaFold was opened up, "four million researchers around the world use it" <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=1544s">[00:25:44]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The order of magnitude is right; the exact figure has no source. DeepMind's five-year retrospective in November 2025 says "over 3 million researchers in more than 190 countries," the latest official number we could find. Four million is a third higher and appears nowhere in public material.</p>
+</div>
+<div class="claim">
+<p class="said">The latest cryptography results, like the math breakthroughs, show we are in the "foothills of the singularity" <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=1451s">[00:24:11]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>The warning was real, but worded far more cautiously. The three agencies said the AI companies' discoveries "do not present an immediate and widespread threat," named no broken algorithm, and asked only for faster migration. Reading it as evidence of a singularity is his own interpretation.</p>
+</div>
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Computational complexity · NP and verifiers</b>: Hassabis himself mentions P vs NP. A "verifiable domain" is close to the intuition behind NP: answers are easy to check, hard to find. But the Riemann line points outside that frame. Proposing a statement worth proving has no verifier at all, so it is not just "a harder search."</li>
+<li><b>Distributed systems · the end-to-end argument</b>: Saltzer, Reed and Clark's 1984 <a href="https://web.mit.edu/Saltzer/www/publications/endtoend/endtoend.pdf">paper</a> argues that reliability can only be confirmed at the endpoints; what the middle layers do is an optimization. The lab in the loop has the same shape: however good the simulation, correctness is confirmed only at the wet-lab end. The difference is that a network retransmit costs milliseconds and a round of wet-lab work costs months.</li>
+<li><b>Economic history · the dynamo paradox</b>: Paul David's 1990 paper <a href="https://www.jstor.org/stable/2006600"><i>The Dynamo and the Computer</i></a> found that factory productivity rose decades after electrification, because layouts, processes and management had to be redesigned around electric motors. That is a question for "ten times faster": the Industrial Revolution may have been slow because institutions reorganize slowly, not because the technology did. Hassabis himself says the Industrial Revolution gave people a generation or two to design new institutions, while this time it has to happen almost in real time. The difference: electricity waited on factory rebuilds, whereas AI can seep into workflows that are already digital.</li>
+<li><b>Neuroscience · the hippocampus and imagination</b>: Hassabis's PhD was on imagination. His 2007 <a href="https://doi.org/10.1073/pnas.0610561104">paper</a> with Eleanor Maguire and others found that amnesic patients with hippocampal damage also struggle to imagine new scenes. Remembering the past and constructing the future share machinery, which mirrors his current claim that AI lacks the capacity to invent.</li>
+</ul></div>
+<h2>Ten Takeaways</h2>
+<ol class="takeaways">
+<li>Hassabis estimates AI will have at least ten times the impact of the Industrial Revolution, unfolding over a decade rather than a century.</li>
+<li>Hassabis argues math and code are advancing fastest because they are verifiable domains: answers can be checked automatically and synthetic data can be generated without limit.</li>
+<li>In Hassabis's frame, AlphaGo, solving math conjectures and designing drug molecules are one task: learn the topology of a combinatorial space, then guide search to the needle.</li>
+<li>AlphaZero trained a new version roughly every 100,000 self-play games, which Hassabis sees as an early form of recursive self-improvement, remarkable and worrying.</li>
+<li>Hypotheses in chemistry, materials and biology need wet-lab validation, and Hassabis thinks the next five to ten years lack the data to simulate new physical properties.</li>
+<li>Hassabis says we are not at AGI for two reasons: inconsistent ability that fails on basic things, and no genuine invention of the kind that would propose the Riemann hypothesis.</li>
+<li>Hassabis had pictured general AI being built carefully in a CERN-like body, but language proved easier than expected and internet text acted like ready oil, pushing AI into a commercial race.</li>
+<li>Hassabis wants universities to put ten to a hundred times more effort into benchmarks, testing and formal verification, plus the economics and philosophy of sharing the gains.</li>
+<li>Isomorphic Labs aims to move most of drug discovery's search into computers, and Hassabis's long-term goal is a "virtual cell" for running experiments in silico.</li>
+<li>Paul David's dynamo paradox is a reminder that the productivity payoff of a general-purpose technology often waits on institutional and organizational redesign.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=G7MF3xXwti8">Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)</a></span><span class="d">The video. All timestamps on this page point here.</span></li>
+<li><span class="t"><a href="https://news.bgov.com/health-law-and-business/isomorphic-labs-president-says-ai-will-design-all-drugs-one-day">Isomorphic Labs President Says AI Will Design All Drugs One Day (Bloomberg, 2026-11-02)</a></span><span class="d">Basis for the first check: the president says the work is still preclinical, and recalls the end-2026 target.</span></li>
+<li><span class="t"><a href="https://deepmind.google/blog/alphafold-five-years-of-impact/">AlphaFold: Five Years of Impact (Google DeepMind, 2025-11-25)</a></span><span class="d">Basis for the second check: the official user count.</span></li>
+<li><span class="t"><a href="https://therecord.media/cisa-oncd-nsa-cryptography-warnings-quantum-resistance-guidance">Feds: AI firms disclosed "recent discoveries" on cryptography (The Record, 2026-12-02)</a></span><span class="d">Basis for the third check: the agencies' own wording.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-25</footer>
+</div>
+</body></html>
