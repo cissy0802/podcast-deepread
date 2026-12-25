@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>MIT / McGovern Institute × Demis Hassabis — 语言太容易，把他的二十年计划提前扔进了商业竞速</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="demis-hassabis-mit-kornbluth-2026-pod81.en.html">English →</a></div>
+<header>
+<div class="kicker">MIT / McGovern Institute · 2026</div>
+<h1>语言太容易，把他的二十年计划提前扔进了商业竞速</h1>
+<p class="sub">Demis Hassabis × Sally Kornbluth ·《Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)》</p>
+</header>
+<div class="meta-card"><b>节目</b> MIT / McGovern Institute · 2026-12-03 · <b>时长</b> 48 分钟 · <b>嘉宾</b> Demis Hassabis · <b>主持</b> Sally Kornbluth · <b>原片</b> <a href="https://www.youtube.com/watch?v=G7MF3xXwti8">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>2026 年 12 月 3 日一早，MIT 的 Kresge 礼堂坐满了人。活动前主办方收到上百个提问，校长 Sally Kornbluth 开场就说这批问题撕裂得让人发慌，一边热情洋溢地追问技术突破，另一边写满了迷茫和焦虑。</p>
+<blockquote><span class="en">"What the heck should I study now? What's the point of human scientists?"</span><span class="zh">「我现在到底该学什么？人类科学家还有什么意义？」</span><cite>— Sally Kornbluth · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=235s">[00:03:55]</a></cite></blockquote>
+<p>后面还跟着大学角色与人类意义的追问，念完连她自己都觉得发慌。就在前一天，美国政府与科技公司刚联合发了后量子密码学警告；四个月前，曾经在这里做过博士后的 Demis Hassabis 也刚卸任执掌十六年的 Google DeepMind 首席执行官。这场故地重游从第一分钟起就在算一笔账，机器开始攻克难题后，留给人类的时间和位置还剩多少。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Demis Hassabis 是 Google DeepMind 主席、Alphabet 首席科学家、Isomorphic Labs 首席执行官，也是 2024 年诺贝尔化学奖得主。少年时代他在英国象棋训练营里碰到带 LED 格子的实体棋盘电脑，琢磨起怎么给一块没有生命的塑料编出棋力。十七岁那年他参与做出《<a href="https://en.wikipedia.org/wiki/Theme_Park_(video_game)">Theme Park</a>》，负责模拟游乐园里成千上万个小人和经济模型；他台上说卖了约一千万份，维基记录则达 1500 万份。后来他拿了认知神经科学博士，2009 年到 MIT McGovern Institute 跟 Tommy Poggio 做联合博士后（同时在哈佛与 Daniel Schacter 合作），常过马路去 CSAIL 和 Patrick Winston、Rodney Brooks 等符号派学者辩论。</p>
+<p>主持人 Sally Kornbluth 是分子生物学家、MIT 第十八任校长，由 McGovern Institute 主任 Robert Desimone 引入开场。她谈起读博时测完一个基因就是整篇论文、如今五美元就能外包，整场反复把乐观的嘉宾拉回风险、信任与监管门槛上。</p>
+<p>2026 年下半年对 Hassabis 正值换挡。七月他在 DeepMind Institute 发文《<a href="https://institute.deepmind.com/essays/a-framework-for-frontier-ai-and-the-dawning-of-a-new-age/">A Framework for Frontier AI and the Dawning of a New Age</a>》，称人类站在「奇点的山脚」并倡议设立前沿 AI 标准机构。八月他卸任 DeepMind 日常管理、转任主席（运营交给 Koray Kavukcuoglu，同日 Jeff Dean 离职创业，见 <a href="https://blog.google/company-news/inside-google/message-ceo/next-chapter-ai-momentum/">Google 公告</a>）。十一月 Isomorphic Labs 宣布 50 亿美元融资，十二月这场对话也上了 <a href="https://news.mit.edu/2026/demis-hassabis-what-does-it-mean-be-scientist-world-ai-1207">MIT News</a>。</p>
+
+<h2>术语表 · Glossary</h2>
+<div class="glossary"><ul>
+<li><b>可验证领域（verifiable domain）</b>指答案容易低成本核对的领域，例如围棋、数学证明与可运行测试的代码，算法能靠自我博弈或合成数据迭代。</li>
+<li><b>ADME</b>指药物在人体内的吸收、分布、代谢和排泄四项性质。算得出分子结合蛋白，不等于它在活人身上安全有效。</li>
+<li><b>指数时间假说（ETH）</b>指计算机科学一条长期支柱猜想，认为逻辑可满足性问题 3SAT 不存在显著快于穷举的亚指数算法。</li>
+</ul></div>
+
+<h2>这期聊透</h2>
+
+<h3>语言太容易，打乱了他的二十年剧本</h3>
+<p>2010 年在伦敦罗素广场阁楼创办 DeepMind 时，工业界几乎没人在做 AI。Hassabis 把通用人工智能（AGI）当作二十年的阿波罗计划，赌的是神经网络、强化学习、GPU 算力与神经科学启发的结合。当年向投资人推销，连他自己都觉得像疯话。</p>
+<blockquote><span class="en">"Actually the way we used to originally articulate our mission was step one solve intelligence, step two use it to solve everything else."</span><span class="zh">「我们最初表达使命的方式其实是，第一步解开智能，第二步用它解开其他一切。」</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=375s">[00:06:15]</a></cite></blockquote>
+<p>十六年过去，方向竟走通了，顺序却彻底反转。他原以为语言和抽象概念最难，没想到 Transformer 加上人类反馈强化学习（RLHF），撞上了互联网二十年积攒的文本。他的比喻很形象，就像麦克斯韦刚推导出电磁方程，一低头发现地下埋着容易开采的石油；如果没有这种现成燃料，当时就得硬啃核能或太阳能，如今互联网语料也让人跳过更难的认知攀登，直接烧出了实用产品。</p>
+<blockquote><span class="en">"And so it became a little bit out of the lab, out of the scientific realm into the commercial realm."</span><span class="zh">「于是这件事就从实验室和科学领域里跑出来，提前掉进了商业领域。」</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=486s">[00:08:06]</a></cite></blockquote>
+<p>他理想中的路线本是像 CERN 一样开展国际科研协作，在审慎推进通用模型的同时，先抽取 AlphaFold 这类低风险红利。现实却成了公司与国家的多层竞速，偏偏撞上二三十年来最严重的地缘分裂。谈到最怕的两类风险，他点名<strong>滥用（misuse）</strong>与<strong>失对齐（misalignment）</strong>，认为模型能自己找办法的本事与失控风险本就一体两面。</p>
+<blockquote><span class="en">"I'd estimate this is going to be at least 10 times the impact of the Industrial Revolution and probably occurring 10 times faster. So over a decade instead of a century."</span><span class="zh">「我估计影响至少是工业革命的十倍，速度也快十倍，原本一百年的事会压缩到十年。」</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=951s">[00:15:51]</a></cite></blockquote>
+<p>正因觉得窗口所剩无几，他才在 2026 年 8 月退居 DeepMind 主席。过去三四年实验室成了 Google 的引擎室，支撑搜索、地图、Gmail 与 Gemini 4，日常管理把他拉离了科研本身。如今他想腾出时间思考治理，并回到 Isomorphic Labs 一线。</p>
+
+<h3>可验证的数学飞起来了，湿漉漉的物理世界还在门口</h3>
+<p>面对 Kornbluth 的追问——为什么数学和理论物理突飞猛进，实验科学却慢得多——Hassabis 划出了一条硬界线，叫做<strong>可验证领域</strong>。围棋、数学、写代码之所以像 AlphaZero 一样越练越强，是因为模型摸透了搜索空间的拓扑结构，而且答案极易核对，于是能靠合成数据做递归自我改进（recursive self-improvement）。</p>
+<p>一走进物理、化学和生物世界，这套便宜的闭环就失灵了。AlphaFold 把过去博士生往往花整个博士期间去结晶一个蛋白的工作变成了现成查询，但它只是新药研发的第一小步。Isomorphic Labs 正在做小分子设计，确保化合物结合靶点且不误伤其他蛋白，长期梦想是建出「虚拟细胞（virtual cell）」，却仍离不开湿实验的「实验室在回路中（lab in the loop）」验证。</p>
+<p>他怀疑未来五到十年内，单靠模拟很难发现全新的物理性质——没在实验里见过超导，怎么凭空泛化出来呢？所以他直言今天<strong>还不是 AGI</strong>，一是表现不够稳定一致，二是缺乏提出新问题的发明能力。</p>
+<blockquote><span class="en">"It's much harder to come up with the Riemann hypothesis than it is to solve it, right?"</span><span class="zh">「提出黎曼猜想，可比证明它要难得多，对吧？」</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=1962s">[00:32:42]</a></cite></blockquote>
+<p>聊到 Isomorphic Labs 真正把药送到人身上的瓶颈，他承认一是 ADME 和毒性数据不足，二是临床试验周期漫长。Kornbluth 笑着补了一刀，说还得加速监管审批，他承认那可能更难。</p>
+
+<h3>棋盘掀翻之后，大学和真人连接反而更稀缺</h3>
+<p>后半场，Kornbluth 谈到校园社会契约的松动，MIT 的学习小组和答疑时间正在减少，模型拟人化又让人拿机器替代真人往来。Hassabis 没有粉饰这种不适。他说工业革命有一两代人慢慢摸索新制度，这一轮只能实时摸索，教授手里也没现成答案。不过在工具端他非常乐观，当年十五个人花一年半做出《Theme Park》，如今自然语言成了更高一级的编程语言，懂审美的设计师一个人就能搭出原型。</p>
+<blockquote><span class="en">"But when the whole game board changes, that usually means there's amazing new opportunities."</span><span class="zh">「不过，当整张棋盘都掀翻重排的时候，通常也意味着惊人的新机会出现了。」</span><cite>— Demis Hassabis · <a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=2185s">[00:36:25]</a></cite></blockquote>
+<p>在他看来，大学有两件事工业界干不了。第一是<strong>中立的安全评估</strong>，学校拼不过数百亿美元的训练算力，却应该把第三方基准测试、红队与形式化验证（formal verification）扩大十到一百倍。第二是<strong>方向盘与共同体</strong>，技术打开路径之后，人类该往哪走、收益怎么分，靠的是哲学、经济学和人文学科的文艺复兴。</p>
+<p>至于拟人化替代社交，他拿娱乐业反驳。流媒体并没有消灭现场演出，反而让演唱会和现场体育比过去更火爆；数字越泛滥，面对面的共同体就越稀缺。尾声他引用 Carl Sagan「唤醒宇宙」的意象，强调人必须握紧能动性（agency），把机器当成探索未知的工具。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">「AlphaFold 开源并开放数据后，现在全球有 400 万研究人员在用。」<a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=1544s">[00:25:44]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>DeepMind 官方页写的是「超 300 万研究者」，并非 400 万；「约 450 万」出自 EMBL-EBI 2025 年论文（<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC12807749/">PMC 全文</a>），统计的是网站累计用户（4,501,953），不能等同于科学家人数。且完全自由商用仅限 AlphaFold 2，AlphaFold 3 权重仅限非商业学术用途。</p>
+</div>
+<div class="claim">
+<p class="said">Isomorphic Labs「首批候选药物很快进入临床试验」，计算机模拟可带来十倍提速。<a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=2678s">[00:44:38]</a></p>
+<p class="verdict">证据不足</p>
+<p>其 <a href="https://www.prnewswire.com/news-releases/isomorphic-labs-announces-5-billion-series-c-funding-302942062.html">2026 年 11 月 50 亿美元融资稿</a>未点名任何已进入人体临床的药物，原定 2025 年底进临床的目标也已延至 2026 年底（<a href="https://www.investing.com/news/stock-market-news/googlebacked-ai-drug-discovery-startup-isomorphic-labs-delays-clinical-trial-timeline-4456134">路透报道</a>）。Jayatunga 等（2024）汇总显示 AI 分子一期成功率 80%–90%，二期仍约 40% 与历史持平；十倍提速缺临床证据。</p>
+</div>
+<div class="claim">
+<p class="said">2026-12-02 政府与巨头警告「急需转向后量子密码学」，嘉宾顺带称 <em>P</em>=<em>NP</em> 或快揭晓。<a class="ts" href="https://www.youtube.com/watch?v=G7MF3xXwti8&amp;t=898s">[00:14:58]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>ONCD、NSA、CISA 及九家科技公司（<a href="https://www.anthropic.com/news/joint-statement-post-quantum-cryptography">联合声明</a>）确于当日敦促加速迁移 NIST 后量子标准，背景含 10 月 ETH 猜想被推翻（<a href="https://www.quantamagazine.org/disproof-of-a-flagship-hypothesis-leaves-computer-scientists-reeling-20261221/">Quanta 报道</a>）。但政府声明同时明言尚不构成「直接且广泛的威胁」，推翻 ETH 也未解决 <em>P</em> vs <em>NP</em>。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>分布式系统 · 生成与验证的不对称</b>：Hassabis 说的可验证领域，正是工程里常见的验证便宜、搜索昂贵。就像区块链里验证区块只需哈希一次，挖矿却耗费巨量算力；单元测试也能充当编程智能体的即时奖励。一旦进入生物临床，廉价验证器突然消失，每次试错都要等上几年、带噪声且不可逆，同一套学习飞轮立刻减速。</li>
+<li><b>经济学 · 杰文斯悖论与廉价燃料</b>：互联网文本像浅层石油，让语言模型跳过建世界模型的慢路提前商业化。不同的是石油会耗竭，可验证领域却能用合成数据「造油」，唯有物理和临床实验数据依旧稀缺。</li>
+<li><b>媒介史 · 复制归零与在场溢价</b>：流媒体压低了录音成本，却抬高了演唱会稀缺度。代码与知识越便宜，线下社群与面对面信任越值钱；只是大学还承担认证与科研训练功能，光靠氛围撑不住学费结构。</li>
+<li><b>神经科学 · 探索与利用权衡</b>：提出好问题比解题难，对应强化学习的探索与利用困境。商业竞速逼着算力流向可立刻打分的利用型任务，真正的范式突破却靠无即时反馈的长期探索。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Demis Hassabis 在 2010 年把通用人工智能当二十年阿波罗计划，口号是先解开智能、再解开其他一切。</li>
+<li>Transformer 与人类反馈强化学习撞上互联网文本积累，让语言模型远早于预期走出实验室。</li>
+<li>Demis Hassabis 认为当前最棘手的风险是商业竞速与地缘分裂压缩了人类建设安全制度的时间。</li>
+<li>能自主学习推理的能力，与模型失对齐或被滥用的风险本质上是同一枚硬币的两面。</li>
+<li>数学、编程和理论物理进展飞快，因为可验证领域能低成本核对答案并靠合成数据自我改进。</li>
+<li>物理、化学和生物需要湿实验闭环，Demis Hassabis 怀疑五到十年内难单靠模拟发现新物理规律。</li>
+<li>Demis Hassabis 判断今天还不是通用人工智能，因为表现不够一致，也缺提出全新核心问题的能力。</li>
+<li>面对高校焦虑，Demis Hassabis 呼吁大学将中立基准测试和形式化验证扩大十到一百倍。</li>
+<li>借鉴音乐流媒体带火现场演出，Demis Hassabis 预计人类面对面连接和大学社群会越来越稀缺。</li>
+<li>2026 年 8 月 Demis Hassabis 转任 Google DeepMind 主席，以回归安全治理与 Isomorphic Labs 科研一线。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=G7MF3xXwti8">Demis Hassabis in Conversation with MIT President Sally Kornbluth (December, 2026)</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
+<li><span class="t"><a href="https://deepmind.google/science/alphafold/">AlphaFold — Google DeepMind</a></span><span class="d">第一条核查的依据（官方研究者人数与 AlphaFold 3 非商业许可）。</span></li>
+<li><span class="t"><a href="https://pubmed.ncbi.nlm.nih.gov/38692505/">Jayatunga et al. 2024, Drug Discovery Today · How successful are AI-discovered drugs in clinical trials?</a></span><span class="d">第二条核查的依据（AI 发现药物的一期与二期临床成功率）。</span></li>
+<li><span class="t"><a href="https://www.cisa.gov/news-events/news/joint-statement-recent-advances-cryptographic-and-cybersecurity-capabilities">ONCD / NSA / CISA (2026-12-02) · Joint Statement on Recent Advances in Cryptographic and Cybersecurity Capabilities</a></span><span class="d">第三条核查的依据（美国政府对密码学与后量子迁移的正式评估）。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-25</footer>
+</div>
+</body></html>
