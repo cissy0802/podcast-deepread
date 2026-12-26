@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Adam Ernst — Two Years, One "Meets Most," and Learning When to Delete Your Own Framework</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Helvetica Neue",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#d6cbd1;font-size:.96rem;line-height:1.75}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="meta-distinguished-eng-influencing-engs-failures-pod82.html">中文 →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2026</div>
+<h1>Two Years, One "Meets Most," and Learning When to Delete Your Own Framework</h1>
+<p class="sub">Adam Ernst × Ryan Peterman · "Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings"</p>
+</header>
+<div class="meta-card"><b>Show</b> The Peterman Pod · 2026-02-09 · <b>Length</b> 41 min · <b>Guest</b> Adam Ernst · <b>Host</b> Ryan Peterman · <b>Video</b> <a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">YouTube</a></div>
+
+<h2>The Moment</h2>
+<p>Right as Adam Ernst finally pulled the plug on ComponentScript, the Groups team piped up to say they had just decided to go all in on the cross-platform framework. Looking back, he could only laugh—too little, too late. Over the previous two years, he had built a system that hit nearly every technical bar he cared about and still walked it into a dead end, logging sleepless nights in year two until a new manager handed him a "Meets Most" rating and snapped him out of it.</p>
+<blockquote><span class="en">So ComponentScript was interesting because it was a total and complete failure and I worked on it for like two years.</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1176s">[00:19:36]</a></cite></blockquote>
+<p>The candor hits harder because the speaker isn't a rookie describing a first stumble. He is a Distinguished Engineer (IC9) at Meta and one of the core architects who saved Facebook's iOS News Feed.</p>
+
+<h2>Who's Talking, and That Year</h2>
+<p>In middle school, hanging around his teacher mom's classroom, Ernst used REALbasic to build an online testing app called CosmicSoft. In 2000 he sold licenses through <a href="https://edit-tools.com/fontaudition-history.html">eSellerate</a> and literally got $19.95 paper checks mailed by teachers across the U.S., replying by email with unlock codes. After graduating from Princeton in 2010, he tossed Facebook's recruiting puzzle in the trash rather than waste time on it. He joined as an E5 in 2012, weeks before the IPO—skipping the HTML5 phase, when all 15 to 20 iOS engineers could still fit inside one conference room.</p>
+<p>Host Ryan Peterman loves tracing promotions straight into cross-team friction, tough ratings, and regrets. Released in February 2026 amid big tech's push for efficiency and sharper performance cuts, hearing a top IC who skipped management and rarely switched teams dissect his messiest failure clarifies where his playbook actually holds up.</p>
+
+<div class="glossary"><ul>
+<li><b>Core Data</b> Apple's built-in local persistence framework. Fine for small teams, but mutable objects caused thread-safety and performance pain once dozens of engineers edited News Feed together.</li>
+<li><b>Declarative UI</b> Describing what the UI should look like for a given state rather than manually managing constraints and recycling views.</li>
+<li><b>Meets Most (MM)</b> One tier below "Meets All" in Meta's review scale, indicating output fell short of full expectations.</li>
+</ul></div>
+
+<h2>What This Episode Actually Unpacks</h2>
+
+<h3>1. With No Authority, Do the Migration for Them</h3>
+<p>Two landmark wins and one quiet habit are scattered across the interview, yet they all answer one question: without direct reports, how do you get hundreds of indifferent engineers to adopt your framework?</p>
+<p>MemModels in 2012 was the first wall. Core Data was buckling, and News Feed wanted out immediately, leaving regular product teams and "vanilla Apple" loyalists to convince. Ernst used three moves: talk face-to-face or on video so tone doesn't get lost in docs; admit he liked stock Apple tooling too before showing data from disassembling closed-source Core Data; and <strong>simply write the migration diff for them</strong>, asking only for a sign-off.</p>
+<p>By 2014's ComponentKit, he added coalitions and compromise. Nudged by GraphQL co-creator Lee Byron to bring React's declarative, immutable model to a crashing News Feed, Ernst answered fierce pushback with cleaner code examples, background-thread layout wins, senior mediators, and a deal absorbing a competing framework's (Panels') data source layer to pull rivals into the tent. His 2015 <a href="https://www.objc.io/issue-22/facebook.html">objc.io essay</a> echoes that discipline: Flexbox shrank an example stack from 52 or 34 lines down to 18, flattening dozens of logical components into roughly three <code>UIView</code> layers. Still, he admits declarative UI fits mostly static scrolling lists far better than dynamic drag-and-drop interactions.</p>
+<p>Compounding all of it, he reviewed over 1,600 diffs in six months—about 14 per workday. For context, a 2018 <a href="https://sback.it/publications/icse2018seip.pdf">Google study (Sadowski et al.)</a> across 9 million reviews put the median engineer at just 4 reviews a week, with 80% reviewing fewer than 10.</p>
+<blockquote><span class="en">I think code review is super undervalued and I still do a ton of it. It's really valuable because you can influence other engineers in an organic way, right?</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=622s">[00:10:22]</a></cite></blockquote>
+<p>Rather than barking "change X to Y," Ernst explained his concern and stayed open to missing context, spreading habits organically through everyday discussions. He concedes the codebase has outgrown any one person doing migrations solo today.</p>
+
+<h3>2. Acing Every Technical Box and Still Losing Cleanly</h3>
+<p>His next manager, Ari Grant, wanted to dissolve silos between iOS (ComponentKit) and Android (<a href="https://engineering.fb.com/2017/04/18/android/open-sourcing-litho-a-declarative-ui-framework-for-android/">Litho</a>), so Ernst built ComponentScript—a pared-down, React-like JavaScript API spanning both. Technically it hit every mark: type safety, GraphQL integration, and seamless bidirectional embedding. Yet it failed outright.</p>
+<blockquote><span class="en">And for me, it was a real learning experience because I learned that just because it was technically excellent didn't mean it was going to win.</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1326s">[00:22:06]</a></cite></blockquote>
+<p>Three flaws sank it. First, no clear user: iOS engineers didn't want JavaScript, and web engineers wanted real React Native, leaving "JavaScript, but not React" stranded in between. Second, dogmatism around GraphQL consistency dragged the stack down with slow tooling, while a server-driven UI rival simply skipped cross-screen consistency on the 60%–80% of screens that didn't care (patching the 20% that did) and shipped faster. Third, pitching every mobile engineer produced scattered curiosity without one committed partner team.</p>
+<p>He sensed the drift in year two, yet his greatest strength blinded him.</p>
+<blockquote><span class="en">And I'm a coding machine. So my reaction was I just need to write more code.</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1708s">[00:28:28]</a></cite></blockquote>
+<p>A new manager's fresh eyes—and a "Meets Most"—finally forced the stop.</p>
+<blockquote><span class="en">The thing that made me realize it needed to be cancelled is that I got a Meets Most. So performance did its job there.</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1614s">[00:26:54]</a></cite></blockquote>
+<p>He ended it cleanly: migrating every feature back to native code or React Native, deleting the framework entirely, and posting a blunt postmortem.</p>
+
+<h3>3. Skipping Management, Diving Eight Levels Deep, Switching Off Anxiety</h3>
+<p>How does someone who dislikes long docs and never switched teams voluntarily reach IC9? Ernst knows his edge: he communicates best pointing at a specific line of code, not driving abstract alignment in docs, so management was never on the table. Staying in mobile didn't narrow him either, because whenever another system blocked him—like GraphQL codegen—he <strong>dove eight levels deep</strong> into its guts instead of kicking it over the fence, organically mastering Buck and adjacent tooling along the way.</p>
+<p>The peers he admires sketch his blind spots: fellow coding machine Dustin Shahidehpour, systems fixer Wei Han, project starter Michael Bolin, sharp writers Bob Baldwin and Oliver Rickard, and polar opposite Nolan O'Brien—who writes less code but masters alignment and Meta's delicate relationship with Apple.</p>
+<p>As for worrying whether today's code clears an IC9 bar, he refuses to play along.</p>
+<blockquote><span class="en">I've flipped the switch off. I just don't care.</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=2015s">[00:33:35]</a></cite></blockquote>
+<p>Check with your manager that the problem matters, then follow genuine enthusiasm—trusting feedback loops to flag drift. That cliché advice, "do what you like," turns pragmatic fast in engineering: it's what makes you dig eight layers deep when something breaks.</p>
+
+<h2>Claim Checks</h2>
+<div class="claim">
+<p class="said">"React Native was built to own the entire app and couldn't slot small pieces into a large native app." <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1176s">[00:19:36]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>Facebook's <a href="https://engineering.fb.com/2015/03/26/android/react-native-bringing-modern-web-techniques-to-mobile/">March 2015 launch post</a> explicitly touted incremental adoption and noted Groups was already hybrid. What hurt fine-grained embedding was the async bridge and startup cost (<a href="https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a">Airbnb's 2018 exit</a> cited maintaining "three platforms"), only eased by <a href="https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here">RN 0.76's bridgeless New Architecture</a> in 2024.</p>
+</div>
+<div class="claim">
+<p class="said">"Killing a failed project cleanly and writing a postmortem can earn more goodwill than dragging it out." <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1614s">[00:26:54]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>No public data backs a calibration bump for deletions, whereas downside risk is concrete. <a href="https://www.teamrora.com/post/meta-performance-review">Rora's data across 65+ Meta clients</a> shows one MM (~8% of staff) cuts individual bonuses to 0.65× and two trigger a PIP; in January 2025, <a href="https://techcrunch.com/2025/01/14/meta-to-cut-roughly-5-of-its-workforce-based-on-performance/">Zuckerberg's memo</a> kicked off ~5% (~3,600) performance cuts. Ernst's E7 track record and single MM don't generalize easily to junior staff or layoff cycles.</p>
+</div>
+<div class="claim">
+<p class="said">"ComponentKit happened in 2014, before Swift, SwiftUI, or React Native existed." <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=861s">[00:14:21]</a></p>
+<p class="verdict">Supported</p>
+<p>The <a href="https://engineering.fb.com/2015/03/25/ios/introducing-componentkit-functional-and-declarative-ui-on-ios/">March 25, 2015 post</a> confirms six-plus months of News Feed production—open-sourced a day before React Native. Dustin Shahidehpour's <a href="https://engineering.fb.com/2023/02/06/ios/facebook-ios-app-architecture/">2023 FBiOS retrospective</a> confirms work began before Swift (June 2014) and SwiftUI (2019), and "a third as much code" matches the official 70% cut.</p>
+</div>
+
+<h2>Crossovers · Other Fields</h2>
+<div class="crossx"><ul>
+<li><b>Distributed Systems · The Hidden Bill of Consistency</b>: ComponentScript engineers' shock at server-driven UI skipping cross-screen like-state consistency mirrors strong vs. eventual consistency in clusters. Consistency is never free—it turns into latency and heavy tooling. Unlike distributed protocols grounded in CAP and formal invariants, though, "80% don't care" rests on product tolerance for minor glitches, where engineering purity often yields to velocity.</li>
+<li><b>Evolutionary Biology · Trapped Between Niches</b>: "JavaScript, but not React" stranded ComponentScript between mature native and web ecosystems. Unlike natural selection, though, an internal tool can seed one committed partner team to gain fitness on an "island" before expanding.</li>
+<li><b>Investing &amp; Risk · Your Best Tool as Anesthetic</b>: Sleepless nights answered with "just write more code" mimics averaging down on a losing trade. Past winners often mistake a broken thesis for insufficient effort—except stocks close with one click, while deleting a framework means migrating every team off it first.</li>
+<li><b>Organizational Sociology · Inverting Conway's Law</b>: Conway's law says architectures copy org charts. ComponentKit flipped it deliberately, reshaping the human coalition first via allies, mediators, and a deal with Panels so the architecture could stick. ComponentScript solved technical interop while forgetting the coalition needed to keep it alive.</li>
+</ul></div>
+
+<h2>Ten Takeaways</h2>
+<ol class="takeaways">
+<li>In 2000, middle-schooler Adam Ernst built CosmicSoft in REALbasic, collecting payment via eSellerate and mailed paper checks.</li>
+<li>To push MemModels over Core Data, Adam Ernst leaned on in-person talks, disassembly data, and writing migrations himself.</li>
+<li>ComponentKit brought React's model to iOS News Feed in 2014 using concise examples, mediators, and Panels' data source.</li>
+<li>Declarative UI fits nested, mostly static scrolling lists like News Feed, while struggling with dynamic drag-and-drop interactions.</li>
+<li>Adam Ernst reviewed over 1,600 diffs in six months, explaining why and welcoming missing context to spread norms organically.</li>
+<li>Despite type safety and bidirectional embedding, ComponentScript stranded itself by offering neither native code nor real React.</li>
+<li>Insisting on full GraphQL consistency bogged ComponentScript down, while server-driven UI skipped sync on most screens for speed.</li>
+<li>In year two, Adam Ernst's "coding machine" reflex masked drift until a Meets Most forced full deletion and a postmortem.</li>
+<li>Skipping management kept Adam Ernst in mobile, yet diving eight levels deep into blocking bugs taught him Buck and GraphQL codegen.</li>
+<li>To silence IC9 anxiety, Adam Ernst switched the worry off, aligned priorities with his manager, and followed genuine enthusiasm.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings | Adam Ernst</a></span><span class="d">Original episode. All timestamps point here.</span></li>
+<li><span class="t"><a href="https://engineering.fb.com/2015/03/25/ios/introducing-componentkit-functional-and-declarative-ui-on-ios/">Engineering at Meta: Introducing ComponentKit (2015-03)</a></span><span class="d">Claim 3 basis; companion <a href="https://engineering.fb.com/2015/03/26/android/react-native-bringing-modern-web-techniques-to-mobile/">React Native launch</a> and <a href="https://engineering.fb.com/2023/02/06/ios/facebook-ios-app-architecture/">FBiOS 10-year review</a> back Claim 1 and timeline.</span></li>
+<li><span class="t"><a href="https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here">React Native Blog: New Architecture is here (2024-10)</a></span><span class="d">Claim 1 basis on legacy bridge limits and removal.</span></li>
+<li><span class="t"><a href="https://techcrunch.com/2025/01/14/meta-to-cut-roughly-5-of-its-workforce-based-on-performance/">TechCrunch: Meta 5% performance cuts (2025-01)</a></span><span class="d">Claim 2 basis on performance-cut risk.</span></li>
+</ul>
+<footer>Podcast Deep-Read · One long episode, main threads unpacked · Written 2026-12-26</footer>
+</div>
+</body></html>

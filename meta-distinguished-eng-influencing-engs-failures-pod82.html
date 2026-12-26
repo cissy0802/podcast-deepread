@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Peterman Pod × Adam Ernst — 写了两年框架换来「勉强达标」，Meta IC9 怎么学会亲手删库</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="meta-distinguished-eng-influencing-engs-failures-pod82.en.html">English →</a></div>
+<header>
+<div class="kicker">The Peterman Pod · 2026</div>
+<h1>写了两年框架换来「勉强达标」，Meta IC9 怎么学会亲手删库</h1>
+<p class="sub">Adam Ernst × Ryan Peterman ·《Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings》</p>
+</header>
+<div class="meta-card"><b>节目</b> The Peterman Pod · 2026-02-09 · <b>时长</b> 41 分钟 · <b>嘉宾</b> Adam Ernst · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">YouTube</a></div>
+
+<h2>那一段</h2>
+<p>就在 Adam Ernst 终于决定拉掉 ComponentScript 电源的那一刻，Groups 团队忽然找上门来，说他们刚拍板准备全面押注这个跨平台框架。回想起来他只觉得好笑，已经太晚了。前面整整两年里，他搭起一套技术指标几乎满分的系统，却仍把它推进死胡同。更早的第二年，他已经因为方向不对劲有过好几个睡不着觉的夜晚，直到新来的经理在绩效评定里给了他一个「勉强达标」（Meets Most），才终于把他敲醒。</p>
+<blockquote><span class="en">So ComponentScript was interesting because it was a total and complete failure and I worked on it for like two years.</span><span class="zh">ComponentScript 有意思的地方在于，它彻底失败了，而我大概在上面耗了整整两年。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1176s">[00:19:36]</a></cite></blockquote>
+<p>说出这番话的并不是刚入行的新人，而是 Meta 的杰出工程师（Distinguished Engineer，IC9），也是当年把 Facebook iOS 信息流（News Feed）救回来的核心架构师。</p>
+
+<h2>谁在聊，和那一年</h2>
+<p>Adam Ernst 初中就在母亲的教室里摆弄电脑，用拖放式的 REALbasic 写了套在线测验软件 CosmicSoft。2000 年靠 <a href="https://edit-tools.com/fontaudition-history.html">eSellerate</a> 卖到各国，甚至真的收到过全美老师寄来的 19.95 美元纸质支票，再一封封回邮件发激活码。2010 年从普林斯顿毕业时，他嫌麻烦把 Facebook 的招聘谜题直接扔进了垃圾桶，直到 2012 年上市前几周才以 E5 加入——刚好错过 HTML5 套壳期，那时全公司十五到二十名 iOS 工程师还能挤在一间会议室里开站会。</p>
+<p>主持人 Ryan Peterman 一向爱顺着晋升记录追问跨团队博弈、绩效受挫和事后后悔。这期发布于 2026 年 2 月，在大厂收紧效率、强化淘汰的大环境下，听一位拒绝转管理、几乎没换过团队的顶级个人贡献者（IC）复盘失败，正好能看清经验成立的边界。</p>
+
+<div class="glossary"><ul>
+<li><b>Core Data</b> 苹果自带的本地持久化框架。小团队好用，但对象可变，百人并行改信息流时容易引发线程安全和性能问题。</li>
+<li><b>声明式界面（Declarative UI）</b> 直接描述「数据长这样时界面该是什么样」，由框架负责算差异和复用视图，替代手写约束和状态同步。</li>
+<li><b>Meets Most（MM）</b> Meta 考评里低于「达标」（Meets All）的一档，表示产出未完全达到预期。</li>
+</ul></div>
+
+<h2>这期聊透</h2>
+
+<h3>一、没有实权时，就替对方把活干完</h3>
+<p>节目把两个成名项目和一个老习惯分散在不同的段落里，其实都在回答同一个问题——没有汇报线，怎么让几百个不在乎你框架的工程师点头迁过来？</p>
+<p>2012 年他碰上第一个硬骨头 MemModels。当时 Core Data 快撑不住了，信息流团队自己就想换，真正难劝的是其余业务团队和坚守「苹果原装框架」的工程师。Adam 用了三招。先尽量当面或视频聊，免得文字丢失善意；再承认自己也偏爱原装方案，然后甩出反汇编闭源 Core Data 拿到的证据；最后干脆<strong>替对方把迁移代码写完</strong>，只请对方签字合入。</p>
+<p>2014 年做 ComponentKit 时，他又补上了联盟和妥协。GraphQL 联合发明人 Lee Byron 推他把 React 的声明式与不可变理念搬到 iOS 上，救回不断崩溃错位的信息流。面对强烈反弹，他拿出精简代码和后台布局性能的实证，请资深工程师出面调停，还主动吸纳了竞争框架 Panels 的数据源设计，把对手拉进同一顶帐篷。他在 2015 年的 <a href="https://www.objc.io/issue-22/facebook.html">objc.io 长文</a>也印证了这份克制——改用 Flexbox 后示例布局代码从 52 行或 34 行压到 18 行，几十层组件最终只压出约三层 UIView。但他坦承，这种范式最适合相对静态的滚动列表，碰到高度动态的拖拽还是命令式更顺手。</p>
+<p>暗中放大这一切的，是他在半年里评审了超过 1600 个 diff（每个工作日约 14 个）。作为参照，Google 2018 年的<a href="https://sback.it/publications/icse2018seip.pdf">代码评审研究（Sadowski 等人）</a>统计了九百万次评审，工程师每周评审中位数只有 4 个，八成人不超过 10 个。</p>
+<blockquote><span class="en">I think code review is super undervalued and I still do a ton of it. It's really valuable because you can influence other engineers in an organic way, right?</span><span class="zh">我觉得代码评审被严重低估了，我现在还在大量做。它之所以值钱，是因为你能用一种很自然的方式去影响其他工程师。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=622s">[00:10:22]</a></cite></blockquote>
+<p>他不甩冷冰冰的修改指令，而是说明白自己担心什么，还留出「是不是我漏了上下文」的余地，让标准在日常讨论里自然扩散。当然他也承认，如今代码库大到早已不是一个人能包揽迁移的时代了。</p>
+
+<h3>二、技术全拿满分，为什么还是输干净</h3>
+<p>下一任经理 Ari Grant 希望打破 iOS（ComponentKit）与 Android（<a href="https://engineering.fb.com/2017/04/18/android/open-sourcing-litho-a-declarative-ui-framework-for-android/">Litho</a>）双端各自为政的局面，于是 Adam 做了一套精简的类 React JavaScript 框架 ComponentScript。工程上它几乎满分，既类型安全又接入 GraphQL，还能做到原生和跨平台模块来回嵌套。结果它却彻底死了。</p>
+<blockquote><span class="en">And for me, it was a real learning experience because I learned that just because it was technically excellent didn't mean it was going to win.</span><span class="zh">这对我来说是真正长记性的一课，因为我终于明白，技术上足够优秀，并不代表它就能赢。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1326s">[00:22:06]</a></cite></blockquote>
+<p>病根有三条。第一，它没有明确服务谁——iOS 工程师不想学 JavaScript，前端工程师又想用真正的 React Native，它偏偏卡在「能写 JS 但不是 React」的夹缝里。第二，团队死守 GraphQL 的跨屏强一致性，哪怕工具链又慢又难用；而另一条服务器驱动 UI（server-driven UI）路线干脆不管那百分之六十到八十不敏感的页面，需要同步的两成再打补丁，反倒跑得飞快。第三，他跑去向所有移动端工程师广撒网，到处都有一点兴趣，却没有一个团队肯全身心押注。</p>
+<p>第二年他其实已经感觉不对劲，却掉进了自己最擅长的陷阱里。</p>
+<blockquote><span class="en">And I'm a coding machine. So my reaction was I just need to write more code.</span><span class="zh">而我是台写代码的机器，所以我的第一反应就是，我只是需要再多写点代码罢了。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1708s">[00:28:28]</a></cite></blockquote>
+<p>直到新来的经理用局外人的眼光给出「勉强达标」，他才终于按下停止键。</p>
+<blockquote><span class="en">The thing that made me realize it needed to be cancelled is that I got a Meets Most. So performance did its job there.</span><span class="zh">真正让我意识到这项目必须砍掉的，是我拿了一次「勉强达标」。所以那一次，绩效机制确实起到了它该起的作用。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1614s">[00:26:54]</a></cite></blockquote>
+<p>好在收尾干净。他没有留下一具僵尸框架等别人来清，而是亲手帮所有接入方迁回原生或 React Native，把代码彻底删空，并公开写了一篇坦诚的复盘。</p>
+
+<h3>三、拒绝管理，向下挖八层，关掉焦虑开关</h3>
+<p>很多人好奇，一个不爱写长文档、从没主动换过团队的人，怎么走到了 IC9？Adam 很清楚自己的边界——只有在指着某行代码时他才最会沟通，脱离代码的战略拉齐并非强项，所以他从不碰管理。但他并非视野狭窄。每逢跨团队系统挡路，比如 GraphQL 代码生成报错，他不急着丢给对方，而是<strong>向下深挖八层</strong>把根因扒出来。靠真实问题驱动，他顺带摸透了 Buck 等一整套底层设施。</p>
+<p>他点名佩服的同事恰好拼出了他的盲区。除了同样猛写代码的 Dustin Shahidehpour，还有专攻异常排障的 Wei Han、擅长从零起盘的 Michael Bolin、文字极佳的 Bob Baldwin 与 Oliver Rickard，以及跟他完全相反、最擅长搞定 Meta 与苹果跨公司关系的 Nolan O'Brien。</p>
+<p>至于升到顶层后常见的自我怀疑——今天写的代码够不够 IC9 水平——他的做法干脆得很。</p>
+<blockquote><span class="en">I've flipped the switch off. I just don't care.</span><span class="zh">我已经把这个开关关掉了，我根本不在乎。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=2015s">[00:33:35]</a></cite></blockquote>
+<p>定期和经理确认问题本身值得做，剩下的就交给热爱。真走偏了，绩效反馈自会提醒。那句听着像老生常谈的建议「去做你喜欢的事」，在工程师世界里其实很功利——只有真喜欢，你才会忍不住往底层多挖八层。</p>
+
+<h2>说法核查</h2>
+<div class="claim">
+<p class="said">「当年的 React Native 只想接管整个 App，没法在原生大应用里只嵌入一小块。」<a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1176s">[00:19:36]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p><a href="https://engineering.fb.com/2015/03/26/android/react-native-bringing-modern-web-techniques-to-mobile/">2015 年 3 月官方发布文</a>就强调「渐进采用」，且 Facebook Groups 当时已是混合视图。真正卡死细粒度混嵌的是旧异步桥与启动开销（<a href="https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a">Airbnb 2018 年复盘</a>称之为多维护了「第三个平台」），直到 2024 年 <a href="https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here">RN 0.76 新架构</a>去桥才缓解。</p>
+</div>
+<div class="claim">
+<p class="said">「项目失败后主动迁出删库并复盘，反而可能赢回更多好评。」<a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1614s">[00:26:54]</a></p>
+<p class="verdict">有据，但说宽了</p>
+<p>公开资料无从证实删库能换来校准加分，反面代价却很硬。<a href="https://www.teamrora.com/post/meta-performance-review">Rora 基于 65 位以上 Meta 客户的数据</a>显示，单次 Meets Most（约占员工 8%）会把个人奖金系数砍到 0.65 倍，两次自动进 PIP；2025 年 1 月 <a href="https://techcrunch.com/2025/01/14/meta-to-cut-roughly-5-of-its-workforce-based-on-performance/">Zuckerberg 备忘录</a>更启动了约 5%（约 3600 人）的绩效裁员。他当年有 E7 战绩护体且只拿一次 MM，资历浅或缩编期很难照搬。</p>
+</div>
+<div class="claim">
+<p class="said">「2014 年做 ComponentKit 时，Swift、SwiftUI 和 React Native 都还没出现。」<a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=861s">[00:14:21]</a></p>
+<p class="verdict">有据</p>
+<p><a href="https://engineering.fb.com/2015/03/25/ios/introducing-componentkit-functional-and-declarative-ui-on-ios/">2015 年 3 月 25 日开源博文</a>证实它已在信息流运行半年以上，比 React Native 开源早一天；Dustin Shahidehpour 的 <a href="https://engineering.fb.com/2023/02/06/ios/facebook-ios-app-architecture/">FBiOS 十年回顾（2023）</a>也确认其立项早于 2014 年 6 月发布的 Swift 和 2019 年的 SwiftUI，代码缩减幅度亦与官方「70%」吻合。</p>
+</div>
+
+<h2>越界 · 跨学科的联想</h2>
+<div class="crossx"><ul>
+<li><b>分布式系统 · 一致性的隐藏账单</b>：ComponentScript 团队因服务器驱动 UI 放弃跨屏点赞同步而震惊，这正是分布式系统里强一致性与最终一致性的翻版。一致性从来不是免费的，都会变成延迟和沉重的工具链；区别在于集群里有 CAP 定理和明确的不变量兜底，而客户端「八成页面不在乎」靠的是产品对体验毛刺的容忍度，工程纯洁性常得让位给交付速度。</li>
+<li><b>演化生物学 · 夹在生态位缝隙里的物种</b>：「能写 JS 但不是 React」让 ComponentScript 卡在原生和 Web 两个成熟生态位中间，两头被挤死。不同的是，工程工具本可以靠绑定一个坚定种子团队，先在「孤岛」里演化出优势再向外扩。</li>
+<li><b>投资与风控 · 最强的武器成了麻醉剂</b>：失眠近一年还想「多写代码就能翻盘」，很像亏损交易里靠加仓摊平成本。越靠某项技能赢过的人，越难识别方向错误；区别在于股票一键平仓，删除框架还得先帮所有接入方搬完家。</li>
+<li><b>组织社会学 · 倒着用 Conway 定律</b>：Conway 定律说架构会复制组织沟通结构。ComponentKit 是反过来，先用盟友、调停者和向 Panels 妥协重塑了人的联盟，架构才站稳；ComponentScript 则只顾打通技术，漏掉了能养活它的组织。</li>
+</ul></div>
+
+<h2>十条要点</h2>
+<ol class="takeaways">
+<li>Adam Ernst 初中时在 2000 年用 REALbasic 写出 CosmicSoft，靠 eSellerate 和纸质支票向老师收款。</li>
+<li>推动 MemModels 替代 Core Data 时，Adam Ernst 靠当面沟通、反汇编证据，以及直接替对方写完迁移代码。</li>
+<li>ComponentKit 在 2014 年将 React 理念带到 iOS 信息流，靠代码精简示例、调停者与接纳 Panels 数据源落地。</li>
+<li>声明式界面适合信息流这类相对静态的嵌套滚动列表，面对高度动态的拖拽交互依然吃力。</li>
+<li>Adam Ernst 曾半年评审超过 1600 个 diff，解释原因并允许作者补充上下文反驳，让工程规范自然扩散。</li>
+<li>ComponentScript 虽有类型安全和双向嵌入，却因既非原生又非 React 而落入两头不讨好的空档。</li>
+<li>死守 GraphQL 数据一致性拖慢了 ComponentScript，而服务器驱动 UI 放弃多数页面的同步换取了速度。</li>
+<li>失灵第二年，「写代码机器」的本能掩盖了方向错误，直到拿到 Meets Most 绩效才彻底删库并复盘。</li>
+<li>Adam Ernst 拒绝管理并深耕移动端，靠在阻塞问题里向下挖八层，自然掌握了 Buck 与 GraphQL 代码生成。</li>
+<li>面对 IC9 职级焦虑，Adam Ernst 关掉内耗开关，只对齐组织优先级并专注自己真正热爱的工作。</li>
+</ol>
+
+<h2>出处</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings | Adam Ernst</a></span><span class="d">原片。页内时间戳均指向这里。</span></li>
+<li><span class="t"><a href="https://engineering.fb.com/2015/03/25/ios/introducing-componentkit-functional-and-declarative-ui-on-ios/">Engineering at Meta：Introducing ComponentKit（2015-03）</a></span><span class="d">核查三依据；同站 <a href="https://engineering.fb.com/2015/03/26/android/react-native-bringing-modern-web-techniques-to-mobile/">React Native 发布文</a>与 <a href="https://engineering.fb.com/2023/02/06/ios/facebook-ios-app-architecture/">FBiOS 十年回顾</a>用于核查一与时间线。</span></li>
+<li><span class="t"><a href="https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here">React Native 官方博客：New Architecture is here（2024-10）</a></span><span class="d">核查一关于旧异步桥局限与移除演进的依据。</span></li>
+<li><span class="t"><a href="https://techcrunch.com/2025/01/14/meta-to-cut-roughly-5-of-its-workforce-based-on-performance/">TechCrunch：Meta 5% 绩效裁员报道（2025-01）</a></span><span class="d">核查二关于裁员风险的依据。</span></li>
+</ul>
+<footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-26</footer>
+</div>
+</body></html>
