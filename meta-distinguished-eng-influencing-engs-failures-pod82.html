@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>The Peterman Pod × Adam Ernst — 让他赢了两次的习惯，也让一次失败多拖了一年</title>
 <style>
@@ -58,43 +59,37 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="langbar"><a href="meta-distinguished-eng-influencing-engs-failures-pod82.en.html">English →</a></div>
 <header>
 <div class="kicker">The Peterman Pod · 2026</div>
-<h1>让他赢了两次的习惯，也让一次失败多拖了一年</h1>
+<h1 data-tts="e4855cdb549aa803">让他赢了两次的习惯，也让一次失败多拖了一年</h1>
 <p class="sub">Adam Ernst × Ryan Peterman ·《Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings》</p>
 </header>
-<div class="meta-card"><b>节目</b> The Peterman Pod · 2026-02-09 · <b>时长</b> 41 分钟 · <b>嘉宾</b> Adam Ernst（Meta 杰出工程师，IC9，iOS 基础设施） · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">YouTube</a></div>
-
-<h2>那一段</h2>
+<div class="meta-card" data-tts="7322f6946ad9cb70"><b>节目</b> The Peterman Pod · 2026-02-09 · <b>时长</b> 41 分钟 · <b>嘉宾</b> Adam Ernst（Meta 杰出工程师，IC9，iOS 基础设施） · <b>主持</b> Ryan Peterman · <b>原片</b> <a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">YouTube</a></div>
+<h2 data-tts="13ffc9e91507d6f8">那一段</h2>
 <p>访谈进行到二十分钟，Peterman 问起 Adam Ernst 职业生涯里的下一个项目。一位 IC9 被问到自己的代表作时，通常会先讲它解决了什么问题。Ernst 开口却是这样一句：</p>
 <blockquote><span class="en">"So component script was interesting because it was a total and complete failure and I worked on it for like two years."</span><span class="zh">ComponentScript 这个项目挺有意思的，因为它彻头彻尾地失败了，而我在上面干了差不多两年。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1176s">[00:19:36]</a></cite></blockquote>
 <p>后面的细节更扎心。最后那一年，他心里其实已经知道不对劲，有过几个睡不着的夜晚；让他终于停手的，是绩效评级拿了一个「基本达标」（Meets Most）。而就在他宣布砍掉框架的时候，Groups 团队跑来告诉他：我们刚决定全面改用 ComponentScript。他在节目里笑着说，就算那样也救不回来，太少，也太晚了。</p>
 <p>这一期只有四十分钟，却把一个顶级工程师的三次大项目摆在了一起：两次赢，一次输。把它们并排看，会发现赢和输靠的是同一个习惯。</p>
-
-<h2>谁在聊，和那一年</h2>
+<h2 data-tts="90d4a633419ccea2">谁在聊，和那一年</h2>
 <p>Ernst 的履历上有一行「CosmicSoft，2000 年」，Peterman 一算，那时他还在上初中。那是他的第一家软件公司：放学后在当老师的妈妈的教室里摆弄电脑，写出一个在线考试软件，卖给世界各地的人。美国各地的老师还会给这个八年级学生寄支票，他收到后用邮件把解锁码发回去。2010 年从普林斯顿毕业后，他先自己写 iPhone 应用，2012 年加入 Facebook，离公司上市只有几个星期。当时全公司的 iOS 工程师坐得下一间会议室，大家正在把 HTML5 写的客户端整个重写成原生代码。此后他再没主动换过团队，一路做到 IC9。</p>
 <p>主持人 Ryan Peterman 自己也是 Meta 出身的工程师，节目专访高职级的人，爱问晋升是怎么来的、有什么后悔的事。这一期也是按他的晋升台阶往下走：E6 靠什么，E7 靠什么，然后是那次失败。本站写过他采访 <a href="instagram-principal-engineer-promotions-breaking-prod-pod35.html">Instagram 首席工程师的一期</a>，这期可以当成同一套 Meta 职级制度的另一个样本来读。</p>
-
-<h2>术语表 · Glossary</h2>
+<h2 data-tts="9b3850ddeb06214e">术语表 · Glossary</h2>
 <div class="glossary"><ul>
 <li><b>E5 / E6 / E7 / IC9</b>：Meta 的工程职级，E5 是高级工程师，E6 相当于 Staff，E7 是 Senior Staff，IC9 是「杰出工程师」（Distinguished Engineer），个人贡献者路线上很少有人走到这一级。</li>
 <li><b>diff</b>：Meta 内部对一次代码提交评审的叫法，相当于别处的 pull request。</li>
 <li><b>声明式 UI（declarative UI）</b>：只描述界面「应该长什么样」，由框架负责去创建和更新具体的视图，React 和 SwiftUI 都属于这一类。</li>
 </ul></div>
-
-<h2>这期聊透</h2>
-<h3>先把活干完，再去敲门</h3>
+<h2 data-tts="934e9e8b4324cc4c">这期聊透</h2>
+<h3 data-tts="50553e870e7fd938">先把活干完，再去敲门</h3>
 <p>Ernst 的 E6 项目解决的是一个规模问题。苹果自带的数据框架 Core Data 适合两个人的小团队，可 Facebook 的 iOS 工程师从十几个人迅速涨到一两百人，Core Data 撑不住了。偏偏这时 Groups、Events、Pages 各个团队都在排队要把自己的功能改写成原生。他们只能边跑边换引擎，换上了一套叫 MemModels 的不可变模型系统，让线程安全和数据修改都更容易推理。</p>
 <p>核心功能的团队不用劝，性能好太多了。难劝的是两类人：一类是觉得「性能好一点又怎样」的普通产品团队，一类是坚信应该只用苹果原生方案的 iOS 工程师。Ernst 给了三条经验。第一，能当面谈就别写长文，语气在面对面时传达得快得多。第二，先承认对方的立场，「我也更喜欢苹果原生框架」，然后拿出数据。他们当时甚至把不开源的 Core Data 反汇编，弄清楚它初始化为什么那么慢。第三条最有他的个人色彩：别人迁移，他直接替别人迁。</p>
 <blockquote><span class="en">"If you show up you're like, 'Hey, I did the work already for you. Here are the benefits.'"</span><span class="zh">如果你出现时说的是「嘿，活我已经替你干完了，好处是这些」，</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=567s">[00:09:27]</a></cite></blockquote>
 <p>对方只需要点头。他说这在 Meta 很长一段时间里都管用，不过现在越来越难了，代码库大到一个人不可能包办整个迁移。</p>
 <p>同一种「不靠职权、靠具体」的影响力，还体现在代码评审上。Peterman 翻出他的晋升材料：半年评审了一千六百多个 diff，摊到每个工作日大约十四个。Ernst 的解释是，如果有人问他想给全公司的工程师传达什么，他答不上来；但看到一个具体的 diff，他立刻知道自己哪里不同意、为什么。他强调评审时要讲清「为什么在意」，而不只是「改成什么」；要留出余地，对方确实坚持就放行；还要主动问自己是不是漏了背景，有的话请作者写进 diff 说明里。被说服的人会把这套做法带进自己以后的代码和评审：</p>
 <blockquote><span class="en">"It's like viral, right? And you see this would spread through the code reviews that they did."</span><span class="zh">这有点像病毒传播，对吧？你会看到它顺着他们做的代码评审扩散出去。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=661s">[00:11:01]</a></cite></blockquote>
-
-<h3>ComponentKit 为什么赢</h3>
+<h3 data-tts="122430848fc3cc69">ComponentKit 为什么赢</h3>
 <p>E7 的项目来自上司的一次轻推。2014 年前后，Facebook 的信息流塞进了大量新人，频繁崩溃、布局错乱、性能吃紧。当时的经理 Lee Byron（GraphQL 的共同发明者，在网页端做过很多 React 的工作）问他：React 的那套思路，放到 iOS 上会是什么样？Ernst 的回答就是 ComponentKit：组件、不可变性、概念上「任何变化都整体重新渲染」，再由框架去协调真正的视图。那时 Swift 还没出来，React Native 最多是个原型。</p>
 <p>反对的声音很多。有人看到同样的界面代码只剩三分之一就信了，有人看到布局可以放到后台线程、主线程只做最少的活也信了，但仍有一批人怎么都不肯。最后靠的是几样代码以外的东西：资深工程师出面调停；React 在网页端已经积累的信誉，让他可以说「网页上做得到，iOS 上没有理由做不到」；分量更重的同事站到他这边；还有一次妥协。另一个叫 Panels 的框架原本被看作下一代方案，负责人里有他的导师。他最后把 Panels 的数据源技术吸收进 ComponentKit，让双方都觉得自己赢了。</p>
 <p>Peterman 问他有没有动摇过。他说没有，但他从来没把 ComponentKit 当成唯一答案：信息流这种层层嵌套、基本静态的长列表正好适合声明式框架，换成拖拽类的高度动态界面就未必了。</p>
-
-<h3>ComponentScript 为什么输</h3>
+<h3 data-tts="a82f1ff68b615ee8">ComponentScript 为什么输</h3>
 <p>第三次轻推来自当时的经理 Ari Grant：iOS 有 ComponentKit，Android 有 Litho，同一个功能要写两遍，能不能跨平台？Ernst 认为 React Native 不合适。在他看来，它适合整个应用都用它来写，而 Facebook 是一个庞大的原生应用，想在其中某个方块、某个标签页里嵌一块跨平台代码。他先尝试在 ComponentKit 和 Litho 之上重新实现 React 的接口，发现 React 的接口面太大，改做一套更小的、「感觉像 React」的接口。框架真的做成了：类型安全，原生和脚本可以双向任意嵌套，也有团队用它写出了完整的页面。</p>
 <blockquote><span class="en">"I learned that just because it was technically excellent didn't mean it was going to win."</span><span class="zh">我学到的是：技术上很出色，不等于它就能赢。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1326s">[00:22:06]</a></cite></blockquote>
 <p>他自己复盘了三个错误。第一，<strong>没有瞄准一类具体的工程师</strong>。iOS 工程师不想学 JavaScript，JavaScript 工程师宁可用 React Native，没人想要一个「写 JavaScript 但又不是 React」的东西。第二，<strong>在数据一致性上不肯让步</strong>。他所在的基础设施组坚持一切基于 GraphQL，可当时的 GraphQL 工具链又慢又难用。另一套服务端驱动 UI 的框架干脆不管一致性：你在一个页面点了赞，换个页面可能看不到。对方的理由是，六到八成的产品根本不在乎，在乎的那部分再单独补救。他们当时吓坏了，事后看这却是一个巨大的优势。第三，<strong>撒得太广</strong>。他向所有移动端工程师推广，结果到处都有零星的兴趣，却没有一个团队愿意全押。</p>
@@ -103,13 +98,11 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p>Peterman 追问：回头看，有没有早该看出来的信号？Ernst 说，后一年他一直知道不对，可他的第一反应是更用力地写代码：</p>
 <blockquote><span class="en">"And I'm a coding machine. So my reaction was I just need to write more code."</span><span class="zh">而我是个写代码的机器，所以我的反应就是：我只需要写更多代码。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1708s">[00:28:28]</a></cite></blockquote>
 <p>这正是开头说的那个习惯。在 MemModels 和 ComponentKit 上，「我替你干完」是赢的方法，因为当时缺的确实是代码。到了 ComponentScript，缺的是一群想要它的用户，再多写一万行也补不上，这个习惯反而成了不去面对问题的理由。</p>
-
-<h3>往深处挖，不去担心「IC9 该写什么样的代码」</h3>
+<h3 data-tts="e33bca18671c84fc">往深处挖，不去担心「IC9 该写什么样的代码」</h3>
 <p>最后一段谈的是他怎么长成现在的样子。他十几年没主动换过团队，因此对构建系统 Buck、GraphQL 代码生成这些底层系统了如指掌。他学这些从不按计划，碰到问题才学：</p>
 <blockquote><span class="en">"Screw it. I'm just going to figure out what the problem is."</span><span class="zh">管他呢，我自己去把问题搞清楚。</span><cite>— Adam Ernst · <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1927s">[00:32:07]</a></cite></blockquote>
 <p>他会往别人的系统里一路钻下去，要么自己修好，要么带着定位好的问题去找那个团队。这样既不占用对方的时间，又顺便学会了一个新系统。他说这和代码评审是同一个道理：学什么，让真实的问题来决定。至于不做管理，理由很简单：他爱写代码，不擅长写文档、推动对齐，也不擅长离开具体代码去影响人。被问到 IC9 是否会担心自己的代码配不上这个级别，他说早就把这个开关关掉了，只要常和经理确认自己在做重要的事就行。</p>
-
-<h2>说法核查</h2>
+<h2 data-tts="c7bc2bd54b135f65">说法核查</h2>
 <div class="claim">
 <p class="said">Ernst 说，同样的界面用 ComponentKit 写，代码只剩三分之一，布局还能放到后台线程。<a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=923s">[00:15:23]</a></p>
 <p class="verdict">有据</p>
@@ -125,15 +118,13 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p class="verdict">有据，但说宽了</p>
 <p>这是他本人的经历，而且发生在他已有名气之后。据 2023 年的报道，「基本达标」是 Meta 五档评级中的倒数第二档，连续两次就会进绩效改进计划；<a href="https://www.aol.com/news/meta-start-rating-more-workers-150352928.html">2025 年的内部备忘录</a>要求大团队把 15% 到 20% 的人放进最低一档。今天一次失败项目的代价，可能比他当年重。</p>
 </div>
-
-<h2>越界 · 跨学科的联想</h2>
+<h2 data-tts="08479ea0097d361f">越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
 <li><b>分布式系统 · Dynamo 的取舍</b>：服务端驱动 UI 那句「六到八成的产品不在乎一致性」，就是 UI 层的一次可用性优先选择。亚马逊的 <a href="https://www.allthingsdistributed.com/files/amazon-dynamo-sosp2007.pdf">Dynamo 论文</a>（2007）做的是同一件事：购物车宁可出现分叉版本，事后再合并，也绝不拒绝一次「加入购物车」。像在哪：先问业务真正需要多强的保证，再选模型，而不是把最强的一致性当成默认值。不像在哪：Dynamo 把冲突合并交给了应用，Ernst 的对手是直接不处理，赌的是用户根本注意不到。</li>
 <li><b>组织行为学 · 承诺升级（escalation of commitment）</b>：Barry Staw 1976 年的实验发现，人对自己亲手做出、而且已经出了问题的决定，往往会追加更多投入。Ernst「再多写点代码就会起飞」正是这个结构；不同的是，打断循环的不是他自我反省，而是一次外部的绩效评级。</li>
 <li><b>商业 · 《跨越鸿沟》的滩头阵地</b>：Geoffrey Moore 主张新技术先拿下一个具体的细分市场，再向外扩张。ComponentScript 撒得太广、没有一个团队全押，恰好是反例；ComponentKit 先占住信息流，再推向全公司，则是正例。</li>
 </ul></div>
-
-<h2>十条要点</h2>
+<h2 data-tts="a00e8d2e3039ab93">十条要点</h2>
 <ol class="takeaways">
 <li>Adam Ernst 初中时就开了一家软件公司卖在线考试软件，2012 年在 Facebook 上市前几周加入，此后一路做到 IC9。</li>
 <li>Ernst 的 E6 项目 MemModels 用不可变模型取代了撑不住上百名 iOS 工程师的 Core Data，而且是边跑边换。</li>
@@ -146,8 +137,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li>Ernst 砍掉 ComponentScript 时帮各团队迁走、彻底删光代码并公开复盘，他认为这种收尾反而赢得了好感。</li>
 <li>Ernst「再多写点代码就好」的反应和「承诺升级」是同一个结构：对出了问题的决定继续追加投入。</li>
 </ol>
-
-<h2>出处</h2>
+<h2 data-tts="be159280bdf31bcd">出处</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings | Adam Ernst</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
 <li><span class="t"><a href="https://engineering.fb.com/2015/03/25/ios/introducing-componentkit-functional-and-declarative-ui-on-ios/">Introducing ComponentKit（Facebook Engineering，2015）</a></span><span class="d">第一条核查的依据。</span></li>
