@@ -103,7 +103,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="claim">
 <p class="said">"During my tenure we got Stripe to more than five nines of reliability. I hear last quarter they achieved six nines." <a class="ts" href="https://www.youtube.com/watch?v=hl6Ryc_NUm8&amp;t=5482s">[01:31:22]</a></p>
 <p class="verdict">Supported, but overstated</p>
-<p><a href="https://stripe.com/gb">Stripe's homepage</a> states 99.999% historical uptime. Six nines does appear, but only in the <a href="https://stripe.com/newsroom/news/bfcm2024">reports for the four-day Black Friday to Cyber Monday peak</a>. Six nines is about 32 seconds of downtime a year, five nines about five minutes, a tenfold gap, and both figures are self-reported.</p>
+<p><a href="https://stripe.com/gb">Stripe's homepage</a> states 99.999% historical uptime. Six nines does appear, but only in the reports for the four-day Black Friday to Cyber Monday peak (<a href="https://stripe.com/newsroom/news/bfcm2024">2024</a> and <a href="https://stripe.com/newsroom/news/bfcm2025">2025</a>); Stripe does not publish quarterly uptime, so a full quarter at six nines cannot be publicly verified. Six nines is about 32 seconds of downtime a year, five nines about five minutes, a tenfold gap, and both figures are self-reported.</p>
 </div>
 <div class="claim">
 <p class="said">With automated testing and gradual rollout you needn't trade reliability for speed; he recommends <em>Accelerate</em>. <a class="ts" href="https://www.youtube.com/watch?v=hl6Ryc_NUm8&amp;t=5969s">[01:39:29]</a></p>
@@ -113,7 +113,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="claim">
 <p class="said">Whiteboard coding doesn't simulate real engineering work, so Stripe switched to pair programming on a laptop. <a class="ts" href="https://www.youtube.com/watch?v=hl6Ryc_NUm8&amp;t=5969s">[01:39:29]</a></p>
 <p class="verdict">Supported, but overstated</p>
-<p>A 2020 NC State randomized trial with 48 students found that <a href="https://par.nsf.gov/biblio/10196170">being watched by an interviewer cut performance by more than half</a>. But pair programming keeps the watcher; the study shows that being observed hurts, not that Stripe's format is better.</p>
+<p>A 2020 NC State randomized trial with 48 students found that <a href="https://par.nsf.gov/biblio/10196170">being watched by an interviewer cut performance by more than half</a>. But pair programming keeps the watcher; an updated selection meta-analysis (<a href="https://pubmed.ncbi.nlm.nih.gov/34968080/">Sackett et al., 2022</a>; validity estimates via <a href="https://www.humrro.org/blog/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/">HumRRO</a>) also puts structured interviews (0.42) above work-sample tests (0.33) and cognitive tests (0.31), and pair programming still carries leak costs.</p>
 </div>
 
 <h2>Crossovers</h2>
@@ -122,6 +122,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li><b>Economics · Goodhart's law</b>: when a measure becomes a target, it stops being a good measure. A team-voted award measures satisfaction; a manager who aims at it optimizes for keeping people happy, not for output.</li>
 <li><b>Distributed systems · data locality and Conway's law</b>: Singleton insisted every London team own a complete, self-contained mission, and warned most against splitting a team half in London, half in Mountain View. It's the same design as partitioning data to minimize cross-region calls: with one hour of daily overlap as the transatlantic link, chatty back-and-forth works like cross-region distributed transactions and grinds everything down. Conway's law says systems mirror their organization's communication structure; here the communication structure is designed first.</li>
 <li><b>Leadership studies · Heifetz's balcony and dance floor</b>: Singleton credits "getting on the balcony" to his executive coach at Stripe. The image has its own chapter in Ronald Heifetz and Marty Linsky's <em>Leadership on the Line</em>. Heifetz uses it to see an organization's politics and adaptive challenges; Singleton applies it more narrowly, to switching hats as a manager who also codes.</li>
+<li><b>I/O psychology · satisfaction–performance meta-analysis</b>: Singleton remarks that "extremely happy teams rarely reach peak potential." In <a href="https://pubmed.ncbi.nlm.nih.gov/11393302/">Judge et al. (2001)</a>, a meta-analysis of 312 samples (n = 54,417) finds a moderate positive correlation between job satisfaction and performance (r = 0.30). The likeness is that mood alone does not guarantee output; the difference is that empirical work has not tested whether "too happy" actually hurts performance — Singleton seems to mean frictionless complacency.</li>
 </ul></div>
 
 <h2>Ten takeaways</h2>
@@ -141,9 +142,9 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <h2>Sources</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=hl6Ryc_NUm8">Ex-Stripe CTO: Hiring Without Leetcode, Career Growth, Coding as a Leader</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
-<li><span class="t"><a href="https://stripe.com/newsroom/news/bfcm2024">Stripe: Black Friday through Cyber Monday 2024 report</a></span><span class="d">Basis for the first check, alongside Stripe's homepage uptime figure.</span></li>
+<li><span class="t"><a href="https://stripe.com/newsroom/news/bfcm2024">Stripe: BFCM 2024</a> and <a href="https://stripe.com/newsroom/news/bfcm2025">2025 reports</a></span><span class="d">Basis for the first check, alongside Stripe's homepage uptime figure.</span></li>
 <li><span class="t"><a href="https://redmonk.com/rstephens/2024/11/26/dora2024/">RedMonk: reading the 2024 DORA report</a></span><span class="d">Basis for the second check.</span></li>
-<li><span class="t"><a href="https://par.nsf.gov/biblio/10196170">Behroozi et al., "Does Stress Impact Technical Interview Performance?" (ESEC/FSE 2020)</a></span><span class="d">Basis for the third check.</span></li>
+<li><span class="t"><a href="https://par.nsf.gov/biblio/10196170">Behroozi et al. (2020)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/34968080/">Sackett et al. (2022): personnel-selection validity meta-analysis</a></span><span class="d">Basis for the third check.</span></li>
 </ul>
 <footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-21</footer>
 </div>

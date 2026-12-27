@@ -118,12 +118,12 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="claim">
 <p class="said">Ernst says (calling it his own opinion) that React Native back then could not slot a piece of JavaScript into, say, one tab of a native app. <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1176s">[00:19:36]</a></p>
 <p class="verdict">Supported, but stated too broadly</p>
-<p>The React Native team's 2018 post concedes that deep integration with existing native code was "frustrating" and launched a rearchitecture because of it. But the same post says Marketplace, a top-level tab in the Facebook app, has been built entirely in React Native since 2015. Whole embedded surfaces worked; fine-grained mixing was the hard part.</p>
+<p>The React Native team's 2018 post concedes that deep integration with existing native code was "frustrating" and launched a rearchitecture because of it; <a href="https://medium.com/airbnb-engineering/sunsetting-react-native-1868ba28e30a">Airbnb's 2018 postmortem</a> similarly called the legacy async bridge maintaining a "third platform," an issue eased only when <a href="https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here">React Native 0.76 shipped its bridgeless New Architecture in October 2024</a>. Yet the same 2018 post notes Marketplace, a top-level tab in the Facebook app, had been built entirely in React Native since 2015. Whole embedded surfaces worked; fine-grained mixing was the hard part.</p>
 </div>
 <div class="claim">
 <p class="said">Ernst says one "Meets Most" told him to stop, and killing the project responsibly actually earned goodwill. <a class="ts" href="https://www.youtube.com/watch?v=YA_OYJF3Mmw&amp;t=1614s">[00:26:54]</a></p>
 <p class="verdict">Supported, but stated too broadly</p>
-<p>This is his own experience, after he already had a reputation. According to 2023 reporting, "Meets Most" is the second lowest of Meta's five ratings, and two in a row means a performance improvement plan; a <a href="https://www.aol.com/news/meta-start-rating-more-workers-150352928.html">2025 internal memo</a> told large teams to put 15% to 20% of people in the bottom bucket. A failed project may cost more today than it cost him.</p>
+<p>This is his own experience, after he already had a reputation. According to 2023 reporting and <a href="https://www.teamrora.com/post/meta-performance-review">Rora compensation data</a>, a single "Meets Most" (~8% tier) cuts the bonus multiplier to 0.65×, and two in a row triggers a performance improvement plan; a <a href="https://www.aol.com/news/meta-start-rating-more-workers-150352928.html">January 2025 internal memo</a> told large teams to put 15% to 20% in the bottom bucket and initiated ~5% (~3,600-person) <a href="https://techcrunch.com/2025/01/14/meta-to-cut-roughly-5-of-its-workforce-based-on-performance/">performance cuts</a>. A failed project may cost more today than it cost him.</p>
 </div>
 
 <h2>Crossovers</h2>
@@ -151,8 +151,8 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=YA_OYJF3Mmw">Meta Distinguished Eng (IC9): Influencing Engs, Failures, and Learnings | Adam Ernst</a></span><span class="d">The episode. Every timestamp on this page points here.</span></li>
 <li><span class="t"><a href="https://engineering.fb.com/2015/03/25/ios/introducing-componentkit-functional-and-declarative-ui-on-ios/">Introducing ComponentKit (Facebook Engineering, 2015)</a></span><span class="d">Basis for the first claim check.</span></li>
-<li><span class="t"><a href="https://reactnative.dev/blog/2018/06/14/state-of-react-native-2018">State of React Native 2018 (official React Native blog)</a></span><span class="d">Basis for the second claim check.</span></li>
-<li><span class="t"><a href="https://www.foxbusiness.com/economy/facebook-parent-meta-gives-thousands-workers-subpar-reviews">Facebook parent Meta gives thousands of workers subpar reviews (Fox Business, 2023)</a></span><span class="d">Basis for Meta's rating system in the third claim check.</span></li>
+<li><span class="t"><a href="https://reactnative.dev/blog/2018/06/14/state-of-react-native-2018">State of React Native 2018</a> · <a href="https://reactnative.dev/blog/2024/10/23/the-new-architecture-is-here">New Architecture is here (2024-10)</a></span><span class="d">Basis for the second claim check: legacy bridge limits and bridgeless New Architecture.</span></li>
+<li><span class="t"><a href="https://techcrunch.com/2025/01/14/meta-to-cut-roughly-5-of-its-workforce-based-on-performance/">TechCrunch: Meta to cut roughly 5% of its workforce based on performance (2025-01)</a></span><span class="d">Basis for Meta's performance-cut risk in the third claim check.</span></li>
 </ul>
 <footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-26</footer>
 </div>

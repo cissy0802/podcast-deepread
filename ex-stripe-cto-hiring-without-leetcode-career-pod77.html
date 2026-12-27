@@ -98,7 +98,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="claim">
 <p class="said">「我任期内 Stripe 做到了五个九以上的可靠性，听说上个季度达到了六个九。」<a class="ts" href="https://www.youtube.com/watch?v=hl6Ryc_NUm8&amp;t=5482s">[01:31:22]</a></p>
 <p class="verdict">有据，但说宽了</p>
-<p><a href="https://stripe.com/gb">Stripe 官网</a>的长期口径是服务「历史可用性 99.999%」。六个九确有出处，但只出现在<a href="https://stripe.com/newsroom/news/bfcm2024">黑五到网一那四天高峰的通报</a>里。六个九相当于一年停机约 32 秒，五个九约 5 分钟，差了十倍；而且这两个数字都是公司自报的。</p>
+<p><a href="https://stripe.com/gb">Stripe 官网</a>的长期口径是服务「历史可用性 99.999%」。六个九确有出处，但只出现在黑五到网一四天高峰的通报里（<a href="https://stripe.com/newsroom/news/bfcm2024">2024</a> 与 <a href="https://stripe.com/newsroom/news/bfcm2025">2025</a>）；Stripe 不公开按季可用率，整季六个九无法核实。六个九相当于一年停机约 32 秒，五个九约 5 分钟，差了十倍，且都是公司自报。</p>
 </div>
 <div class="claim">
 <p class="said">投资自动化测试和逐步发布，可靠性和速度不必互相取舍，他推荐《加速》。<a class="ts" href="https://www.youtube.com/watch?v=hl6Ryc_NUm8&amp;t=5969s">[01:39:29]</a></p>
@@ -108,7 +108,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="claim">
 <p class="said">白板写代码模拟不了工程师真实的工作，所以 Stripe 改用笔记本结对编程。<a class="ts" href="https://www.youtube.com/watch?v=hl6Ryc_NUm8&amp;t=5969s">[01:39:29]</a></p>
 <p class="verdict">有据，但说宽了</p>
-<p>北卡州立大学 2020 年对 48 名学生做了随机对照实验，<a href="https://par.nsf.gov/biblio/10196170">有面试官盯着时，成绩不到独自作答的一半</a>。可是被盯着这一条，结对编程同样有；这项研究只能说明「被看着」伤成绩，证明不了 Stripe 的形式更好。</p>
+<p>北卡州立大学 2020 年对 48 名学生做了随机对照实验，<a href="https://par.nsf.gov/biblio/10196170">有面试官盯着时，成绩不到独自作答的一半</a>。可是被盯着这一条，结对编程同样有；重估元分析（<a href="https://pubmed.ncbi.nlm.nih.gov/34968080/">Sackett 等，2022</a>；数值见 <a href="https://www.humrro.org/blog/is-cognitive-ability-the-best-predictor-of-job-performance-new-research-says-its-time-to-think-again/">HumRRO</a>）也显示结构化面试效度（0.42）高于工作样本测试（0.33）和认知测验（0.31），结对编程还带着泄题成本。</p>
 </div>
 <h2 data-tts="ef5cc2dac5ac1645">越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
@@ -116,6 +116,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li><b>经济学 · Goodhart 定律</b>：一项指标一旦成了目标，就不再是好指标。由团队投票的卓越经理奖衡量的是满意度，经理一旦冲着它去，就会去优化「让人开心」，而不是产出。</li>
 <li><b>分布式系统 · 数据局部性与 Conway 定律</b>：Singleton 要求伦敦每个团队都有完整独立的使命，最忌讳一半人在伦敦、一半在 Mountain View。这和把数据分区、尽量减少跨地域调用是同一个设计。伦敦和加州每天只有一小时左右的重叠时间，团队之间来回请示，就像频繁的跨区域分布式事务，会把整个系统拖慢。Conway 定律说系统结构会复制组织的沟通结构，这里是反过来，先把沟通结构设计好。</li>
 <li><b>领导力研究 · Heifetz 的「阳台与舞池」</b>：Singleton 把「走上阳台」归功于他在 Stripe 的教练。这个比喻在 Ronald Heifetz 和 Marty Linsky 的《Leadership on the Line》里有专门一章。Heifetz 用它讲如何看清组织里的政治和适应性挑战，Singleton 用它讲身兼经理和工程师时的时间切换，用法更窄。</li>
+<li><b>组织心理学 · 满意度与绩效元分析</b>：Singleton 说「极度开心的团队很少发挥出最大潜能」，让人想到 <a href="https://pubmed.ncbi.nlm.nih.gov/11393302/">Judge 等人（2001）</a>汇总 312 个样本、54,417 人的元分析：工作满意度与绩效呈中等正相关（r = 0.30）。像的地方是高满意本身不保证高产出；区别在于，实证并未检验「满意过头」是否反而拉低绩效，他说的更像是没有摩擦的安逸。</li>
 </ul></div>
 <h2 data-tts="bc5ec433856e51d3">十条要点</h2>
 <ol class="takeaways">
@@ -133,9 +134,9 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <h2 data-tts="c50da44ccab54887">出处</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=hl6Ryc_NUm8">Ex-Stripe CTO: Hiring Without Leetcode, Career Growth, Coding as a Leader</a></span><span class="d">原片。本页的时间戳都指向这里。</span></li>
-<li><span class="t"><a href="https://stripe.com/newsroom/news/bfcm2024">Stripe：2024 年黑五到网一通报</a></span><span class="d">第一条核查的依据，另参照 Stripe 官网的历史可用性口径。</span></li>
+<li><span class="t"><a href="https://stripe.com/newsroom/news/bfcm2024">Stripe：2024</a> 与 <a href="https://stripe.com/newsroom/news/bfcm2025">2025 年黑五到网一通报</a></span><span class="d">第一条核查的依据，另参照 Stripe 官网的历史可用性口径。</span></li>
 <li><span class="t"><a href="https://redmonk.com/rstephens/2024/11/26/dora2024/">RedMonk：解读 2024 年 DORA 报告</a></span><span class="d">第二条核查的依据。</span></li>
-<li><span class="t"><a href="https://par.nsf.gov/biblio/10196170">Behroozi 等：Does Stress Impact Technical Interview Performance?（ESEC/FSE 2020）</a></span><span class="d">第三条核查的依据。</span></li>
+<li><span class="t"><a href="https://par.nsf.gov/biblio/10196170">Behroozi 等（2020）</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/34968080/">Sackett 等（2022）：选拔效度重估元分析</a></span><span class="d">第三条核查的依据。</span></li>
 </ul>
 <footer>播客精读 · 一期长播客，挑出主线讲透 · 写于 2026-12-21</footer>
 </div>
