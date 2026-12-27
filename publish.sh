@@ -125,6 +125,16 @@ for F in $NEW_FILES; do
     exit 1
   fi
 
+  # Unclosed <style> / <head> swallow the entire <body> and render a blank page.
+  if grep -qE '<style([ >]|$)' "$F" && ! grep -q '</style>' "$F"; then
+    echo "ERROR: $F has <style> without matching </style> (renders blank page)."
+    exit 1
+  fi
+  if grep -qE '<head([ >]|$)' "$F" && ! grep -q '</head>' "$F"; then
+    echo "ERROR: $F has <head> without matching </head> (renders blank page)."
+    exit 1
+  fi
+
   # data-zh/data-en attribute integrity (catch ASCII " inside attribute value)
   BAD_ATTR=$(grep -cE 'data-(zh|en)="[^"]*"[^ />]' "$F" || true)
   if [ "$BAD_ATTR" -gt 0 ]; then
