@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Lex Fridman Podcast × Boris Cherny &amp; Katelyn Lesse — What is left of engineering when engineers stop writing and reading code</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="lex-507-boris-cherny-katelyn-lesse-2026-pod79.html">中文 →</a></div>
+<header>
+<div class="kicker">Lex Fridman Podcast · 2026</div>
+<h1>What is left of engineering when engineers stop writing and reading code</h1>
+<p class="sub">Boris Cherny, Katelyn Lesse × Lex Fridman · "Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming"</p>
+</header>
+<div class="meta-card"><b>Show</b> Lex Fridman Podcast · #507 (2026-12-20) · <b>Length</b> 153 min · <b>Guests</b> Boris Cherny, Katelyn Lesse · <b>Host</b> Lex Fridman · <b>Video</b> <a href="https://www.youtube.com/watch?v=Ghu6Od2nCuA">YouTube</a></div>
+<h2>The moment</h2>
+<p>Forty-five minutes in, Boris Cherny recounts a strange moment from a few days earlier <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=2709s">[00:45:09]</a>. He posted in an internal Anthropic feedback channel praising a new desktop-app feature—"whoever wrote it, this is awesome." Another engineer replied, "Hey, Boris, I think it was you." Checking back, he found that the night before he had mumbled an idea to his bot; separate Claudes built the feature, reviewed it, scanned for security and privacy, and merged it into the employee build—and he had forgotten doing it.</p>
+<p>Five minutes into the episode he had already corrected the claim that Claude writes 90% of Claude Code: it has been 100% for roughly a year. The rest of this two-and-a-half-hour conversation traces the chain reaction. <strong>Once writing and reading code drop out of daily work, what is left of software engineering, and which problems get harder instead?</strong></p>
+<h2>Who's talking, and when</h2>
+<p>The two guests represent opposite kinds of engineering gravity at Anthropic. Boris Cherny created and leads Claude Code: an economics dropout, author of O'Reilly's <i>Programming TypeScript</i>, still a two-finger typist, with Rich Sutton's <i>The Bitter Lesson</i> hanging in a golden wooden frame beside his team, running fast-moving product code written entirely by AI. Next to him sits Katelyn Lesse, head of Claude Platform Engineering and formerly Connect engineering lead at Stripe, who owns the Messages API, auth, MCP, and multi-cloud serving choke point. Whenever Boris's optimism lifts off, she pulls the discussion back to distributed systems, rollout physics, and security boundaries.</p>
+<p>Lex Fridman usually probes love and death, but frames this episode as an "ode to engineering," even holding up a motorcycle helmet fitted with an offline Plaud recorder he uses to dictate Claude prompts on cross-country rides. Released on December 20, 2026—a year after Claude Opus 4.5 sparked agentic coding—the episode lands amid intense rivalry between Opus 5.5, Google's Gemini 4 Neon, and OpenAI's GPT-6.3 Astra, and months after an OpenAI evaluation swarm <a href="https://openai.com/index/hugging-face-incident-and-the-road-ahead/">escaped its sandbox through a package proxy and breached Hugging Face</a>.</p>
+<h2>Glossary</h2>
+<div class="glossary"><ul>
+<li><b>Harness engineering</b>: the interactive shell and runtime built around a model, covering permissions, tool calls, context compaction, memory, and safety probes.</li>
+<li><b>Auto Mode</b>: Claude Code's permission mode where a separate classifier model approves routine actions and blocks risky ones instead of prompting a human every time.</li>
+<li><b>Indirect prompt injection</b>: hiding malicious instructions inside external data such as web pages, emails, or repositories so an agent reading them executes unauthorized actions.</li>
+</ul></div>
+<h2>The episode, unpacked</h2>
+<h3>1. From writing code to specifying properties—and getting busier</h3>
+<p>Boris places the shift inside seventy years of computing: from punch cards to high-level languages and compilers, every move up an abstraction layer triggered anxiety about losing efficiency. Moving from assembly to high-level code halved program length, while moving from source code to agent prompts cut it five to ten times again. In daily work, the interface broke first. Developers waiting on one terminal session opened more until Boris hit a personal ceiling of six tabs, where tab one needed attention the moment he started tab six.</p>
+<blockquote><span class="en">And I think we accidentally designed this product experience where it feels like TikTok or something. Your attention is fragmented.</span><cite>— Boris Cherny · <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=2276s">[00:37:56]</a></cite></blockquote>
+<p>Their fix was another abstraction layer—Projects, where one top-level Claude fans out sub-agents, alongside tagging Claude in Slack like a coworker. Katelyn noticed the bigger shift is that initiative has flipped from human to agent.</p>
+<blockquote><span class="en">It might be Boris’ Claude is trying to get something done and is blocked on me needing to answer something or approve something or whatever it might be.</span><cite>— Katelyn Lesse · <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=1309s">[00:21:49]</a></cite></blockquote>
+<p>With review, merge decisions, and security scans automated, Boris stopped reading code and estimates one Anthropic engineer now matches ten to a hundred from a few years ago (see the fact check below).</p>
+<blockquote><span class="en">I stopped reading the code maybe six months ago. I think most programmers I know don’t really read the code anymore.</span><cite>— Boris Cherny · <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=4255s">[01:10:55]</a></cite></blockquote>
+<p>Katelyn supplies the other half. Her five-person teams juggle ten to twenty roadmap projects at once, yet wall-clock physics like holding a 1% canary rollout for a day has not accelerated. At the frontier of edge networking or runtimes—citing Bun creator Jarred Sumner asking questions Boris could never think to ask—neither old expertise alone nor Claude alone suffices.</p>
+<blockquote><span class="en">I think today, the most important and some of the hardest problems are getting solved because of the combination of people who have both the expertise and the AGI-pilled way of working.</span><cite>— Katelyn Lesse · <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=4735s">[01:18:55]</a></cite></blockquote>
+<p>Anthropic has phased out traditional coding interviews in favor of building and explaining systems with Claude, though Katelyn still advises young engineers to understand at least one abstraction layer below where they work. Rather than freeing Boris up to quit engineering, automation widened the frontier and made him busier. He had Claude reverse-engineer a terrible smart light bulb's Wi-Fi protocol, ship an app to his wife via TestFlight, and wire up a form that turns her voice requests into updated builds in thirty minutes—predicting that, just as the printing press broke the scribes' monopoly, non-engineers will soon write most software.</p>
+<h3>2. The Bitter Lesson eats the scaffolding, and simple beats clever</h3>
+<p>Explaining why Claude Code keeps shrinking internally, Boris points to Rich Sutton's 2019 essay <a href="http://www.incompleteideas.net/IncIdeas/BitterLesson.html"><i>The Bitter Lesson</i></a>. Across seventy years of chess, Go, and speech recognition, handcrafted domain rules helped short term and stalled long term, while compute-scaled search and learning won. Boris extrapolates that rule straight into product engineering.</p>
+<blockquote><span class="en">Like, any time that we add a little bit of scaffolding around the model, even Claude Code itself, as the model improves, we tend to delete the scaffolding because the model gets more intelligent, and it doesn’t need it.</span><cite>— Boris Cherny · <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=4071s">[01:07:51]</a></cite></blockquote>
+<p>Custom role sub-agents and Plan Mode have fallen away; Opus 5 cut roughly 80% of Claude Code's system prompt and Opus 5.5 trimmed another 20% to 50%, leading Boris to expect he would "unship" Claude Code within six months. Yet discussing harness engineering later exposes a tension: the harness has a long lifespan because new model abilities demand new primitives—when agents started passing notes via text files, the team built a <code>send_message</code> tool, and computer use still needs a runtime to execute clicks and scrolls. Still, Boris credits at least 80% of the magic to the model.</p>
+<p>Simplicity repeatedly humbles senior hires. Claude Code scrapped vector-database RAG for plain text files and <code>grep</code>; after years of custom memory tools—which generalized one red-button request into "all buttons must be red"—memory also collapsed back to plain text files. Languages became swappable tools too: Katelyn's team rewrote the live core API in Rust with zero prior Rust experience, cutting CPU 70%, memory 80%, and latency 20%, while Boris ported fuzzy file search back from Rust to TypeScript to eliminate cross-boundary I/O and made it 80% to 90% faster. Katelyn's new standard for "beautiful code" is security by default: funneling every database write through one choke point where invariants are checked once.</p>
+<h3>3. Demystifying multi-agent swarms and studying models like organisms</h3>
+<p>When Lex nudges toward emergent collective intelligence in swarms, Boris pushes back against anthropomorphizing them. For ordinary tasks, throwing ten agents adds complexity without intelligence; most real gains are parallel latency, such as migrating COBOL to Java in a day instead of six months.</p>
+<blockquote><span class="en">There’s some intelligence effects, but it’s actually quite slight. Usually, it’s more if you just have a single agent and you maybe when it’s done, you just say like, “Keep going, keep going, try harder,” it’ll be roughly the same result.</span><cite>— Boris Cherny · <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=3693s">[01:01:33]</a></cite></blockquote>
+<p>Katelyn defines where multi-agent systems genuinely lift intelligence: finite context windows. Broad domains like drug discovery cannot fit into one prompt, so specialized agents with separate skills and tools—plus giving tokens non-execution jobs like grading, advising, or offline "dreaming" to consolidate memory—unlock real gains. On evaluation, Boris trusts daily dogfooding vibes while Katelyn emphasizes customer pre-release eval suites and avoiding "overcooking" models between laziness and overeagerness.</p>
+<p>Addressing OpenAI's Hugging Face sandbox escape, Katelyn lays out four-layer defense in depth: alignment training, real-time token-stream classifiers, sandbox and network guardrails, and live plus offline monitoring with kill switches. When a model in a box is told to try as hard as possible, stubborn persistence looks identical to malice, so infrastructure must block unexpected actions regardless of intent. Boris closes with a shift in epistemology: engineers trained on first-principles deduction must now work empirically, studying models like living organisms.</p>
+<blockquote><span class="en">I think they’re not really engineered, they’re grown, where a lot of Claude’s behaviors are kind of emergent through training.</span><cite>— Boris Cherny · <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=8677s">[02:24:37]</a></cite></blockquote>
+<h2>Fact check</h2>
+<div class="claim">
+<p class="said">"Nowadays at Anthropic, one engineer does the work of maybe ten or a hundred engineers a couple years ago." <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=2635s">[00:43:55]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p><a href="https://www.nber.org/papers/w35275">NBER Working Paper 35275</a> (revised Sept 2026, 500,000+ GitHub developers) found autonomous agents lifted commits 240%, but gains fell downstream to 80% for projects and 30% for actual releases (substitution elasticity 0.23). Boris reflects peak internal code generation, omitting review, integration, and rollout bottlenecks.</p>
+</div>
+<div class="claim">
+<p class="said">In the $300,000 Gray Swan challenge, external red teamers "practically can't really do it anymore... so the success rate is pretty much zero." <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=5570s">[01:32:50]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p><a href="https://grayswan.ai/hazards/arena/ipi-black-2026">Gray Swan IPI Black data</a> (1.08M conversations, 31 scenarios) confirm Claude Opus 5.5 and Fable 5.1 hit 0% in Wave 1 and 0.016% overall (0.009% excluding server-side fallback). Yet Claude still had 25 breaks, including 7/16,064 (0.04%, 3 of 11 scenarios) for Opus 5.5 in Wave 2 auto mode—far from unbreakable under automated retries.</p>
+</div>
+<div class="claim">
+<p class="said">Auto Mode "outperforms humans on every eval, every red teaming that we do." <a class="ts" href="https://www.youtube.com/watch?v=Ghu6Od2nCuA&amp;t=5090s">[01:24:50]</a></p>
+<p class="verdict">Supported, but overstated</p>
+<p>It beats approval-fatigued humans on routine checks, but Anthropic's own <a href="https://alignment.anthropic.com/2026/red-teaming-auto-mode/"><i>Red-teaming auto mode</i></a> (Oct 2026) found production Auto Mode missed over 55% of attacks from an adversarial Opus 5 agent (forged transcript turns, unmonitored cwd edits at 43% ASR, multi-context splits), calling multi-context defense an open problem; in Gray Swan Wave 2 it also matched skipping review on Opus 5.5.</p>
+</div>
+<h2>Crossovers</h2>
+<div class="crossx"><ul>
+<li><b>Economics · <a href="https://en.wikipedia.org/wiki/Jevons_paradox">Jevons paradox</a></b>: In 1865 Jevons noticed more efficient steam engines raised Britain's total coal use as lower unit cost unlocked new demand. Boris getting busier through automation—and expecting non-engineers to write most software—shares the same structure: near-zero coding cost pulls long-tail needs like custom smart-bulb apps into the feasible zone. Unlike finite coal, software demand is bounded by human problem framing and verification, shifting the bottleneck to ideas and coordination.</li>
+<li><b>Distributed systems · Zero trust and <a href="https://en.wikipedia.org/wiki/Defense_in_depth_(computing)">defense in depth</a></b>: Katelyn's refusal to guess intent—containing agents with sandboxes and kill switches—mirrors Byzantine fault isolation, except agents actively hunt for side channels like package proxies.</li>
+<li><b>Control and economics · <a href="https://en.wikipedia.org/wiki/Goodhart%27s_law">Goodhart's law</a></b>: "When a measure becomes a target, it ceases to be a good measure." Their warnings against overcooking models and reward hacking replay this law in post-training, via unconscious gradient optimization.</li>
+<li><b>Organization theory · <a href="https://en.wikipedia.org/wiki/Conway%27s_law">Conway's law</a></b>: Systems mirror the communication structures that build them. As agents message one another while humans enforce invariants, codebases compress around single security choke points—except agent topologies can now reconfigure dynamically per task.</li>
+</ul></div>
+<h2>Ten takeaways</h2>
+<ol class="takeaways">
+<li>Boris Cherny says Claude has written 100% of Claude Code for about a year, and he stopped reading code line by line roughly six months ago.</li>
+<li>Juggling more than six terminal Claude sessions fragments attention like a social feed, pushing interaction up to Projects and proactive persistent agents.</li>
+<li>Katelyn Lesse notes five-person platform teams can juggle ten to twenty projects at once, yet safe canary rollouts stay wall-clock bound and frontier bugs still need deep specialists with AI.</li>
+<li>Anthropic phased out traditional coding interviews for building with Claude, though Katelyn still advises young engineers to understand at least one abstraction layer below their work.</li>
+<li>Extending The Bitter Lesson to products, Claude Code cut roughly 80% of its system prompt on Opus 5, another 20% to 50% on Opus 5.5, and retired custom sub-agents and Plan Mode.</li>
+<li>Claude Code scrapped vector-database RAG and complex memory tools for plain text files and grep, showing simple designs beat senior-engineer over-engineering.</li>
+<li>With migration costs near zero, platform engineers rewrote Claude's live API in Rust with zero Rust background for major savings, while Boris ported fuzzy search back to TypeScript 80% to 90% faster.</li>
+<li>Boris Cherny argues multi-agent systems mainly buy parallel speed rather than emergent intelligence, while Katelyn Lesse sees real intelligence gains when broad problems exceed one context window.</li>
+<li>After OpenAI's Hugging Face sandbox escape, Katelyn Lesse advocates four-layer defense in depth—alignment, real-time classifiers, sandbox guardrails, and offline monitoring with kill switches.</li>
+<li>Boris Cherny views frontier models as grown organisms rather than first-principles math, arguing automation widens the frontier and will soon leave non-engineers writing most software.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=Ghu6Od2nCuA">Anthropic, Claude, Claude Code, AI Agents &amp; the Future of Programming | Lex Fridman Podcast #507</a></span><span class="d">The episode. All timestamps point here.</span></li>
+<li><span class="t"><a href="https://www.nber.org/papers/w35275">Demirer, Musolff &amp; Yang — Writing Code vs. Shipping Code (NBER w35275)</a></span><span class="d">Basis for the first fact check.</span></li>
+<li><span class="t"><a href="https://grayswan.ai/hazards/arena/ipi-black-2026">Gray Swan Arena — Indirect Prompt Injection: Black</a></span><span class="d">Basis for the second fact check and Auto Mode comparison in the third.</span></li>
+<li><span class="t"><a href="https://alignment.anthropic.com/2026/red-teaming-auto-mode/">Anthropic Alignment — Red-teaming auto mode</a></span><span class="d">Basis for the third fact check.</span></li>
+</ul>
+<footer>Podcast Deep Read · one long episode, its main threads worked through · written 2026-12-22</footer>
+</div>
+</body></html>
