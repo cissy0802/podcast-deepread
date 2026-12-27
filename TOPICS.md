@@ -34,7 +34,7 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
 
 2026-12-14 卫生清理：删去 4 期违背 L31 筛选红线或跨节目重复嘉宾的未写条目（DOAC × Andrew Huberman、DOAC × Donald Hoffman、JRE #965 × Robert Sapolsky、JRE #1349 × David Sinclair，226 → 222 期），并修正 8 处未写条目的明显分类错标。
 
-2026-12-22 人工加更 1 期：Lex Fridman Podcast #507 × Boris Cherny & Katelyn Lesse（222 → 223 期），插队写于 pod79。
+2026-12-27 人工加更 1 期：Lex Fridman Podcast #507 × Boris Cherny & Katelyn Lesse（222 → 223 期），插队写于 pod84。
 
 ---
 
