@@ -17,7 +17,7 @@ Making Sense 另加主题过滤：它的意识与哲学存货大半在付费墙�
 > - **本清单不写内容钩子**：钩子只能从标题猜，而猜出来的钩子会变成引擎的先入之见。
 >   引擎读到什么写什么。
 
-共 222 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
+共 223 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
 
 The Peterman Pod 不按播放量取，按嘉宾级别人工挑：图灵奖得主、编程语言与基础系统的创造者、业界最高职级（VP / Distinguished / IC9 / CTO / 总监）；
 职业发展类以高职级的人为主，另有 BigCat 逐期勾回的几期（IC7/IC8、M2 等）。
@@ -33,6 +33,8 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
 2026-12-14 加入 16 期 2026 年下半年重磅新访谈（BigCat 确认）：马斯克 5 期（Tim Pool、God Coded、NYT DealBook Summit、Baron Investment Conference、The Economist，灰行归入「Elon Musk 专题」）；其他人 11 期（Sam Altman × a16z 归入「Sam Altman 专题」、Demis Hassabis × MIT 归入「Demis Hassabis 专题」、Obama × Ezra Klein、Dwarkesh 3 期 [Paul Christiano / Kokotajlo & Erdil 辩论 / Robert Caro]、Lex #503 AI Crisis in Math、The Peterman Pod 3 期 [Venki Ramakrishnan / Thomas Dimson / Charlie O'Neill]、Acquired LEGO）。新期穿插排入未写队列前段。
 
 2026-12-14 卫生清理：删去 4 期违背 L31 筛选红线或跨节目重复嘉宾的未写条目（DOAC × Andrew Huberman、DOAC × Donald Hoffman、JRE #965 × Robert Sapolsky、JRE #1349 × David Sinclair，226 → 222 期），并修正 8 处未写条目的明显分类错标。
+
+2026-12-22 人工加更 1 期：Lex Fridman Podcast #507 × Boris Cherny & Katelyn Lesse（222 → 223 期），插队写于 pod79。
 
 ---
 
@@ -461,6 +463,12 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=pcPZ0Z0bO1o>
   - transcript: `transcripts/robert-sapolsky-behave-way-do.txt`
   - slug: `robert-sapolsky-behave-way-do`
+
+- **Lex Fridman Podcast** — Anthropic, Claude, Claude Code, AI Agents & the Future of Programming | Lex Fridman Podcast #507
+  - 2026 · 153 分钟 · 官方逐字稿 · AI / 计算机
+  - source: <https://www.youtube.com/watch?v=Ghu6Od2nCuA>
+  - transcript: <https://lexfridman.com/boris-cherny-katelyn-lesse-transcript>
+  - slug: `lex-507-boris-cherny-katelyn-lesse-2026`
 
 - **God Coded (Tablet)** — Elon Musk on God, AI and the Future of Humanity
   - 2026 · 59 分钟 · 2,433,705 播放 · 思想 / 访谈
