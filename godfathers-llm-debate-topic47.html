@@ -1,4 +1,5 @@
 <!DOCTYPE html>
+
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>AI 教父们的分歧 · LLM 是通途还是死胡同：语言、表征与世界模型</title>
 <style>
@@ -58,15 +59,13 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="langbar"><a href="godfathers-llm-debate-topic47.en.html">English →</a></div>
 <header>
 <div class="kicker">AI 教父们的分歧 · 第 2 篇</div>
-<h1>LLM 是通途还是死胡同：语言、表征与世界模型</h1>
+<h1 data-tts="17cc6155a07c93e0">LLM 是通途还是死胡同：语言、表征与世界模型</h1>
 <p class="sub">靠预测下一个词到底能不能长出世界模型，三位深度学习奠基人给出了三种不同的答案</p>
 </header>
-<div class="meta-card"><b>主题</b> 语言、表征与世界模型 · <b>材料</b> 访谈与演讲 8 份（2018–2026）及同期一手论文 · <b>场次</b> Hinton 诺奖物理奖演讲（2024）、英国皇家研究院讲座（2025）· LeCun NYU 演讲（2018）、Lex Fridman #416（2024）、Big Technology（2025）、南洋理工 IAS 讲座（2026）· Bengio 巴黎峰会前辩论（2025）、The Diary of a CEO（2025）</div>
-
-<h2>三方的主张</h2>
+<div class="meta-card" data-tts="beec3d467d24239c"><b>主题</b> 语言、表征与世界模型 · <b>材料</b> 访谈与演讲 8 份（2018–2026）及同期一手论文 · <b>场次</b> Hinton 诺奖物理奖演讲（2024）、英国皇家研究院讲座（2025）· LeCun NYU 演讲（2018）、Lex Fridman #416（2024）、Big Technology（2025）、南洋理工 IAS 讲座（2026）· Bengio 巴黎峰会前辩论（2025）、The Diary of a CEO（2025）</div>
+<h2 data-tts="6b1757c9a95e0edf">三方的主张</h2>
 <p>在<a href="godfathers-who-topic46.html">《读他们之前：同一个师门，三条岔路》</a>里，三人不同的位置与品味已经铺开。一落到大语言模型（LLM）的技术内核，争论立刻显出错位。在「预测下一个 token 算不算理解世界」上，Hinton 彻底认同语言表征，LeCun 彻底否定自回归路线，当年亲自把神经网络引入语言建模的 Bengio 却站在了第三点上。</p>
-
-<h3>预测下一个词算不算理解</h3>
+<h3 data-tts="d2ab86151bb7faa2">预测下一个词算不算理解</h3>
 <p>2025 年 7 月在英国皇家研究院，Hinton 把今天的 LLM 追溯到自己 1985 年的家谱网络（<a href="https://www.cs.toronto.edu/~hinton/absps/families.pdf">1986 年论文</a>）。那张小网络把人物与关系展开成 6 维特征向量，借隐藏层交互预测目标人物；十年后 Bengio 在 <a href="https://www.jmlr.org/papers/v3/bengio03a.html">2003 年论文</a>里把这套做法扩到英文单词上，再往后才是 Transformer。Hinton 因此坚称，聊天机器人不是什么统计把戏。</p>
 <blockquote><span class="en">They don't store strings of words. They just store how to turn words into features and how features should interact with each other to predict the features of the next word.</span><span class="zh">它们并不存储词串。它们存储的只是怎样把词变成特征，以及这些特征怎样彼此作用，去预测下一个词的特征。</span><cite>— Geoffrey Hinton · 英国皇家研究院，2025 <a class="ts" href="https://www.youtube.com/watch?v=IkdziSLYzHw&amp;t=427s">[00:07:07]</a></cite></blockquote>
 <p>他把词向量比作长满小手的弹性乐高积木，在上下文里不断变形，直到像蛋白质折叠那样彼此扣合。</p>
@@ -76,88 +75,83 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <blockquote><span class="en">Really, most of the time they are regurgitating known knowledge that they have accumulated in their memory. The reason why AI systems at the moment require such big memory capacity is that they store a lot of declarative knowledge.</span><span class="zh">说到底，它们多数时候只是在把记忆里攒下的已知知识吐出来。眼下 AI 系统之所以需要那么大的容量，就是因为存了太多陈述性知识。</span><cite>— Yann LeCun · 南洋理工 IAS 讲座，2026 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=1068s">[00:17:48]</a></cite></blockquote>
 <p>他搬出发展心理学家 Jean Piaget 的话提醒听众，智能不是你知道多少，而是你不知道的时候能怎么办。Bengio 则坦承语言模型的推进速度超出了自己的预判。他在 2025 年 12 月的 The Diary of a CEO 访谈里承认机器提前几十年跨过了语言门槛，随即又借「锯齿状智能」（jagged intelligence）划出边界，模型能通晓两百种语言、考过博士级试卷，长程规划却还像个六岁孩子。</p>
 <blockquote><span class="en">Before ChatGPT, most of my colleagues and myself felt it would take many more decades before we would have machines that actually understand language.</span><span class="zh">在 ChatGPT 出现之前，我和大多数同行都觉得，还要再过几十年，机器才能真正理解语言。</span><cite>— Yoshua Bengio · The Diary of a CEO，2025 <a class="ts" href="https://www.youtube.com/watch?v=zQ1POHiR8m8&amp;t=227s">[00:03:47]</a></cite></blockquote>
-
-<h3>带宽账本里装得下多少物理世界</h3>
+<h3 data-tts="33e0314074d3e575">带宽账本里装得下多少物理世界</h3>
 <p>LeCun 的怀疑并非针对 ChatGPT 的事后表态。早在 2018 年 NYU 演讲里，他便援引 Emmanuel Dupoux 的婴儿发育图谱与 Moravec 悖论，指出婴儿学会说话前几个月就懂物体恒存、支撑与重力，机器只要能达到家猫的智能就算彻底成功 <a class="ts" href="https://www.youtube.com/watch?v=rAQ-0wTavfM&amp;t=2662s">[00:44:22]</a>，并抛出那张著名的蛋糕图——自监督预测是蛋糕胚，强化学习只是樱桃。</p>
 <p>更有意思的是他那本「带宽账本」的悄悄改写。2024 年在 Lex #416 上，他估算公开文本约 2×10 的 13 次方字节（可读 17 万年），而四岁幼儿清醒 1.6 万小时接收的视觉输入按视神经每秒 20 MB 算约 10 的 15 次方字节，相差五十倍。到了 2025 年 Big Technology 播客和 2026 年南洋理工讲座，他把文本更新到 3×10 的 13 次方个 token、约 10 的 14 次方字节（读 40 万年），同时把视神经收紧成 200 万根纤维、每秒共约 2 MB，乘上 1.6 万小时正好也是约 10 的 14 次方字节。</p>
 <p>五十倍鸿沟缩到了同量级，但他的结论没变。语言离散且高度压缩，抽走了冗余的感官结构，而自监督学习偏偏依赖高冗余。</p>
 <blockquote><span class="en">They don't have language and they understand the world much better than any LLM. They can plan really complex actions and sort of imagine the result of a bunch of actions.</span><span class="zh">它们没有语言，却比任何大语言模型都更懂这个世界。它们能规划复杂的动作，还能想象一连串动作的后果。</span><cite>— Yann LeCun · Lex Fridman #416，2024 <a class="ts" href="https://www.youtube.com/watch?v=5t1vTLU7s40&amp;t=2071s">[00:34:31]</a></cite></blockquote>
 <p>Hinton 在 2024 年诺贝尔物理学奖演讲的个人段落里（前半场为 John Hopfield），其实也讲过类似直觉。他复盘堆叠受限玻尔兹曼机（RBM）时说，孩子不用听两千次「这是奶牛」，先从无标签数据里摸出概念，贴标签两次就够 <a class="ts" href="https://www.youtube.com/watch?v=lPIVl5eBPh8&amp;t=4340s">[01:12:20]</a>。不过他认为高维文本特征同样能长出关系结构，不必绕回像素。Bengio 则偏向工程视角，认为机器人滞后主要因为互联网没有等价的物理交互语料，缺口终究会靠部署数据补起来。</p>
-
-<h3>表征与规划的三种架构押注</h3>
+<h3 data-tts="64da32f913831f50">表征与规划的三种架构押注</h3>
 <p>摊开架构图，分叉就更直白。LeCun 在 2022 年立场论文 <a href="https://openreview.net/forum?id=BZ5a1r-kVsf"><em>A Path Towards Autonomous Machine Intelligence</em></a> 里否定了像素级生成视频模型，理由是风吹树叶等细节根本不可预测，高维连续分布又难以建模。他的答案是联合嵌入预测架构（JEPA），先编码观测再在抽象潜空间做预测，如同物理学家用理想气体方程而不去逐个模拟空气分子。为防表征坍缩，2025 年 11 月他与 Randall Balestriero 提出 <a href="https://arxiv.org/abs/2511.08544">LeJEPA 与 SIGReg</a>，用草图化各向同性高斯正则取代了停梯度和师生网络等启发式技巧。推理端则借用 Kahneman 的系统二思路，用模型预测控制（MPC）在连续空间里搜索动作序列，把安全护栏直接写进目标函数。</p>
 <p>Hinton 没打算推翻自回归骨干。在 2025 年皇家研究院讲座里，他把大模型输出前的思维链当作可直接审阅的内部推理，认为问题不在架构能不能理解，而在它理解得越来越深、甚至学会隐瞒。</p>
 <p>Bengio 却同时离开了两人。2025 年巴黎峰会前的安全辩论上，他援引 Paul Christiano 的「引出潜在知识」（ELK）难题，指出下一词预测本质上是在模仿人类，混进了人的动机、偏见与欺骗。读到「天空是蓝色的」时，它真正编码的是另一件事。</p>
 <blockquote><span class="en">It doesn't mean that the sky is blue. It means that somebody wrote that the sky is blue.</span><span class="zh">这并不意味着天空真的是蓝色的，它只意味着有人写下了「天空是蓝色的」。</span><cite>— Yoshua Bengio · 巴黎峰会前辩论，2025 <a class="ts" href="https://www.youtube.com/watch?v=NSlTW_-XLn8&amp;t=2765s">[00:46:05]</a></cite></blockquote>
 <p>基于此，他在 2025 年 2 月发表 <a href="https://arxiv.org/abs/2502.15657">Scientist AI 论文</a>并于 6 月创办 LawZero，设计一种非代理式的「科学家 AI」。它摒弃模仿和讨好用户的 RLHF，转而输出解释观测数据的因果假说分布及显式不确定性，既服务科研，也能套在不可信智能体外做安全拦截。</p>
-
-<h3>从 2018 到 2026，基准测试给了谁弹药</h3>
+<h3 data-tts="727b999e72569024">从 2018 到 2026，基准测试给了谁弹药</h3>
 <p>八年实验没有替谁宣告胜利，反倒同时奖赏并敲打了所有人。</p>
 <p>支持序列模型一侧，<a href="https://arxiv.org/abs/2408.03314">Snell 等人（2024）</a>证实等算力下优化测试时计算（test-time compute）可击败参数量大 14 倍的模型，LeCun 在 2026 年南洋理工问答里也承认，可自动验证的数学和代码确实跑通了自我迭代。内部表征方面，<a href="https://arxiv.org/abs/2210.13382">Othello-GPT（2023）</a>找到了涌现的棋盘状态；<a href="https://arxiv.org/abs/2406.03689">Vafa 等人（2024）</a>测出出租车模型 TaxiGPT 遇绕路即崩盘，但 <a href="https://arxiv.org/abs/2609.21748">Beckmann 等人（2026）</a>拆解残留流后发现，模型其实以叠加态存下了一张忠实地图（留出路口后继恢复率 89.2%），失败主要源于分布外叠加干扰。</p>
 <p>JEPA 阵营也交出了实绩。2025 年 6 月 Meta FAIR 的 <a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> 在百万小时视频预训练后，仅靠不到 62 小时无标签机械臂数据就实现了零样本抓取放置。2026 年 3 月 <a href="https://arxiv.org/abs/2603.14482">V-JEPA 2.1</a> 把真机抓取成功率再推高 20 个百分点；同月 <a href="https://arxiv.org/abs/2603.19312">LeWorldModel</a> 以约 1500 万参数单卡端到端训练，规划提速最高 48 倍；10 月的 <a href="https://arxiv.org/abs/2610.06805">H-JEPA</a> 在 Visual AntMaze 用三层结构把成功率从 18% 拉到 73%。</p>
 <p>真正的冷水来自 Meta FAIR 自己的 <a href="https://arxiv.org/abs/2506.09849">IntPhys 2 基准（2025）</a>。在 1416 段光影复杂、长遮挡且镜头移动的视频里，旧版拿 98.30% 的 V-JEPA 跌到 53.75%，V-JEPA 2 也只剩 57.51%，与 Gemini-2.5 Flash 的 55.63% 相差无几，视频生成模型 Cosmos-4B 甚至跌破 50%，人类多数票则高达 96.44%。Bengio 的 Scientist AI 尚处原型期，暂未进入同等量级的基准擂台。</p>
 <figure>
-<svg viewBox="0 0 720 356" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="IntPhys 1 与 IntPhys 2 准确率对比">
-<rect x="0" y="0" width="720" height="356" rx="10" fill="#181216" stroke="rgba(255,138,101,0.2)"/>
-<text x="24" y="28" fill="#ecdfe6" font-size="13" font-weight="700" font-family="-apple-system,'Noto Sans SC',sans-serif">IntPhys 1 与 IntPhys 2 直观物理准确率（%）</text>
-<text x="24" y="45" fill="#8c7f87" font-size="10.5" font-family="'SF Mono',Menlo,monospace">Bordes et al., arXiv:2506.09849 Table 2 · 虚线为 50% 随机线</text>
-<rect x="440" y="20" width="12" height="9" rx="2" fill="#d96ba8"/>
-<text x="457" y="29" fill="#a3959d" font-size="10.5" font-family="'SF Mono',Menlo,monospace">IntPhys 1</text>
-<rect x="536" y="20" width="12" height="9" rx="2" fill="#ff8a65"/>
-<text x="553" y="29" fill="#a3959d" font-size="10.5" font-family="'SF Mono',Menlo,monospace">IntPhys 2</text>
-<rect x="632" y="20" width="12" height="9" rx="2" fill="#8e828a"/>
-<text x="649" y="29" fill="#a3959d" font-size="10.5" font-family="'SF Mono',Menlo,monospace">人类</text>
-<line x1="170" y1="62" x2="170" y2="322" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
-<line x1="290" y1="62" x2="290" y2="322" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
-<line x1="410" y1="62" x2="410" y2="322" stroke="#ff8a65" stroke-opacity="0.45" stroke-width="1" stroke-dasharray="4 4"/>
-<line x1="530" y1="62" x2="530" y2="322" stroke="rgba(255,255,255,0.05)" stroke-width="1"/>
-<line x1="650" y1="62" x2="650" y2="322" stroke="rgba(255,255,255,0.10)" stroke-width="1"/>
-<text x="170" y="340" text-anchor="middle" fill="#6d6068" font-size="10" font-family="'SF Mono',Menlo,monospace">0%</text>
-<text x="290" y="340" text-anchor="middle" fill="#6d6068" font-size="10" font-family="'SF Mono',Menlo,monospace">25%</text>
-<text x="410" y="340" text-anchor="middle" fill="#ff8a65" font-size="10" font-family="'SF Mono',Menlo,monospace">50% 随机</text>
-<text x="530" y="340" text-anchor="middle" fill="#6d6068" font-size="10" font-family="'SF Mono',Menlo,monospace">75%</text>
-<text x="650" y="340" text-anchor="middle" fill="#6d6068" font-size="10" font-family="'SF Mono',Menlo,monospace">100%</text>
-<text x="160" y="83" text-anchor="end" fill="#ecdfe6" font-size="11" font-weight="600" font-family="'SF Mono',Menlo,monospace">Human (多数票)</text>
-<rect x="170" y="71" width="462.9" height="14" rx="2" fill="#8e828a"/>
-<text x="638" y="82" fill="#ecdfe6" font-size="10" font-family="'SF Mono',Menlo,monospace">96.44%</text>
-<text x="160" y="119" text-anchor="end" fill="#d6cbd1" font-size="11" font-family="'SF Mono',Menlo,monospace">V-JEPA 2-h</text>
-<rect x="170" y="103" width="418.7" height="10" rx="2" fill="#d96ba8"/>
-<text x="594" y="112" fill="#a3959d" font-size="9.5" font-family="'SF Mono',Menlo,monospace">87.22%</text>
-<rect x="170" y="116" width="276.0" height="10" rx="2" fill="#ff8a65"/>
-<text x="451" y="125" fill="#ecdfe6" font-size="9.5" font-family="'SF Mono',Menlo,monospace">57.51%</text>
-<text x="160" y="156" text-anchor="end" fill="#d6cbd1" font-size="11" font-family="'SF Mono',Menlo,monospace">V-JEPA-h + RoPE</text>
-<rect x="170" y="140" width="471.8" height="10" rx="2" fill="#d96ba8"/>
-<text x="647" y="149" fill="#a3959d" font-size="9.5" font-family="'SF Mono',Menlo,monospace">98.30%</text>
-<rect x="170" y="153" width="258.0" height="10" rx="2" fill="#ff8a65"/>
-<text x="433" y="162" fill="#ecdfe6" font-size="9.5" font-family="'SF Mono',Menlo,monospace">53.75%</text>
-<text x="160" y="193" text-anchor="end" fill="#d6cbd1" font-size="11" font-family="'SF Mono',Menlo,monospace">Gemini-2.5 Flash</text>
-<rect x="170" y="177" width="270.7" height="10" rx="2" fill="#d96ba8"/>
-<text x="446" y="186" fill="#a3959d" font-size="9.5" font-family="'SF Mono',Menlo,monospace">56.39%</text>
-<rect x="170" y="190" width="267.0" height="10" rx="2" fill="#ff8a65"/>
-<text x="442" y="199" fill="#ecdfe6" font-size="9.5" font-family="'SF Mono',Menlo,monospace">55.63%</text>
-<text x="160" y="230" text-anchor="end" fill="#d6cbd1" font-size="11" font-family="'SF Mono',Menlo,monospace">VideoMAEv2-g</text>
-<rect x="170" y="214" width="285.1" height="10" rx="2" fill="#d96ba8"/>
-<text x="460" y="223" fill="#a3959d" font-size="9.5" font-family="'SF Mono',Menlo,monospace">59.40%</text>
-<rect x="170" y="227" width="258.0" height="10" rx="2" fill="#ff8a65"/>
-<text x="433" y="236" fill="#ecdfe6" font-size="9.5" font-family="'SF Mono',Menlo,monospace">53.75%</text>
-<text x="160" y="267" text-anchor="end" fill="#d6cbd1" font-size="11" font-family="'SF Mono',Menlo,monospace">GPT-4o (无 I1)</text>
-<rect x="170" y="256" width="258.0" height="10" rx="2" fill="#ff8a65"/>
-<text x="433" y="265" fill="#ecdfe6" font-size="9.5" font-family="'SF Mono',Menlo,monospace">53.75%</text>
-<text x="160" y="304" text-anchor="end" fill="#d6cbd1" font-size="11" font-family="'SF Mono',Menlo,monospace">Cosmos-4B</text>
-<rect x="170" y="288" width="410.0" height="10" rx="2" fill="#d96ba8"/>
-<text x="585" y="297" fill="#a3959d" font-size="9.5" font-family="'SF Mono',Menlo,monospace">85.42%</text>
-<rect x="170" y="301" width="237.2" height="10" rx="2" fill="#ff8a65"/>
-<text x="412" y="310" fill="#ecdfe6" font-size="9.5" font-family="'SF Mono',Menlo,monospace">49.41%</text>
+<svg aria-label="IntPhys 1 与 IntPhys 2 准确率对比" role="img" viewbox="0 0 720 356" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#181216" height="356" rx="10" stroke="rgba(255,138,101,0.2)" width="720" x="0" y="0"></rect>
+<text fill="#ecdfe6" font-family="-apple-system,'Noto Sans SC',sans-serif" font-size="13" font-weight="700" x="24" y="28">IntPhys 1 与 IntPhys 2 直观物理准确率（%）</text>
+<text fill="#8c7f87" font-family="'SF Mono',Menlo,monospace" font-size="10.5" x="24" y="45">Bordes et al., arXiv:2506.09849 Table 2 · 虚线为 50% 随机线</text>
+<rect fill="#d96ba8" height="9" rx="2" width="12" x="440" y="20"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="10.5" x="457" y="29">IntPhys 1</text>
+<rect fill="#ff8a65" height="9" rx="2" width="12" x="536" y="20"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="10.5" x="553" y="29">IntPhys 2</text>
+<rect fill="#8e828a" height="9" rx="2" width="12" x="632" y="20"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="10.5" x="649" y="29">人类</text>
+<line stroke="rgba(255,255,255,0.12)" stroke-width="1" x1="170" x2="170" y1="62" y2="322"></line>
+<line stroke="rgba(255,255,255,0.05)" stroke-width="1" x1="290" x2="290" y1="62" y2="322"></line>
+<line stroke="#ff8a65" stroke-dasharray="4 4" stroke-opacity="0.45" stroke-width="1" x1="410" x2="410" y1="62" y2="322"></line>
+<line stroke="rgba(255,255,255,0.05)" stroke-width="1" x1="530" x2="530" y1="62" y2="322"></line>
+<line stroke="rgba(255,255,255,0.10)" stroke-width="1" x1="650" x2="650" y1="62" y2="322"></line>
+<text fill="#6d6068" font-family="'SF Mono',Menlo,monospace" font-size="10" text-anchor="middle" x="170" y="340">0%</text>
+<text fill="#6d6068" font-family="'SF Mono',Menlo,monospace" font-size="10" text-anchor="middle" x="290" y="340">25%</text>
+<text fill="#ff8a65" font-family="'SF Mono',Menlo,monospace" font-size="10" text-anchor="middle" x="410" y="340">50% 随机</text>
+<text fill="#6d6068" font-family="'SF Mono',Menlo,monospace" font-size="10" text-anchor="middle" x="530" y="340">75%</text>
+<text fill="#6d6068" font-family="'SF Mono',Menlo,monospace" font-size="10" text-anchor="middle" x="650" y="340">100%</text>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="11" font-weight="600" text-anchor="end" x="160" y="83">Human (多数票)</text>
+<rect fill="#8e828a" height="14" rx="2" width="462.9" x="170" y="71"></rect>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="10" x="638" y="82">96.44%</text>
+<text fill="#d6cbd1" font-family="'SF Mono',Menlo,monospace" font-size="11" text-anchor="end" x="160" y="119">V-JEPA 2-h</text>
+<rect fill="#d96ba8" height="10" rx="2" width="418.7" x="170" y="103"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="594" y="112">87.22%</text>
+<rect fill="#ff8a65" height="10" rx="2" width="276.0" x="170" y="116"></rect>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="451" y="125">57.51%</text>
+<text fill="#d6cbd1" font-family="'SF Mono',Menlo,monospace" font-size="11" text-anchor="end" x="160" y="156">V-JEPA-h + RoPE</text>
+<rect fill="#d96ba8" height="10" rx="2" width="471.8" x="170" y="140"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="647" y="149">98.30%</text>
+<rect fill="#ff8a65" height="10" rx="2" width="258.0" x="170" y="153"></rect>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="433" y="162">53.75%</text>
+<text fill="#d6cbd1" font-family="'SF Mono',Menlo,monospace" font-size="11" text-anchor="end" x="160" y="193">Gemini-2.5 Flash</text>
+<rect fill="#d96ba8" height="10" rx="2" width="270.7" x="170" y="177"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="446" y="186">56.39%</text>
+<rect fill="#ff8a65" height="10" rx="2" width="267.0" x="170" y="190"></rect>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="442" y="199">55.63%</text>
+<text fill="#d6cbd1" font-family="'SF Mono',Menlo,monospace" font-size="11" text-anchor="end" x="160" y="230">VideoMAEv2-g</text>
+<rect fill="#d96ba8" height="10" rx="2" width="285.1" x="170" y="214"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="460" y="223">59.40%</text>
+<rect fill="#ff8a65" height="10" rx="2" width="258.0" x="170" y="227"></rect>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="433" y="236">53.75%</text>
+<text fill="#d6cbd1" font-family="'SF Mono',Menlo,monospace" font-size="11" text-anchor="end" x="160" y="267">GPT-4o (无 I1)</text>
+<rect fill="#ff8a65" height="10" rx="2" width="258.0" x="170" y="256"></rect>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="433" y="265">53.75%</text>
+<text fill="#d6cbd1" font-family="'SF Mono',Menlo,monospace" font-size="11" text-anchor="end" x="160" y="304">Cosmos-4B</text>
+<rect fill="#d96ba8" height="10" rx="2" width="410.0" x="170" y="288"></rect>
+<text fill="#a3959d" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="585" y="297">85.42%</text>
+<rect fill="#ff8a65" height="10" rx="2" width="237.2" x="170" y="301"></rect>
+<text fill="#ecdfe6" font-family="'SF Mono',Menlo,monospace" font-size="9.5" x="412" y="310">49.41%</text>
 </svg>
 <figcaption>图 1：在复杂光影与长遮挡（IntPhys 2）下，多模态与潜空间模型集体贴近 50% 线</figcaption>
 </figure>
-
-<h2>分歧从哪一步叉开</h2>
+<h2 data-tts="642da903fa1369e5">分歧从哪一步叉开</h2>
 <p>三人明明共享同一套分布式表征底座，都是靠梯度下降熬过寒冬的战友，真正的分叉其实来自两个逐层叠加的前提。</p>
 <p>第一道是<strong>理解的定义</strong>。Hinton 坚持关系功能主义，只要高维连续向量之间的交互足以消歧、迁移关系甚至筹划欺骗，这种内部计算本身就是理解，不必另外配一具身体。LeCun 坚持具身控制论，只把能够预测动作后果、并支持零样本规划的状态转移模型算作理解。所以 Hinton 最爱拿蛋白质折叠打比方，LeCun 最爱谈家猫跳上窄沿和理想气体压强方程。</p>
 <p>第二道更隐蔽，关乎<strong>损失函数究竟在对齐哪个世界</strong>。下一个 token 似然最大化对齐的是人类符号序列。LeCun 干脆撇开语言，在非生成式潜空间里直接对齐物理动态，把语言降格成顶层接口；Bengio 则保留自然语言作为表达复杂假说的载体，却把训练目标从模仿与讨好人类换成因果解释，并彻底剥离目标导向的代理性。三套目标函数指向的是三种不同的分布外泛化，单靠再刷几个问答榜，争论很难自己收场。</p>
-
-<h2>边界</h2>
+<h2 data-tts="fcacfc08af65023a">边界</h2>
 <div class="claim">
 <p class="said">「我们手里最好的理解模型就是这些大语言模型，这本身就是理解。」——Hinton，2025 <a class="ts" href="https://www.youtube.com/watch?v=IkdziSLYzHw&amp;t=989s">[00:16:29]</a></p>
 <p class="verdict">这是观点，不是事实</p>
@@ -168,16 +162,14 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <p class="verdict">证据不足</p>
 <p>LeCun 自己的带宽估算已从五十倍差收紧到同量级（均约 10 的 14 次方字节），体量论据不足以判死文本路线。V-JEPA 2 与 H-JEPA 在低样本控制和分层规划上优势明显，但在 IntPhys 2 上 V-JEPA 2（57.51%）仅领先 Gemini-2.5 Flash（55.63%）不足两点，双方都还没跨过人类基线。</p>
 </div>
-
-<h2>越界 · 跨学科的联想</h2>
+<h2 data-tts="7c5a410797bf6f11">越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
 <li><b>分布式系统 · 状态机复制</b>：Paxos 或 Raft 靠日志复制死守状态机不变式。Othello-GPT 与 TaxiGPT 却像没有共识协议、在叠加态里近似维护状态的副本，平时读得极准，一旦撞上分布外绕路，噪声就让状态悄悄分叉，像最终一致性缓存吐出看似合理的陈旧视图。不同在于神经网络的账本和查询路径揉在同一组权重里，坏掉时无从回滚。</li>
 <li><b>统计物理 · 重整化群</b>：分层 JEPA 逐层丢掉高频不可预测细节，酷似 Kenneth Wilson 积分掉紫外涨落以保留宏观有效理论。差别在于物理学家手握对称性先验，而 JEPA 要在不知未来任务时提前决定舍弃谁。</li>
 <li><b>信息论 · 率失真理论</b>：自回归交叉熵逼近词表上的无损压缩，JEPA 则在潜空间选定某种有损失真度量。只是率失真理论依赖已知的接收端需求，通用预训练阶段却无人能担保被扔掉的细节不会在明天成为关键。</li>
 <li><b>神经科学 · 预测加工</b>：V-JEPA 用违背预期的误差识别不可能物理场景，酷似 Karl Friston 的自由能原理。但生物预测加工绑着稳态存活，LeCun 把表征学习与奖励解耦，Bengio 的 Scientist AI 更直接拿掉了行动欲。</li>
 </ul></div>
-
-<h2>十条要点</h2>
+<h2 data-tts="7fc9a8f70b17bf15">十条要点</h2>
 <ol class="takeaways">
 <li>Hinton 把大语言模型视为 1985 年家谱网络与 Bengio 2003 年神经语言模型的后代。</li>
 <li>Hinton 认为词向量像长满小手的乐高积木，靠高维交互拼合结构本身就是理解。</li>
@@ -190,8 +182,7 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <li>在复杂物理测试 IntPhys 2 中，V-JEPA 2 与 Gemini-2.5 Flash 都徘徊在五成多，远逊九成六的人类表现。</li>
 <li>三人真正的分叉不在语言够不够用，而在理解的定义以及损失函数在对齐哪个世界。</li>
 </ol>
-
-<h2>出处</h2>
+<h2 data-tts="23358b8a48e25dea">出处</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=IkdziSLYzHw">Royal Institution（2025）</a> · <a href="https://www.youtube.com/watch?v=lPIVl5eBPh8">诺贝尔物理学奖演讲（2024）</a></span><span class="d">Hinton 讲分布式特征理解观与无监督概念先行的核心场次。</span></li>
 <li><span class="t"><a href="https://www.youtube.com/watch?v=5t1vTLU7s40">Lex Fridman #416（2024）</a> · <a href="https://www.youtube.com/watch?v=LYZCbAyssgw">NTU IAS（2026）</a> · <a href="https://www.youtube.com/watch?v=rAQ-0wTavfM">NYU（2018）</a></span><span class="d">LeCun 从大模型前基线到分层世界模型的立场与带宽账本。</span></li>
