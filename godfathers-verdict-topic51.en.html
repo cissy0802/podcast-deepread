@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Godfathers of AI Series · No. 6 — Ten years of bets: what each godfather got right and wrong</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="godfathers-verdict-topic51.html">中文 →</a></div>
+<header>
+<div class="kicker">Godfathers of AI Series · No. 6</div>
+<h1>Ten years of bets: what each godfather got right and wrong</h1>
+<p class="sub">Auditing dated public predictions by Hinton, LeCun, and Bengio from 2016 through December 2026</p>
+</header>
+<div class="meta-card"><b>Topic</b> Ten-year prediction ledger (2016–2026) · <b>Sources</b> 12 talk and interview transcripts (2018–2026), primary papers, and workforce statistics from 2016–2026 · <b>Core sessions</b> Hinton (CDL 2016, 60 Minutes 2023, Nobel 2024, DOAC 2025, Jon Stewart 2025) · LeCun (Obstacles 2018, Lex #416 2024, Big Technology 2025, NTU IAS 2026) · Bengio (TED 2025, Paris 2025, DOAC 2025)</div>
+
+<h2>The Three Positions</h2>
+<p>Earlier entries covered <a href="godfathers-who-topic46.en.html">their shared lineage</a>, <a href="godfathers-llm-debate-topic47.en.html">LLMs versus world models</a>, <a href="godfathers-digital-vs-bio-topic48.en.html">digital versus biological intelligence</a>, <a href="godfathers-extinction-topic49.en.html">extinction risk and power-seeking</a>, <a href="godfathers-open-vs-safe-topic50.en.html">open source, regulation, and Scientist AI</a>, and <a href="godfather-ai-they-keep-silencing-me-pod41.en.html">Hinton’s 2025 DOAC interview</a>. This series finale does one disciplined job: settle the books. Applying Brier-style accounting to every explicit dated bet made between 2016 and December 2026, claims whose windows closed with hard empirical evidence get scored directly, while open future windows remain ungraded.</p>
+
+<figure>
+<svg aria-label="Comparison timeline of predictions by Hinton, LeCun, and Bengio, 2016 to 2034+" font-family='-apple-system,"SF Pro Display",sans-serif' role="img" viewBox="0 0 720 662" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="720" height="662" rx="10" fill="#181216" stroke="#32252d" stroke-width="1"/>
+<rect x="8" y="42" width="704" height="172" rx="6" fill="rgba(255,255,255,0.018)"/>
+<rect x="8" y="222" width="704" height="202" rx="6" fill="rgba(255,255,255,0.012)"/>
+<rect x="8" y="432" width="704" height="162" rx="6" fill="rgba(255,255,255,0.018)"/>
+<line x1="115.0" y1="36" x2="115.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="115.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2016</text>
+<line x1="179.0" y1="36" x2="179.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="179.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2018</text>
+<line x1="243.0" y1="36" x2="243.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="243.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2020</text>
+<line x1="307.0" y1="36" x2="307.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="307.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2022</text>
+<line x1="371.0" y1="36" x2="371.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="371.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2024</text>
+<line x1="435.0" y1="36" x2="435.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="435.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2026</text>
+<line x1="499.0" y1="36" x2="499.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="499.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2028</text>
+<line x1="563.0" y1="36" x2="563.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="563.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2030</text>
+<line x1="627.0" y1="36" x2="627.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="627.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2032</text>
+<line x1="691.0" y1="36" x2="691.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="691.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2034</text>
+<text x="18" y="70" fill="#ecdfe6" font-size="13" font-weight="700">Hinton</text>
+<text x="18" y="86" fill="#7c6f77" font-size="9.5">Jobs &amp; timelines</text>
+<text x="18" y="250" fill="#ecdfe6" font-size="13" font-weight="700">LeCun</text>
+<text x="18" y="266" fill="#7c6f77" font-size="9.5">Paradigms &amp; world</text>
+<text x="18" y="460" fill="#ecdfe6" font-size="13" font-weight="700">Bengio</text>
+<text x="18" y="476" fill="#7c6f77" font-size="9.5">Language &amp; safety</text>
+<line x1="464.4" y1="26" x2="464.4" y2="596" stroke="#d96ba8" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="464.4" y="19" fill="#d96ba8" font-size="11" font-weight="600" text-anchor="middle">Dec 2026</text>
+<line x1="141.2" y1="68" x2="301.2" y2="68" stroke="#ff8a65" stroke-width="2" stroke-opacity="0.85"/>
+<circle cx="141.2" cy="68" r="3.2" fill="#8c7f87"/>
+<circle cx="301.2" cy="68" r="4.8" fill="#ff8a65"/>
+<text x="310.2" y="71.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Radiologists (5y)</text>
+<line x1="169.7" y1="102" x2="464.4" y2="102" stroke="#ff8a65" stroke-width="2" stroke-opacity="0.85"/>
+<circle cx="169.7" cy="102" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="102" r="4.8" fill="#ff8a65"/>
+<text x="317.0" y="93.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Drop backprop / Capsules</text>
+<line x1="363.6" y1="136" x2="523.6" y2="136" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.85"/>
+<circle cx="363.6" cy="136" r="3.2" fill="#8c7f87"/>
+<circle cx="523.6" cy="136" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="532.6" y="139.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Reason &gt; humans (5y)</text>
+<line x1="417.7" y1="170" x2="695" y2="170" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="417.7" cy="170" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,166.0 703.0,170.0 695.0,174.0" fill="#b9a2f0"/>
+<text x="474.4" y="161.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Superintelligence (10–20y → 2045)</text>
+<line x1="402.7" y1="202" x2="695" y2="202" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="402.7" cy="202" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,198.0 703.0,202.0 695.0,206.0" fill="#b9a2f0"/>
+<text x="474.4" y="193.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">10–20% extinction (→ 2054)</text>
+<line x1="184.8" y1="248" x2="464.4" y2="248" stroke="#7fd1b9" stroke-width="2" stroke-opacity="0.88"/>
+<circle cx="184.8" cy="248" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="248" r="4.8" fill="#7fd1b9"/>
+<text x="324.6" y="239.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">SSL becomes dominant</text>
+<line x1="184.8" y1="280" x2="464.4" y2="280" stroke="#7fd1b9" stroke-width="2" stroke-opacity="0.88"/>
+<circle cx="184.8" cy="280" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="280" r="4.8" fill="#7fd1b9"/>
+<text x="324.6" y="271.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Skeptical capsules scale</text>
+<line x1="184.8" y1="312" x2="464.4" y2="312" stroke="#ff8a65" stroke-width="2" stroke-opacity="0.85"/>
+<circle cx="184.8" cy="312" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="312" r="4.8" fill="#ff8a65"/>
+<text x="324.6" y="303.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">House cat / pixel video pred.</text>
+<line x1="409.7" y1="344" x2="473.7" y2="344" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<circle cx="409.7" cy="344" r="3.2" fill="#8c7f87"/>
+<circle cx="473.7" cy="344" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="482.7" y="347.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">No human-level LLM (2027)</text>
+<line x1="409.7" y1="376" x2="505.7" y2="376" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<rect x="505.7" y="371.5" width="64.0" height="9" rx="3" fill="#b9a2f0" fill-opacity="0.28" stroke="#b9a2f0" stroke-width="1.4"/>
+<circle cx="409.7" cy="376" r="3.2" fill="#8c7f87"/>
+<text x="578.7" y="379.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">World models (3–5y)</text>
+<line x1="376.8" y1="408" x2="695" y2="408" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="376.8" cy="408" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,404.0 703.0,408.0 695.0,412.0" fill="#b9a2f0"/>
+<text x="474.4" y="399.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Full AMI (≥10y → 2034+)</text>
+<line x1="123" y1="454" x2="335.8" y2="454" stroke="#7fd1b9" stroke-width="2" stroke-opacity="0.88"/>
+<polygon points="123.0,450.0 115.0,454.0 123.0,458.0" fill="#7fd1b9"/>
+<circle cx="335.8" cy="454" r="4.8" fill="#7fd1b9"/>
+<text x="229.4" y="445.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Neural LM (2003 bet)</text>
+<line x1="123" y1="486" x2="335.8" y2="486" stroke="#ff8a65" stroke-width="2" stroke-dasharray="4 3" stroke-opacity="0.88"/>
+<polygon points="123.0,482.0 115.0,486.0 123.0,490.0" fill="#ff8a65"/>
+<circle cx="335.8" cy="486" r="4.8" fill="#ff8a65"/>
+<text x="229.4" y="477.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Language “decades away”</text>
+<line x1="415.2" y1="518" x2="575.2" y2="518" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<circle cx="415.2" cy="518" r="3.2" fill="#8c7f87"/>
+<circle cx="575.2" cy="518" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="584.2" y="521.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">~5y curve (TED 2025)</text>
+<line x1="433.7" y1="550" x2="593.7" y2="550" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<circle cx="433.7" cy="550" r="3.2" fill="#8c7f87"/>
+<circle cx="593.7" cy="550" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="602.7" y="553.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Many jobs (~5y)</text>
+<line x1="407.5" y1="580" x2="695" y2="580" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="407.5" cy="580" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,576.0 703.0,580.0 695.0,584.0" fill="#b9a2f0"/>
+<text x="474.4" y="571.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Scientist AI roadmap</text>
+<line x1="18" y1="624" x2="702" y2="624" stroke="#2c2128" stroke-width="1"/>
+<circle cx="38" cy="642" r="3.3" fill="#8c7f87"/>
+<text x="48" y="645.5" fill="#a3959d" font-size="10.2">Prediction date</text>
+<circle cx="146" cy="642" r="4.4" fill="#ff8a65"/>
+<text x="156" y="645.5" fill="#a3959d" font-size="10.2">Missed / revised / early</text>
+<circle cx="338" cy="642" r="4.4" fill="#7fd1b9"/>
+<text x="348" y="645.5" fill="#a3959d" font-size="10.2">Fulfilled</text>
+<circle cx="438" cy="642" r="4.4" fill="#181216" stroke="#b9a2f0" stroke-width="1.7"/>
+<text x="448" y="645.5" fill="#a3959d" font-size="10.2">Still open</text>
+<line x1="554" y1="642" x2="572" y2="642" stroke="#b9a2f0" stroke-width="1.6" stroke-dasharray="4 2"/><polygon points="572.0,638.0 580.0,642.0 572.0,646.0" fill="#b9a2f0"/>
+<text x="585" y="645.5" fill="#a3959d" font-size="10.2">Beyond 2034</text>
+</svg>
+<figcaption>Representative dated predictions, 2016–2034+. Gray dots mark when each claim was made; solid coral marks missed, abandoned, or surprised-early bets; mint marks fulfilled bets; hollow purple circles and dashed arrows remain open as of December 2026.</figcaption>
+</figure>
+
+<h3>Near-term bets: radiologists, house cats, and “decades away”</h3>
+<p>Hinton’s most famous miss happened in October 2016 at the Rotman School in Toronto, when he likened radiologists to a coyote already past the cliff’s edge without looking down.</p>
+<blockquote><span class="en">People should stop training radiologists now. It's just completely obvious that within five years deep learning is going to do better than radiologists.</span><cite>— Geoffrey Hinton · CDL, 2016 (<a href="https://www.youtube.com/watch?v=2HMPRXstSvQ">YouTube</a>)</cite></blockquote>
+<p>He hedged briefly with “it might be 10 years,” yet a full decade later clinical staffing and training run flatly opposite to a freeze. The ACR’s <a href="https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/radiologist-shortage-work-force-update">February 2026 workforce update</a> reports U.S. radiologist headcount grew 17.3% from 2014 to 2023 even as practices consolidated by 14.7%; annual attrition more than doubled from 1.1% to 2.5%, and HRSA still projects only 90% demand adequacy by 2038. NRMP Match Day 2026 offered 1,241 diagnostic radiology slots (up nearly 10% from 1,132 in 2022, 97.6% filled) and 238 interventional slots (up from 168); PGY-2 applicants dipped from a 2023 peak of 2,014 to 1,741, yet demand still outstrips supply. AI flooded tooling rather than replacing clinicians. The <a href="https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices">FDA’s list</a> through September 30, 2026 logs 1,709 authorized AI medical devices—1,295 (~76%) in radiology and <a href="https://socket.health/data/fda-ai-medical-devices/">96% cleared via 510(k)</a> assistive paths. Germany’s 463,094-woman <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/">PRAIM study</a> found AI-supported double reading lifted breast cancer detection from 5.7 to 6.7 per 1,000 (+17.6%) and trimmed recalls from 38.3 to 37.4—yet every exam kept human oversight, and DCIS climbed from 0.8 to 1.4 versus 4.8 to 5.2 for invasive cancers, leaving overdiagnosis questions open. In May 2025, Hinton acknowledged to <em>The New York Times</em> (reported via AuntMinnie) that he spoke too broadly and was wrong on timing, reframing the future as a “combination of A.I. and a radiologist.”</p>
+<p>LeCun’s March 2018 <em>Obstacles to AI</em> lecture offers a remarkably clean baseline. Using his “cake” metaphor, he argued reinforcement learning receives too little feedback to drive general learning—making it merely the cherry—while predictive self-supervision forms the cake itself.</p>
+<blockquote><span class="en">Clearly the next revolution in AI will be unsupervised.</span><cite>— Yann LeCun · Obstacles to AI, 2018 <a class="ts" href="https://www.youtube.com/watch?v=rAQ-0wTavfM&amp;t=2920s">[00:48:40]</a></cite></blockquote>
+<p>He called the core paradigm accurately: LLM pretraining, masked autoencoders, and DINO are all large-scale self-supervised predictive learning, and during the same 2018 Q&amp;A he rightly warned that Hinton’s capsule networks worked on MNIST digits without proving scalability on datasets like ImageNet. Yet his own 2018 house-cat benchmark <a class="ts" href="https://www.youtube.com/watch?v=rAQ-0wTavfM&amp;t=2662s">[00:44:22]</a> and adversarial pixel-level video prediction still lag far behind by late 2026.</p>
+<p>Bengio erred on the opposite side of the clock. His 2003 <em>JMLR</em> <a href="https://www.jmlr.org/papers/v3/bengio03a.html">neural probabilistic language model</a> wagered fourteen years before Transformers that distributed word embeddings and neural next-word prediction would beat the curse of dimensionality. Yet as scaling closed in on fluency, he drastically underestimated the arrival window.</p>
+<blockquote><span class="en">Before ChatGPT, most of my colleagues and myself felt it would take many more decades before we would have machines that actually understand language.</span><cite>— Yoshua Bengio · DOAC, 2025 <a class="ts" href="https://www.youtube.com/watch?v=zQ1POHiR8m8&amp;t=227s">[00:03:47]</a></cite></blockquote>
+<p>In the same breath he noted Turing had assumed language fluency meant instant parity, whereas modern models still trail in long-horizon planning. Between 2016 and 2022, Hinton overestimated narrow perception’s power to erase a profession, while Bengio underestimated how rapidly scaling laws would unlock language.</p>
+
+<h3>Architecture bets: who revised 2017</h3>
+<p>In September 2017, Hinton told Axios he was “deeply suspicious of back propagation” because the brain clearly does not use it, urging researchers to “throw it all away and start over” (quoted verbatim in <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7330174/">Grossberg 2020</a>), then published <a href="https://arxiv.org/abs/1710.09829">capsule networks</a> one month later. Nine years on, backprop paired with Transformers conquered frontier AI. In his December 2024 Nobel lecture, Hinton kept his biological objection—optimistic that understanding brain learning will uncover sleep-based unlearning instead of backward passes—yet stopped urging engineers to discard backprop, cleanly splitting neural plausibility from industrial compute.</p>
+<p>LeCun delivered an equally candid twenty-year self-audit at NTU Singapore in November 2026.</p>
+<blockquote><span class="en">I've been working on trying to get systems to learn to predict videos for the better part of the last 20 years and largely failing for the first 15 of those 20 years because I was using a generative model.</span><cite>— Yann LeCun · NTU IAS, 2026 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=2297s">[00:38:17]</a></cite></blockquote>
+<p>Pivoting to latent joint-embedding prediction yielded concrete progress in <a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a>, pre-trained on 1M+ hours of video plus under 62 hours of unlabeled Droid footage: 77.3% top-1 on Something-Something v2 and zero-shot Franka pick-and-place across two labs. Still, Meta’s accompanying <a href="https://arxiv.org/abs/2506.09849">IntPhys 2</a> benchmark testing object permanence, immutability, spatio-temporal continuity, and solidity found frontier models near chance (50%), backing LeCun’s sharpest claim on LLMs.</p>
+<blockquote><span class="en">We are not going to get to human-level AI by just scaling up LLMs. This is just not going to happen.</span><cite>— Yann LeCun · Big Technology, 2025 <a class="ts" href="https://www.youtube.com/watch?v=qvNCVYkHKfg&amp;t=1068s">[00:17:48]</a></cite></blockquote>
+<p>Yet LeCun visibly updated his boundaries too. On <em>Big Technology</em> in 2025 he noted ChatGPT had finally solved the “let go of a piece of paper” physics riddle that stumped it two years earlier, and by November 2026 he credited LLMs with genuine recursive self-improvement in math and coding because outputs can be checked automatically <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=7239s">[02:00:39]</a>. In the same Q&amp;A, he invoked the Jevons paradox to argue cheaper coding agents expand engineer demand—ironically naming the economic force that upended Hinton’s radiologist call. His AMI Labs wager on scalable world models remains open for 2028–2030.</p>
+
+<h3>Capability curves: timelines from 2023 to 2026</h3>
+<p>Original air dates matter when scoring post-2023 clocks: the May 2025 <em>60 Minutes</em> upload preserves Hinton’s segment first aired on <a href="https://www.cbsnews.com/news/artificial-intelligence-risks-dangers-geoffrey-hinton-60-minutes/">October 8, 2023</a>. There he recalled neural nets took “like 50 years before it worked well,” then set a five-year reasoning mark.</p>
+<blockquote><span class="en">I think in 5 years time it may well be able to reason better than us.</span><cite>— Geoffrey Hinton · 60 Minutes (2023 broadcast) <a class="ts" href="https://www.youtube.com/watch?v=z8VPf7qmp4I&amp;t=580s">[00:09:40]</a></cite></blockquote>
+<p>That places the reasoning deadline at October 2028. On DOAC in June 2025, he pushed broad superintelligence further out.</p>
+<blockquote><span class="en">My guess is between 10 and 20 years we'll have superintelligence.</span><cite>— Geoffrey Hinton · DOAC, 2025 <a class="ts" href="https://www.youtube.com/watch?v=giT0ytynSqg&amp;t=2897s">[00:48:17]</a></cite></blockquote>
+<p>That spans 2035–2045. His widely quoted “10% to 20%” extinction odds over thirty years (BBC December 2024; DOAC <a class="ts" href="https://www.youtube.com/watch?v=giT0ytynSqg&amp;t=496s">[00:08:16]</a>) stretch to 2054 and are explicitly framed as gut intuition. On Jon Stewart in October 2025, he forecast displacement of “mundane intellectual labor,” visible in junior coding and drafting today though unsettled across aggregate employment.</p>
+<p>Bengio anchors shorter horizons to empirical data. At TED in May 2025, he cited METR’s <a href="https://arxiv.org/abs/2503.14499">March 2025 paper</a> reporting seven-month doubling in 50%-success software task length.</p>
+<blockquote><span class="en">If you look at the curve that I showed, it would take about 5 years to reach human level.</span><cite>— Yoshua Bengio · TED, 2025 <a class="ts" href="https://www.youtube.com/watch?v=qe9QSCF-d88&amp;t=802s">[00:13:22]</a></cite></blockquote>
+<p>A month later in Paris he cautioned day-long tasks were “not there yet,” while noting models were approaching dangerous thresholds in persuasion, hacking, and bioweapons. Also skip the sensational DOAC December 2025 title (“We Have 2 Years”): inside the transcript Bengio never sets a two-year AGI deadline, speaking instead of “a few years or a decade or two” while the host quotes his FT Live five-year jobs view—still roughly 2030. Then METR’s <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">November 20, 2026 update</a> delivered a double verdict: combined TH1.1+TH2 doubling sped up to 3.61 months (110 days), hitting 27 hours on verifiable TH2 tasks. On Al Zimmermann optimization contests, frontier models reached the 96th–98th percentile—yet roughly four top humans still beat them in the median contest, and the best agent run on Budget NanoGPT scored a 15.7% speedup versus 41% by a human coding with AI assistance. Crucially, METR found doubling RL-environment Lifecycle Cost roughly halved effective horizon, models trailed human experts on slow-feedback judgment, and model judges overestimated stronger peers’ outputs.</p>
+<p>LeCun maintains the longest horizon: “at least a decade and probably much more” on <em>Lex #416</em> (March 2024) <a class="ts" href="https://www.youtube.com/watch?v=5t1vTLU7s40&amp;t=7485s">[02:04:45]</a>. In March 2025 he dismissed “a country of geniuses in a data center,” betting no human-level LLM would appear within two years (due March 2027—holding as of December 2026) and scalable world models would take three to five years. Bengio’s February 2025 <a href="https://arxiv.org/abs/2502.15657">Scientist AI</a> proposal likewise remains an early open bet.</p>
+
+<h3>Open tails: how to book unfinished bets</h3>
+<p>Across all three swimlanes, forecasting misses shared one structural flaw: projecting a subsystem’s slope onto the arrival date of the whole system. The durable hits were mechanistic and narrow—2003 neural language modeling, 2018 self-supervised learning, and capsule scaling limits. Windows beyond early 2027 (2028 reasoning parity, 2030 jobs impact, 2034+ full AMI, 2054 extinction odds) cannot be graded wrong in December 2026. Rather than arguing over vague labels like “AGI,” engineers can decompose them into observable checkpoints: residency slot counts, autonomous versus 510(k) assistive FDA clearances, IntPhys 2 physics scores, and high-lifecycle-cost METR horizons updated as evidence arrives.</p>
+
+<h2>Where the Road Forks</h2>
+<p>Reading the same arXiv feed, why do these clocks span orders of magnitude? Because the fork happens at step one: they are reading different thermometers. Hinton and Bengio measure high-leverage capability thresholds and catastrophic tail risk. Once neural networks cross reasoning, coding, and cyber bars—and copy identical weights instantaneously across servers—waiting a decade for clean Brier calibration feels reckless; even 10% to 20% subjective odds motivate urgent governance and non-agentic Scientist AI architectures. LeCun measures physical sample efficiency and out-of-distribution generalization. From his seat, any model stuck near random chance on IntPhys 2 remains a narrow savant regardless of math or coding scores. METR’s November 2026 report printed both readings on the same page: 3.6-month doubling on verifiable optimization right beside persistent deficits in slow-feedback judgment. Recognizing that dual thermometer turns a noisy feud into an actionable engineering map.</p>
+
+<h2>Boundaries</h2>
+<div class="claim">
+<p class="said">“People should stop training radiologists now. It’s just completely obvious that within five years deep learning is going to do better than radiologists.” — Hinton, CDL, 2016</p>
+<p class="verdict">Contradicted by evidence</p>
+<p>U.S. radiologists grew 17.3% (2014–2023), HRSA projects 90% adequacy in 2038, and NRMP 2026 diagnostic slots hit 1,241 (97.6% filled). Of 1,295 FDA radiology AI devices, 96% are 510(k) assistive tools; PRAIM kept human double reading. Hinton himself revised to AI plus radiologist in May 2025.</p>
+</div>
+<div class="claim">
+<p class="said">“If you look at the curve that I showed, it would take about 5 years to reach human level.” — Bengio, TED, 2025</p>
+<p class="verdict">Supported, but stated too broadly</p>
+<p>Exponential progress is real—METR’s November 2026 update shortened TH1.1+TH2 doubling to 3.61 months (up to 27 hours verifiable). Extrapolating straight to “human level” omits METR’s own caveats: doubling Lifecycle Cost roughly halves effective horizon, open judgment lags experts, and composite MCI scores show no strong frontier acceleration.</p>
+</div>
+
+<h2>Crossing Over · Interdisciplinary Links</h2>
+<div class="crossx"><ul>
+<li><b>Forecasting · Tetlock &amp; Brier scores</b>: Philip Tetlock’s Good Judgment Project scores forecasters only when deadlines and resolution criteria are written down beforehand. “Stop training radiologists” checks cleanly against NRMP match tables; “superintelligence” and “human-level reasoning” ship without a shared referee, leaving half the ledger unscoreable by design.</li>
+<li><b>Economic history · Paul David’s electrification lag</b>: In his classic 1990 study, Paul David documented a ~40-year lag converting factories from steam shafts to electric motors because layouts, workflows, and organizations had to be rebuilt. Radiology’s 1,295 FDA-cleared tools stalled short of job replacement inside PACS integration, legal liability, and billing.</li>
+<li><b>Risk theory · Taleb’s ruin barrier</b>: When a single tail failure is irreversible, waiting for long-run frequency calibration stops working. That asymmetry explains why Hinton and Bengio act on 10% to 20% gut odds rather than waiting for 2035 data to score their accuracy.</li>
+<li><b>Measurement · Goodhart’s law</b>: Once a metric becomes an optimization target, it stops measuring the underlying trait cleanly. METR warned in November 2026 that cheap containerized RL environments overlap with external evaluations, risking overstated estimates of real-world engineering generalization.</li>
+</ul></div>
+
+<h2>Ten Takeaways</h2>
+<ol class="takeaways">
+<li>Hinton advised stopping radiologist training in 2016, predicting deep learning would surpass them within five years.</li>
+<li>Ten years later U.S. radiologists grew 17.3%, with 1,241 diagnostic slots offered in 2026 at a 97.6% fill rate.</li>
+<li>The FDA listed 1,709 authorized AI medical devices through September 2026, roughly 76% in radiology and mostly assistive.</li>
+<li>Germany’s PRAIM study lifted cancer detection via AI-supported double reading while keeping radiologists in charge.</li>
+<li>Hinton urged dropping backprop for capsules in 2017, yet backprop with Transformers dominated the next nine years.</li>
+<li>LeCun nailed self-supervised learning and capsule limits in 2018 while revising fifteen years of pixel video prediction.</li>
+<li>LeCun placed full AMI beyond 2034 and credited LLMs for succeeding in verifiable math and coding.</li>
+<li>Bengio backed neural language models in 2003 yet expected language fluency to stay decades away pre-ChatGPT.</li>
+<li>METR’s November 2026 update hit 3.6-month verifiable doubling while flagging persistent slow-feedback judgment gaps.</li>
+<li>Timelines fork over the ruler: Hinton and Bengio track tail risk and thresholds; LeCun tracks physical generalization.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=2HMPRXstSvQ">CDL: Geoff Hinton on Radiology (2016)</a></span><span class="d">Primary public video recording of the radiologist training freeze remark.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7330174/">Grossberg 2020</a> · <a href="https://arxiv.org/abs/1710.09829">Capsules (arXiv:1710.09829)</a></span><span class="d">Verbatim 2017 Axios backprop quote and the companion capsule-network paper.</span></li>
+<li><span class="t"><a href="https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/radiologist-shortage-work-force-update">ACR Bulletin 2026</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/">PRAIM (Nature Medicine 2025)</a></span><span class="d">U.S. radiologist headcount (+17.3%) and the 463,094-woman German screening results.</span></li>
+<li><span class="t"><a href="https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices">FDA AI Devices List</a> · <a href="https://socket.health/data/fda-ai-medical-devices/">Socket Health Breakdown</a></span><span class="d">1,709 devices through September 2026, ~76% radiology share, and 96% 510(k) clearances.</span></li>
+<li><span class="t"><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR Q4 2026 Update</a> · <a href="https://arxiv.org/abs/2503.14499">METR 2025 Paper</a></span><span class="d">7-month and 3.61-month doubling curves, human expert comparisons, and lifecycle-cost penalties.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> · <a href="https://arxiv.org/abs/2506.09849">IntPhys 2</a> · <a href="https://arxiv.org/abs/2502.15657">Scientist AI</a></span><span class="d">Core papers backing latent video planning, intuitive-physics limits (~50%), and non-agentic safety.</span></li>
+</ul>
+
+<footer>Godfathers of AI Series · reading Hinton, LeCun, and Bengio side by side · written 2026-12-27</footer>
+</div>
+</body></html>
