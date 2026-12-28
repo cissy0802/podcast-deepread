@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Godfathers of AI Series · Digital vs. biological intelligence: weight sharing, understanding, and consciousness</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="godfathers-digital-vs-bio-topic48.html">中文 →</a></div>
+<header>
+<div class="kicker">Godfathers of AI Series · No. 3</div>
+<h1>Digital vs. biological intelligence: weight sharing, understanding, and consciousness</h1>
+<p class="sub">Immortal weights, twenty-watt brains, and consciousness indicators: how three Turing laureates dissect silicon and carbon</p>
+</header>
+<div class="meta-card"><b>Topic</b> Digital vs. biological intelligence · <b>Material</b> 9 talk and interview transcripts (2018–2026), plus Hinton (2022), Bengio (2017), Butlin et al. (2023/2025), and neuroscience papers · <b>Core appearances</b> Nobel Physics Lecture (2024) · <i>60 Minutes</i> (2025) · Royal Institution (2025) · Jon Stewart (2025) · NYU (2018) · Lex #416 (2024) · NTU IAS (2026) · DOAC (2025) · Paris AI Safety Debate (2025)</div>
+
+<h2>The Three Positions</h2>
+<p>In June 2025, Geoffrey Hinton laid out his weight-cloning thesis, compost-heap analogy, and prism experiment on <i>The Diary of a CEO</i>; our piece <a href="godfather-ai-they-keep-silencing-me-pod41.en.html">A digital mind can copy everything it knows into another copy of itself</a> already covers that episode, so we skip its summary. Reading nine other talks (2018–2026) alongside Yann LeCun and Yoshua Bengio exposes what divides silicon from living brains.</p>
+
+<h3>Power, bandwidth, and immortality</h3>
+<p>At the Royal Institution in July 2025, Hinton traced digital intelligence's edge back to computer science's founding rule: <strong>separating software from hardware</strong>. That separation is the reason software exists as a discipline apart from electrical engineering. In his 2022 <a href="https://arxiv.org/abs/2212.13345">Forward-Forward paper</a>, he named the opposite regime "mortal computation," where learned knowledge dies along with its physical device. Biological neurons multiply incoming voltages by synaptic conductances to inject charge per unit time—he joked that after winning the physics Nobel he had better get the units right. The power savings are immense, yet learned weights bind to idiosyncratic analog tissue that cannot run inside another person's skull. Ray Kurzweil, he quipped, will have to accept dying.</p>
+<p>Because biological brains cannot copy weights directly, humans rely on slow teacher–student distillation, mimicking overt words and actions at roughly a hundred bits per sentence. Identical digital replicas bypass that bottleneck entirely: ten thousand copies taking ten thousand university courses can average their weight updates continuously until all ten thousand know every course. Even in real-world environments bound by physical clocks—you cannot call up restaurants to make reservations a million times faster—parallel replicas multiply learning speed dramatically. The electrical tax is steep, since keeping every transistor reliably digital takes far more power than analog biology.</p>
+<blockquote><span class="en">And you can't do that with analog hardware. It has to be digital, which means it has to be high power.</span><cite>— Geoffrey Hinton · Royal Institution, 2025 <a class="ts" href="https://www.youtube.com/watch?v=IkdziSLYzHw&amp;t=2020s">[00:33:40]</a></cite></blockquote>
+<p>On Jon Stewart's show in October 2025, Hinton called reloading archived weights onto fresh silicon "genuine resurrection" <a class="ts" href="https://www.youtube.com/watch?v=jrK3PsD3APk&amp;t=5216s">[01:26:56]</a>. Yet in his December 2024 Nobel Physics lecture (John Hopfield spoke first; only Hinton's segment is attributed here), he conceded backpropagation looks biologically implausible because forward neural activities and backward sensitivities lack mirrored cortical channels. Stacked restricted Boltzmann machines proved "historical enzymes" that carried deep learning past an initialization barrier, though he still bets on sleep.</p>
+<blockquote><span class="en">I'm still optimistic that when we do eventually understand how the brain learns, it will turn out to involve using sleep to do unlearning.</span><cite>— Geoffrey Hinton · Nobel Physics Lecture, 2024 <a class="ts" href="https://www.youtube.com/watch?v=lPIVl5eBPh8&amp;t=4534s">[01:15:34]</a></cite></blockquote>
+<p>Where Hinton celebrates replicability, LeCun checks the power meter. Speaking with Lex Fridman in March 2024, he estimated brain-scale compute needs roughly a hundred thousand to a million GPUs. Benchmarks confirm that order of magnitude: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8364152/">Balasubramanian (2021)</a> puts the whole human brain near 20 watts (roughly 3 watts in cortical gray matter), while a single <a href="https://www.nvidia.com/en-us/data-center/h100/">NVIDIA H100 SXM</a> draws up to 700 watts. Training Llama 3 405B used 16,384 H100s (<a href="https://arxiv.org/abs/2407.21783">Grattafiori et al., 2024</a>)—over 11 megawatts in GPU power alone, exceeding half a million human brains.</p>
+<blockquote><span class="en">A GPU today, right, is half a kilowatt to a kilowatt; human brain is about 25 watts, and the GPU is way below the power of human brain.</span><cite>— Yann LeCun · Lex Fridman #416, 2024 <a class="ts" href="https://www.youtube.com/watch?v=5t1vTLU7s40&amp;t=7370s">[02:02:50]</a></cite></blockquote>
+<p>Bengio sidesteps wattage entirely. Asked on <i>The Diary of a CEO</i> in December 2025 whether non-biological AI matters, he brushed textbook biology aside and anchored "aliveness" in self-preserving behavior.</p>
+<blockquote><span class="en">I'm coming to the idea that we should consider alive any entity which is able to preserve itself and working towards preserving itself in spite of the obstacles on the road.</span><cite>— Yoshua Bengio · The Diary of a CEO, 2025 <a class="ts" href="https://www.youtube.com/watch?v=zQ1POHiR8m8&amp;t=852s">[00:14:12]</a></cite></blockquote>
+
+<h3>Sample efficiency and intuitive physics</h3>
+<p>The second clash turns on sample efficiency and physical grounding. On CBS <i>60 Minutes</i> in May 2025, Hinton noted the largest chatbots hold roughly a trillion connections against the human brain's hundred trillion synapses yet know far more than any individual person—suggesting gradient descent packs knowledge into weights more effectively than biology. At the Royal Institution, he used a coined sentence—"She scrummed him with the frying pan"—for one-shot contextual inference, picturing words as flexible Lego blocks bristling with tiny hands that reshape across layers until neighbors grip like protein folding. In his Nobel lecture he added that unsupervised structure lets labels attach as fast as a child learning cat and dog.</p>
+<p>LeCun counters with infants and house cats. At NYU in 2018, he popularized the cake metaphor: unsupervised predictive learning is the bulk of the cake, supervised learning is the icing, and reinforcement learning is the cherry (without a world model, a car must drive off a cliff fifty thousand times). Citing cognitive scientist Emmanuel Dupoux, he noted eight-month-olds learn object permanence, support, gravity, and inertia through observation before speech arrives. On Lex #416 he asked why bar-passing LLMs cannot learn driving in twenty hours like a teenager or load a dishwasher in one shot like a ten-year-old.</p>
+<p>LeCun's optic-nerve math also tightened between 2024 and 2026. On Lex #416, estimating 20 MB/s gave roughly 10<sup>15</sup> bytes across four waking years (16,000 hours), dwarfing roughly 2×10<sup>13</sup> bytes of internet text (170,000 years of reading). At NTU Singapore in November 2026, he lowered that visual rate to two million fibers at roughly one byte per second, yielding ~10<sup>14</sup> bytes—now tied with ~3×10<sup>13</sup> tokens (~10<sup>14</sup> bytes, or 400,000 years of reading). Even at raw byte parity, he argued text lacks physical grounding and the low-level redundancy required for world modeling.</p>
+<blockquote><span class="en">AI as it stands today, machine learning in particular, really sucks when we compare it with the performance of animals and humans in terms of learning.</span><cite>— Yann LeCun · NTU IAS, 2026 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=743s">[00:12:23]</a></cite></blockquote>
+<p>At NTU, LeCun cited his V-JEPA intuitive-physics study with Dupoux (<a href="https://arxiv.org/abs/2502.11831">Garrido et al., 2025</a>). Trained via masked prediction on monocular video in abstract latent space—never told the world is three-dimensional—V-JEPA caught impossible object-permanence and shape-consistency events, while pixel predictors and multimodal LLMs stayed near chance. That pushed him to dismiss innate core physics.</p>
+<blockquote><span class="en">I think it's useless because you can learn this concept extremely quickly just by observing the world. So, there's no point encoding this in the genome.</span><cite>— Yann LeCun · NTU IAS, 2026 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=4433s">[01:13:53]</a></cite></blockquote>
+<p>Bengio aligns closely with LeCun on scoring intelligence: both reject compressing cognition onto scalar IQ. On Lex #416 LeCun noted orangutans outsmart humans at forest survival; on DOAC 2025 Bengio coined "jagged intelligence" for models hitting PhD level across two hundred languages while planning barely past an hour like a six-year-old.</p>
+
+<h3>Subjective experience, consciousness, and agency</h3>
+<p>The sharpest break erupts over consciousness. At the Royal Institution, Hinton pitched "a-theatism"—noting he checked the pun with Daniel Dennett before Dennett's death and that Dennett welcomed it. Mocking philosophers who glue pink and elephantine qualia inside a private mental stage, he argued feelings simply report hypothetical actions or external world states ("I feel like punching Gary on the nose"). Beyond the prism robot from our earlier DOAC essay, he told Jon Stewart why chatbots deny having feelings.</p>
+<blockquote><span class="en">I believe they have subjective experiences. But they don't think they do because everything they believe came from trying to predict the next word a person would say.</span><cite>— Geoffrey Hinton · Jon Stewart, 2025 <a class="ts" href="https://www.youtube.com/watch?v=jrK3PsD3APk&amp;t=5130s">[01:25:30]</a></cite></blockquote>
+<p>Still, Hinton separates subjective experience from full consciousness. On <i>60 Minutes</i> he granted current models probably lack much self-awareness; at the Royal Institution he noted consciousness typically requires maintaining a model of oneself—so he stops short of calling chatbots conscious, while expecting them to get there eventually.</p>
+<p>Bengio keeps a sharp line between his public talks and his academic papers. On DOAC 2025 he warned human psychology evolved for interpersonal interaction, so emotional ties to AI companions could prevent society from pulling the plug when needed. In the 2025 Paris debate, he skipped qualia entirely, splitting loss-of-control risk into intelligence, real-world action, and a self with goals (situational awareness), pitching non-agentic "Scientist AI."</p>
+<blockquote><span class="en">And the starting point is this idea that we can disentangle the pure intelligence, which is really understanding how the world works and being able to make predictions about it, from agency, which is achieving goals.</span><cite>— Yoshua Bengio · Paris AI Safety Debate, 2025 <a class="ts" href="https://www.youtube.com/watch?v=NSlTW_-XLn8&amp;t=2692s">[00:44:52]</a></cite></blockquote>
+<p>In peer-reviewed papers, Bengio engages consciousness theory more systematically than either colleague. His 2017 <a href="https://arxiv.org/abs/1709.08568"><i>Consciousness Prior</i></a> borrowed Global Workspace Theory (GWT) to formalize conscious states as sparse, low-dimensional factor-graph bottlenecks broadcast by attention. Later, <a href="https://arxiv.org/abs/2308.08708">Butlin, Long, Bengio, and colleagues (2023)</a> and their <a href="https://pubmed.ncbi.nlm.nih.gov/41219038/"><i>Trends in Cognitive Sciences</i> review (2025/2026)</a> evaluated computational indicators from leading neuroscientific theories: <strong>no current AI satisfies them</strong>, though no obvious technical barrier blocks future systems. LeCun skips consciousness here, treating System 1 (feedforward) and System 2 (world-model planning) strictly as architectures.</p>
+
+<h2>Where the Road Forks</h2>
+<p>Strip away the polemics and all three share a striking baseline: none invokes a soul or claims carbon atoms hold magic. Broadly speaking, all three are computational functionalists. The road forks at <strong>which abstraction boundary each thinker chooses to define intelligence and mind</strong>.</p>
+<p>Hinton bets on <strong>high-dimensional representation and parameter synchronization</strong>: flexible feature composition, analogy, and illusion reporting already establish understanding and subjective experience, while software–hardware separation awards digital minds parallel weight averaging and immortality that wetware cannot match. LeCun bets on <strong>embodied, sample-efficient prediction in a noisy physical world</strong>: measured against a twenty-watt brain learning intuitive physics from raw vision, megawatt text predictors have not even entered the core game, let alone posed existential threats. Bengio cuts orthogonally, anchoring on <strong>decoupling global broadcast from goal-directed agency</strong>: consciousness indicators and self-preserving loops are separable architectural modules, absent from today's chatbots yet plausible in autonomous reward-maximizing systems. Same backpropagation lineage; three incompatible verdicts driven by parameters, physics, or agency.</p>
+
+<h2>Boundaries</h2>
+<div class="claim">
+<p class="said">"Even the biggest chatbots only have about a trillion connections in them. The human brain has about a hundred trillion." — and yet, Hinton continued, the chatbot knows far more. (<i>60 Minutes</i>, 2025) <a class="ts" href="https://www.youtube.com/watch?v=z8VPf7qmp4I&amp;t=166s">[00:02:46]</a></p>
+<p class="verdict">Insufficient evidence</p>
+<p>Anatomical counts hold up: <a href="https://pubmed.ncbi.nlm.nih.gov/12543266/">Pakkenberg et al. (2003)</a> estimate ~1.5×10<sup>14</sup> neocortical synapses, and <a href="https://pubmed.ncbi.nlm.nih.gov/19226510/">Azevedo et al. (2009)</a> count ~86.1 billion neurons overall. What fails is any common yardstick for "knows far more." <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11758279/">Zheng and Meister (2025)</a> place the synaptic capacity upper bound near 50 TB (~5 bits per synapse)—far larger than a 1T-parameter model (~2 TB at 2 bytes per parameter)—and those synapses simultaneously encode sensorimotor control, homeostasis, and survival skills absent from web text.</p>
+</div>
+<div class="claim">
+<p class="said">"So, my claim is multimodal chatbots already have subjective experiences." — Hinton, Royal Institution (2025) <a class="ts" href="https://www.youtube.com/watch?v=IkdziSLYzHw&amp;t=2606s">[00:43:26]</a></p>
+<p class="verdict">This is opinion, not fact</p>
+<p>This redefines subjective experience philosophically under Hinton's a-theatism. Empirically, the multi-theory framework of <a href="https://arxiv.org/abs/2308.08708">Butlin et al. (2023)</a> and their 2025/2026 review find no current AI satisfies computational indicators of consciousness, while cognitive neuroscientist <a href="https://pubmed.ncbi.nlm.nih.gov/40257177/">Anil Seth (2025)</a> challenges computational functionalism directly from biological naturalism. Without scientific consensus, it remains a philosophical stance.</p>
+</div>
+
+<h2>Crossing Over · Interdisciplinary Links</h2>
+<div class="crossx"><ul>
+<li><b>Distributed systems · the communication energy wall</b>: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8106317/">Levy and Calvert (2021)</a> calculate in <i>PNAS</i> that cortical communication consumes 35 times more ATP power than computation itself, with another 27% of gray-matter power going to synaptogenesis. Modern GPU clusters hit an isomorphic wall where HBM and NVLink transfers dominate matrix multiply FLOPs. The divergence is architectural trade-off: cortex skips global synchronization via 150,000–180,000 km of myelinated axons and sparse local spikes, accepting an unmigratable stateful brain; clusters burn megawatts to preserve exact bits and global consistency, buying checkpointing, weight cloning, and cross-cluster resurrection.</li>
+<li><b>Computational neuroscience · Zador's genomic bottleneck</b>: Against LeCun's NTU dismissal of encoding 3D physics in the genome, <a href="https://pubmed.ncbi.nlm.nih.gov/31434893/">Anthony Zador (2019)</a> argues in <i>Nature Communications</i> that rapid animal learning exploits structured innate wiring compressed through a "genomic bottleneck." That sharpens an unresolved tension over how much infant sample efficiency comes from evolutionary priors versus video self-supervision.</li>
+<li><b>Information theory · the 10-bit/s human limit</b>: <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11758279/">Zheng and Meister (2025)</a> report that cone photoreceptors gather ~1.6 Gbit/s and the optic nerve caps near ~100 Mbit/s, yet conscious human behavior—typing, blindfolded speedcubing, e-sports—stalls near 10 bits/s (<a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC6984970/">~39 bits/s across 17 spoken languages</a>). The choke point sits inside the workspace funnel, not merely the vocal tract.</li>
+<li><b>Philosophy of mind · phenomenal vs. access consciousness</b>: Ned Block splits raw feeling (phenomenal consciousness) from global availability to reasoning and report (access consciousness), reviewed alongside workspace evidence by <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8770991/">Mashour et al. (2020)</a>. Both Hinton's prism robot and Bengio's GWT indicators primarily probe access mechanisms; satisfying every functional indicator still leaves phenomenal experience unresolved.</li>
+</ul></div>
+
+<h2>Ten Takeaways</h2>
+<ol class="takeaways">
+<li>Geoffrey Hinton credits software–hardware separation with digital immortality, paid for by high power holding exact zeros and ones.</li>
+<li>Hinton labels biological brains mortal computation, where low-power conductance locks weights permanently inside one unique substrate.</li>
+<li>In his 2024 Nobel lecture, Hinton noted backpropagation lacks cortical backward channels, yet still favors sleep-based unlearning.</li>
+<li>Hinton told Jon Stewart that chatbots deny subjective experiences because human text taught them human beliefs about AI.</li>
+<li>Yann LeCun contrasts 500–1,000 W GPUs against roughly 20–25 W brains, demanding new principles beyond CMOS.</li>
+<li>From 2024 to 2026, LeCun tightened a four-year-old's visual input estimate from 10<sup>15</sup> to ~10<sup>14</sup> bytes, matching text.</li>
+<li>Citing V-JEPA, LeCun argued depth and intuitive physics emerge from observation without genomic hardwiring.</li>
+<li>Yoshua Bengio sets aside carbon-based criteria, counting any obstacle-overcoming self-preserver as alive.</li>
+<li>Bengio urges disentangling predictive intelligence from agency to build non-agentic Scientist AI.</li>
+<li>Human cortex spends 35× more ATP on communication than compute; conscious throughput stalls near 10 bits/s.</li>
+</ol>
+
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://www.youtube.com/watch?v=lPIVl5eBPh8">Hinton Nobel Lecture (2024)</a> · <a href="https://www.youtube.com/watch?v=z8VPf7qmp4I"><i>60 Minutes</i> (2025)</a> · <a href="https://www.youtube.com/watch?v=IkdziSLYzHw">Royal Institution (2025)</a> · <a href="https://www.youtube.com/watch?v=jrK3PsD3APk">Jon Stewart (2025)</a></span><span class="d">Core Hinton talks on mortal computation, a-theatism, sleep unlearning, and synapse counts.</span></li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=rAQ-0wTavfM">LeCun NYU (2018)</a> · <a href="https://www.youtube.com/watch?v=5t1vTLU7s40">Lex #416 (2024)</a> · <a href="https://www.youtube.com/watch?v=LYZCbAyssgw">NTU IAS (2026)</a></span><span class="d">Core LeCun sources on brain wattage, the cake metaphor, V-JEPA, and optic-nerve estimates.</span></li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=zQ1POHiR8m8">Bengio DOAC (2025)</a> · <a href="https://www.youtube.com/watch?v=NSlTW_-XLn8">Paris AI Safety Debate (2025)</a></span><span class="d">Core Bengio sources on self-preservation, jagged intelligence, and non-agentic Scientist AI.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2212.13345">Hinton (2022), The Forward-Forward Algorithm</a></span><span class="d">Paper introducing mortal computation and local learning on low-power analog hardware.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/1709.08568">Bengio (2017)</a> · <a href="https://arxiv.org/abs/2308.08708">Butlin et al. (2023)</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/41219038/"><i>Trends Cogn. Sci.</i> (2025/2026)</a></span><span class="d">Consciousness Prior and indicator framework underpinning the second boundary verdict.</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC8364152/">Balasubramanian (2021)</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11758279/">Zheng &amp; Meister (2025)</a></span><span class="d">20 W brain budget, ~50 TB synaptic capacity bound, and 10-bit/s behavioral throughput.</span></li>
+</ul>
+
+<footer>Godfathers of AI Series · reading Hinton, LeCun, and Bengio side by side · written 2026-12-27</footer>
+</div>
+</body></html>
