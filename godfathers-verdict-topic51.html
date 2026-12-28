@@ -1,5 +1,4 @@
 <!DOCTYPE html>
-
 <html lang="zh-CN"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
 <title>AI 教父们的分歧 · 第 6 篇 — 十年押注复盘：他们各自押对和押错了什么</title>
 <style>
@@ -59,200 +58,215 @@ footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.1
 <div class="langbar"><a href="godfathers-verdict-topic51.en.html">English →</a></div>
 <header>
 <div class="kicker">AI 教父们的分歧 · 第 6 篇</div>
-<h1 data-tts="a15c278f390b5d29">十年押注复盘：他们各自押对和押错了什么</h1>
+<h1>十年押注复盘：他们各自押对和押错了什么</h1>
 <p class="sub">2016 到 2026 年 12 月，按提出日期对账 Hinton、LeCun 与 Bengio 的公开预测</p>
 </header>
-<div class="meta-card" data-tts="385b475c73647a01"><b>主题</b> 十年押注账本（2016–2026） · <b>材料</b> 12 份演讲与访谈转写（2018–2026），以及 2016–2026 年公开论文与行业统计 · <b>场次</b> Hinton（CDL 2016、60 Minutes 2023、Nobel 2024、DOAC 2025、Jon Stewart 2025）· LeCun（Obstacles 2018、Lex #416 2024、Big Technology 2025、NTU IAS 2026）· Bengio（TED 2025、Paris 2025、DOAC 2025）</div>
-<h2 data-tts="c6ec4f9f084af3a3">三方的主张</h2>
-<p>前五篇分别谈过三人的<a href="godfathers-who-topic46.html">师门与三条岔路</a>、<a href="godfathers-llm-debate-topic47.html">LLM 与世界模型</a>、<a href="godfathers-digital-vs-bio-topic48.html">数字与生物智能</a>、<a href="godfathers-extinction-topic49.html">灭绝风险与权力欲</a>、<a href="godfathers-open-vs-safe-topic50.html">开源监管与「科学家 AI」</a>，以及 <a href="godfather-ai-they-keep-silencing-me-pod41.html">Hinton 2025 年的长访谈</a>。作为系列收尾，这篇只做一件事，就是按 Brier 式账本对账。把 2016 年至 2026 年 12 月的带日期公开押注排成一条时间轴，已经到期且有硬数据的直接结账，还没到期的原样留作开放窗口，绝不提前宣判对错。</p>
+<div class="meta-card"><b>主题</b> 十年押注账本（2016–2026） · <b>材料</b> 12 份演讲与访谈转写（2018–2026），以及 2016–2026 年公开论文与行业统计 · <b>场次</b> Hinton（CDL 2016、60 Minutes 2023、Nobel 2024、DOAC 2025、RI 2025、Jon Stewart 2025）· LeCun（Obstacles 2018、Lex #416 2024、Big Technology 2025、NTU IAS 2026）· Bengio（TED 2025、Paris 2025、DOAC 2025）</div>
+
+<h2>三方的主张</h2>
+<p>前五篇分别谈过三人的<a href="godfathers-who-topic46.html">师门与三条岔路</a>、<a href="godfathers-llm-debate-topic47.html">LLM 与世界模型</a>、<a href="godfathers-digital-vs-bio-topic48.html">数字与生物智能</a>、<a href="godfathers-extinction-topic49.html">灭绝风险与权力欲</a>、<a href="godfathers-open-vs-safe-topic50.html">开源监管与「科学家 AI」</a>，以及 <a href="godfather-ai-they-keep-silencing-me-pod41.html">Hinton 2025 年的长访谈</a>。作为系列收尾，这篇按 Brier 式账本把 2016 年至 2026 年 12 月的带日期公开押注排成时间轴，到期的凭硬数据结账，未到期的留作开放窗口，不提前宣判。</p>
+
 <figure>
-<svg aria-label="AI 三位教父 2016 至 2034+ 预测时间线对比图" font-family='-apple-system,"Noto Sans SC",sans-serif' role="img" viewbox="0 0 720 662" xmlns="http://www.w3.org/2000/svg">
-<rect fill="#181216" height="662" rx="10" stroke="#32252d" stroke-width="1" width="720" x="0" y="0"></rect>
-<rect fill="rgba(255,255,255,0.018)" height="172" rx="6" width="704" x="8" y="42"></rect>
-<rect fill="rgba(255,255,255,0.012)" height="202" rx="6" width="704" x="8" y="222"></rect>
-<rect fill="rgba(255,255,255,0.018)" height="162" rx="6" width="704" x="8" y="432"></rect>
-<line stroke="#30242b" stroke-width="1" x1="115.0" x2="115.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="115.0" y="613">2016</text>
-<line stroke="#30242b" stroke-width="1" x1="179.0" x2="179.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="179.0" y="613">2018</text>
-<line stroke="#30242b" stroke-width="1" x1="243.0" x2="243.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="243.0" y="613">2020</text>
-<line stroke="#30242b" stroke-width="1" x1="307.0" x2="307.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="307.0" y="613">2022</text>
-<line stroke="#30242b" stroke-width="1" x1="371.0" x2="371.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="371.0" y="613">2024</text>
-<line stroke="#30242b" stroke-width="1" x1="435.0" x2="435.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="435.0" y="613">2026</text>
-<line stroke="#30242b" stroke-width="1" x1="499.0" x2="499.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="499.0" y="613">2028</text>
-<line stroke="#30242b" stroke-width="1" x1="563.0" x2="563.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="563.0" y="613">2030</text>
-<line stroke="#30242b" stroke-width="1" x1="627.0" x2="627.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="627.0" y="613">2032</text>
-<line stroke="#30242b" stroke-width="1" x1="691.0" x2="691.0" y1="36" y2="596"></line>
-<text fill="#8c7f87" font-size="10.5" text-anchor="middle" x="691.0" y="613">2034</text>
-<text fill="#ecdfe6" font-size="13" font-weight="700" x="18" y="70">Hinton</text>
-<text fill="#7c6f77" font-size="9.5" x="18" y="86">时间表与替代</text>
-<text fill="#ecdfe6" font-size="13" font-weight="700" x="18" y="250">LeCun</text>
-<text fill="#7c6f77" font-size="9.5" x="18" y="266">范式与物理世界</text>
-<text fill="#ecdfe6" font-size="13" font-weight="700" x="18" y="460">Bengio</text>
-<text fill="#7c6f77" font-size="9.5" x="18" y="476">语言、曲线与安全</text>
-<line stroke="#d96ba8" stroke-dasharray="4 3" stroke-width="1.6" x1="464.4" x2="464.4" y1="26" y2="596"></line>
-<text fill="#d96ba8" font-size="11" font-weight="600" text-anchor="middle" x="464.4" y="19">2026 年 12 月</text>
-<line stroke="#ff8a65" stroke-opacity="0.85" stroke-width="2" x1="141.2" x2="301.2" y1="68" y2="68"></line>
-<circle cx="141.2" cy="68" fill="#8c7f87" r="3.2"></circle>
-<circle cx="301.2" cy="68" fill="#ff8a65" r="4.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="310.2" y="71.5">停招放射科（5 年）</text>
-<line stroke="#ff8a65" stroke-opacity="0.85" stroke-width="2" x1="169.7" x2="464.4" y1="102" y2="102"></line>
-<circle cx="169.7" cy="102" fill="#8c7f87" r="3.2"></circle>
-<circle cx="464.4" cy="102" fill="#ff8a65" r="4.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="middle" x="317.0" y="93.5">弃用反传 / 押注胶囊网络</text>
-<line stroke="#b9a2f0" stroke-opacity="0.85" stroke-width="1.8" x1="363.6" x2="523.6" y1="136" y2="136"></line>
-<circle cx="363.6" cy="136" fill="#8c7f87" r="3.2"></circle>
-<circle cx="523.6" cy="136" fill="#181216" r="4.8" stroke="#b9a2f0" stroke-width="1.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="532.6" y="139.5">推理超人类（5 年）</text>
-<line stroke="#b9a2f0" stroke-dasharray="5 3" stroke-opacity="0.9" stroke-width="1.8" x1="417.7" x2="695" y1="170" y2="170"></line>
-<circle cx="417.7" cy="170" fill="#8c7f87" r="3.2"></circle>
-<polygon fill="#b9a2f0" points="695.0,166.0 703.0,170.0 695.0,174.0"></polygon>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="474.4" y="161.5">超级智能（10–20 年 → 2045）</text>
-<line stroke="#b9a2f0" stroke-dasharray="5 3" stroke-opacity="0.9" stroke-width="1.8" x1="402.7" x2="695" y1="202" y2="202"></line>
-<circle cx="402.7" cy="202" fill="#8c7f87" r="3.2"></circle>
-<polygon fill="#b9a2f0" points="695.0,198.0 703.0,202.0 695.0,206.0"></polygon>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="474.4" y="193.5">灭绝风险 10–20%（→ 2054）</text>
-<line stroke="#7fd1b9" stroke-opacity="0.88" stroke-width="2" x1="184.8" x2="464.4" y1="248" y2="248"></line>
-<circle cx="184.8" cy="248" fill="#8c7f87" r="3.2"></circle>
-<circle cx="464.4" cy="248" fill="#7fd1b9" r="4.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="middle" x="324.6" y="239.5">自监督成为主范式</text>
-<line stroke="#7fd1b9" stroke-opacity="0.88" stroke-width="2" x1="184.8" x2="464.4" y1="280" y2="280"></line>
-<circle cx="184.8" cy="280" fill="#8c7f87" r="3.2"></circle>
-<circle cx="464.4" cy="280" fill="#7fd1b9" r="4.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="middle" x="324.6" y="271.5">质疑胶囊网络难以扩规模</text>
-<line stroke="#ff8a65" stroke-opacity="0.85" stroke-width="2" x1="184.8" x2="464.4" y1="312" y2="312"></line>
-<circle cx="184.8" cy="312" fill="#8c7f87" r="3.2"></circle>
-<circle cx="464.4" cy="312" fill="#ff8a65" r="4.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="middle" x="324.6" y="303.5">家猫级自主 / 像素视频预测</text>
-<line stroke="#b9a2f0" stroke-opacity="0.88" stroke-width="1.8" x1="409.7" x2="473.7" y1="344" y2="344"></line>
-<circle cx="409.7" cy="344" fill="#8c7f87" r="3.2"></circle>
-<circle cx="473.7" cy="344" fill="#181216" r="4.8" stroke="#b9a2f0" stroke-width="1.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="482.7" y="347.5">两年内无人类级 LLM（2027）</text>
-<line stroke="#b9a2f0" stroke-opacity="0.88" stroke-width="1.8" x1="409.7" x2="505.7" y1="376" y2="376"></line>
-<rect fill="#b9a2f0" fill-opacity="0.28" height="9" rx="3" stroke="#b9a2f0" stroke-width="1.4" width="64.0" x="505.7" y="371.5"></rect>
-<circle cx="409.7" cy="376" fill="#8c7f87" r="3.2"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="578.7" y="379.5">世界模型扩规模（3–5 年）</text>
-<line stroke="#b9a2f0" stroke-dasharray="5 3" stroke-opacity="0.9" stroke-width="1.8" x1="376.8" x2="695" y1="408" y2="408"></line>
-<circle cx="376.8" cy="408" fill="#8c7f87" r="3.2"></circle>
-<polygon fill="#b9a2f0" points="695.0,404.0 703.0,408.0 695.0,412.0"></polygon>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="474.4" y="399.5">完整 AMI（≥10 年 → 2034+）</text>
-<line stroke="#7fd1b9" stroke-opacity="0.88" stroke-width="2" x1="123" x2="335.8" y1="454" y2="454"></line>
-<polygon fill="#7fd1b9" points="123.0,450.0 115.0,454.0 123.0,458.0"></polygon>
-<circle cx="335.8" cy="454" fill="#7fd1b9" r="4.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="middle" x="229.4" y="445.5">神经语言模型（2003 押注）</text>
-<line stroke="#ff8a65" stroke-dasharray="4 3" stroke-opacity="0.88" stroke-width="2" x1="123" x2="335.8" y1="486" y2="486"></line>
-<polygon fill="#ff8a65" points="123.0,482.0 115.0,486.0 123.0,490.0"></polygon>
-<circle cx="335.8" cy="486" fill="#ff8a65" r="4.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="middle" x="229.4" y="477.5">曾估理解语言还需数十年</text>
-<line stroke="#b9a2f0" stroke-opacity="0.88" stroke-width="1.8" x1="415.2" x2="575.2" y1="518" y2="518"></line>
-<circle cx="415.2" cy="518" fill="#8c7f87" r="3.2"></circle>
-<circle cx="575.2" cy="518" fill="#181216" r="4.8" stroke="#b9a2f0" stroke-width="1.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="584.2" y="521.5">约 5 年逼近人类级</text>
-<line stroke="#b9a2f0" stroke-opacity="0.88" stroke-width="1.8" x1="433.7" x2="593.7" y1="550" y2="550"></line>
-<circle cx="433.7" cy="550" fill="#8c7f87" r="3.2"></circle>
-<circle cx="593.7" cy="550" fill="#181216" r="4.8" stroke="#b9a2f0" stroke-width="1.8"></circle>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="602.7" y="553.5">许多认知工作（5 年）</text>
-<line stroke="#b9a2f0" stroke-dasharray="5 3" stroke-opacity="0.9" stroke-width="1.8" x1="407.5" x2="695" y1="580" y2="580"></line>
-<circle cx="407.5" cy="580" fill="#8c7f87" r="3.2"></circle>
-<polygon fill="#b9a2f0" points="695.0,576.0 703.0,580.0 695.0,584.0"></polygon>
-<text fill="#d6cbd1" font-size="10.2" paint-order="stroke" stroke="#181216" stroke-linejoin="round" stroke-width="3.5" text-anchor="start" x="474.4" y="571.5">Scientist AI 安全路线</text>
-<line stroke="#2c2128" stroke-width="1" x1="18" x2="702" y1="624" y2="624"></line>
-<circle cx="38" cy="642" fill="#8c7f87" r="3.3"></circle>
-<text fill="#a3959d" font-size="10.2" x="48" y="645.5">提出时间</text>
-<circle cx="146" cy="642" fill="#ff8a65" r="4.4"></circle>
-<text fill="#a3959d" font-size="10.2" x="156" y="645.5">未兑现 / 放弃 / 提前推翻</text>
-<circle cx="338" cy="642" fill="#7fd1b9" r="4.4"></circle>
-<text fill="#a3959d" font-size="10.2" x="348" y="645.5">已兑现</text>
-<circle cx="438" cy="642" fill="#181216" r="4.4" stroke="#b9a2f0" stroke-width="1.7"></circle>
-<text fill="#a3959d" font-size="10.2" x="448" y="645.5">窗口未到期</text>
-<line stroke="#b9a2f0" stroke-dasharray="4 2" stroke-width="1.6" x1="554" x2="572" y1="642" y2="642"></line><polygon fill="#b9a2f0" points="572.0,638.0 580.0,642.0 572.0,646.0"></polygon>
-<text fill="#a3959d" font-size="10.2" x="585" y="645.5">延至 2034+</text>
+<svg aria-label="AI 三位教父 2016 至 2034+ 预测时间线对比图" font-family='-apple-system,"Noto Sans SC",sans-serif' role="img" viewBox="0 0 720 662" xmlns="http://www.w3.org/2000/svg">
+<rect x="0" y="0" width="720" height="662" rx="10" fill="#181216" stroke="#32252d" stroke-width="1"/>
+<rect x="8" y="42" width="704" height="172" rx="6" fill="rgba(255,255,255,0.018)"/>
+<rect x="8" y="222" width="704" height="202" rx="6" fill="rgba(255,255,255,0.012)"/>
+<rect x="8" y="432" width="704" height="162" rx="6" fill="rgba(255,255,255,0.018)"/>
+<line x1="115.0" y1="36" x2="115.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="115.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2016</text>
+<line x1="179.0" y1="36" x2="179.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="179.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2018</text>
+<line x1="243.0" y1="36" x2="243.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="243.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2020</text>
+<line x1="307.0" y1="36" x2="307.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="307.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2022</text>
+<line x1="371.0" y1="36" x2="371.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="371.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2024</text>
+<line x1="435.0" y1="36" x2="435.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="435.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2026</text>
+<line x1="499.0" y1="36" x2="499.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="499.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2028</text>
+<line x1="563.0" y1="36" x2="563.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="563.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2030</text>
+<line x1="627.0" y1="36" x2="627.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="627.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2032</text>
+<line x1="691.0" y1="36" x2="691.0" y2="596" stroke="#30242b" stroke-width="1"/>
+<text x="691.0" y="613" fill="#8c7f87" font-size="10.5" text-anchor="middle">2034</text>
+<text x="18" y="70" fill="#ecdfe6" font-size="13" font-weight="700">Hinton</text>
+<text x="18" y="86" fill="#7c6f77" font-size="9.5">时间表与替代</text>
+<text x="18" y="250" fill="#ecdfe6" font-size="13" font-weight="700">LeCun</text>
+<text x="18" y="266" fill="#7c6f77" font-size="9.5">范式与物理世界</text>
+<text x="18" y="460" fill="#ecdfe6" font-size="13" font-weight="700">Bengio</text>
+<text x="18" y="476" fill="#7c6f77" font-size="9.5">语言、曲线与安全</text>
+<line x1="464.4" y1="26" x2="464.4" y2="596" stroke="#d96ba8" stroke-dasharray="4 3" stroke-width="1.6"/>
+<text x="464.4" y="19" fill="#d96ba8" font-size="11" font-weight="600" text-anchor="middle">2026 年 12 月</text>
+<line x1="141.2" y1="68" x2="301.2" y2="68" stroke="#ff8a65" stroke-width="2" stroke-opacity="0.85"/>
+<circle cx="141.2" cy="68" r="3.2" fill="#8c7f87"/>
+<circle cx="301.2" cy="68" r="4.8" fill="#ff8a65"/>
+<text x="310.2" y="71.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">停招放射科（5 年）</text>
+<line x1="169.7" y1="102" x2="464.4" y2="102" stroke="#ff8a65" stroke-width="2" stroke-opacity="0.85"/>
+<circle cx="169.7" cy="102" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="102" r="4.8" fill="#ff8a65"/>
+<text x="317.0" y="93.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">弃用反传 / 押注胶囊网络</text>
+<line x1="363.6" y1="136" x2="523.6" y2="136" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.85"/>
+<circle cx="363.6" cy="136" r="3.2" fill="#8c7f87"/>
+<circle cx="523.6" cy="136" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="532.6" y="139.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">推理超人类（5 年）</text>
+<line x1="417.7" y1="170" x2="695" y2="170" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="417.7" cy="170" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,166.0 703.0,170.0 695.0,174.0" fill="#b9a2f0"/>
+<text x="474.4" y="161.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">超级智能（10–20 年 → 2045）</text>
+<line x1="402.7" y1="202" x2="695" y2="202" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="402.7" cy="202" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,198.0 703.0,202.0 695.0,206.0" fill="#b9a2f0"/>
+<text x="474.4" y="193.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">灭绝风险 10–20%（→ 2054）</text>
+<line x1="184.8" y1="248" x2="464.4" y2="248" stroke="#7fd1b9" stroke-width="2" stroke-opacity="0.88"/>
+<circle cx="184.8" cy="248" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="248" r="4.8" fill="#7fd1b9"/>
+<text x="324.6" y="239.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">自监督成为主范式</text>
+<line x1="184.8" y1="280" x2="464.4" y2="280" stroke="#7fd1b9" stroke-width="2" stroke-opacity="0.88"/>
+<circle cx="184.8" cy="280" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="280" r="4.8" fill="#7fd1b9"/>
+<text x="324.6" y="271.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">质疑胶囊网络难以扩规模</text>
+<line x1="184.8" y1="312" x2="464.4" y2="312" stroke="#ff8a65" stroke-width="2" stroke-opacity="0.85"/>
+<circle cx="184.8" cy="312" r="3.2" fill="#8c7f87"/>
+<circle cx="464.4" cy="312" r="4.8" fill="#ff8a65"/>
+<text x="324.6" y="303.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">家猫级自主 / 像素视频预测</text>
+<line x1="409.7" y1="344" x2="473.7" y2="344" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<circle cx="409.7" cy="344" r="3.2" fill="#8c7f87"/>
+<circle cx="473.7" cy="344" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="482.7" y="347.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">两年内无人类级 LLM（2027）</text>
+<line x1="409.7" y1="376" x2="505.7" y2="376" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<rect x="505.7" y="371.5" width="64.0" height="9" rx="3" fill="#b9a2f0" fill-opacity="0.28" stroke="#b9a2f0" stroke-width="1.4"/>
+<circle cx="409.7" cy="376" r="3.2" fill="#8c7f87"/>
+<text x="578.7" y="379.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">世界模型扩规模（3–5 年）</text>
+<line x1="376.8" y1="408" x2="695" y2="408" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="376.8" cy="408" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,404.0 703.0,408.0 695.0,412.0" fill="#b9a2f0"/>
+<text x="474.4" y="399.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">完整 AMI（≥10 年 → 2034+）</text>
+<line x1="123" y1="454" x2="335.8" y2="454" stroke="#7fd1b9" stroke-width="2" stroke-opacity="0.88"/>
+<polygon points="123.0,450.0 115.0,454.0 123.0,458.0" fill="#7fd1b9"/>
+<circle cx="335.8" cy="454" r="4.8" fill="#7fd1b9"/>
+<text x="229.4" y="445.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">神经语言模型（2003 押注）</text>
+<line x1="123" y1="486" x2="335.8" y2="486" stroke="#ff8a65" stroke-width="2" stroke-dasharray="4 3" stroke-opacity="0.88"/>
+<polygon points="123.0,482.0 115.0,486.0 123.0,490.0" fill="#ff8a65"/>
+<circle cx="335.8" cy="486" r="4.8" fill="#ff8a65"/>
+<text x="229.4" y="477.5" fill="#d6cbd1" font-size="10.2" text-anchor="middle" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">曾估理解语言还需数十年</text>
+<line x1="415.2" y1="518" x2="575.2" y2="518" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<circle cx="415.2" cy="518" r="3.2" fill="#8c7f87"/>
+<circle cx="575.2" cy="518" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="584.2" y="521.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">约 5 年逼近人类级</text>
+<line x1="433.7" y1="550" x2="593.7" y2="550" stroke="#b9a2f0" stroke-width="1.8" stroke-opacity="0.88"/>
+<circle cx="433.7" cy="550" r="3.2" fill="#8c7f87"/>
+<circle cx="593.7" cy="550" r="4.8" fill="#181216" stroke="#b9a2f0" stroke-width="1.8"/>
+<text x="602.7" y="553.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">许多认知工作（5 年）</text>
+<line x1="407.5" y1="580" x2="695" y2="580" stroke="#b9a2f0" stroke-width="1.8" stroke-dasharray="5 3" stroke-opacity="0.9"/>
+<circle cx="407.5" cy="580" r="3.2" fill="#8c7f87"/>
+<polygon points="695.0,576.0 703.0,580.0 695.0,584.0" fill="#b9a2f0"/>
+<text x="474.4" y="571.5" fill="#d6cbd1" font-size="10.2" text-anchor="start" stroke="#181216" stroke-width="3.5" paint-order="stroke" stroke-linejoin="round">Scientist AI 安全路线</text>
+<line x1="18" y1="624" x2="702" y2="624" stroke="#2c2128" stroke-width="1"/>
+<circle cx="38" cy="642" r="3.3" fill="#8c7f87"/>
+<text x="48" y="645.5" fill="#a3959d" font-size="10.2">提出时间</text>
+<circle cx="146" cy="642" r="4.4" fill="#ff8a65"/>
+<text x="156" y="645.5" fill="#a3959d" font-size="10.2">未兑现 / 放弃 / 提前推翻</text>
+<circle cx="338" cy="642" r="4.4" fill="#7fd1b9"/>
+<text x="348" y="645.5" fill="#a3959d" font-size="10.2">已兑现</text>
+<circle cx="438" cy="642" r="4.4" fill="#181216" stroke="#b9a2f0" stroke-width="1.7"/>
+<text x="448" y="645.5" fill="#a3959d" font-size="10.2">窗口未到期</text>
+<line x1="554" y1="642" x2="572" y2="642" stroke="#b9a2f0" stroke-width="1.6" stroke-dasharray="4 2"/><polygon points="572.0,638.0 580.0,642.0 572.0,646.0" fill="#b9a2f0"/>
+<text x="585" y="645.5" fill="#a3959d" font-size="10.2">延至 2034+</text>
 </svg>
 <figcaption>2016–2034+ 代表性公开押注。灰点为提出时间，珊瑚圆为未兑现、放弃或提前推翻，薄荷圆为已兑现，紫圈与虚线箭头为截至 2026 年 12 月仍在开放的窗口。</figcaption>
 </figure>
-<h3 data-tts="b741b5ca234d3d9c">短期押注：放射科、家猫与「数十年」</h3>
-<p>Hinton 最著名的一次失手发生在 2016 年 10 月的多伦多会议上。他把放射科医生比作冲出悬崖却还没低头看的郊狼，随后抛出停招建议。</p>
+
+<h3>短期押注：放射科、家猫与「数十年」</h3>
+<p>Hinton 最出名的一次失手发生在 2016 年 10 月多伦多 Rotman 商学院论坛。他把放射科医生比作冲出悬崖却还没低头看的郊狼，随即抛下停招建议。</p>
 <blockquote><span class="en">People should stop training radiologists now. It's just completely obvious that within five years deep learning is going to do better than radiologists.</span><span class="zh">人们现在就应该停招放射科医生了。五年之内，深度学习在放射科的表现显然会超过人类医生。</span><cite>— Geoffrey Hinton · CDL，2016（<a href="https://www.youtube.com/watch?v=2HMPRXstSvQ">YouTube</a>）</cite></blockquote>
-<p>虽补了句「也许十年」，可十年后的现实几乎完全相反。<a href="https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/radiologist-shortage-work-force-update">ACR 2026 年报告</a>统计，2014 至 2023 年美国放射科医生人数反增 17.3%，诊所合并减少 14.7%，年流失率从 1.1% 升至 2.5%，HRSA 预计 2038 年供给充足率仍仅 90%。NRMP 2026 年数据显示，诊断放射科规培名额升至 1,241 个（2022 年为 1,132 个），匹配率 97.6%，介入放射科从 168 个扩到 238 个；申请者虽从 2023 年峰值 2,014 人滑落到 1,741 人，仍明显多于名额。AI 真正铺开的是工具端。<a href="https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices">FDA 清单</a>截至 2026 年 9 月底收录 1,709 款获批设备，放射科独占 1,295 款（约 76%），96% 走 510(k) 辅助审批。德国 463,094 名筛查女性参与的 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/">PRAIM 前瞻性研究</a>显示，AI 辅助双人读片把检出率从 5.7 提至 6.7/1000（+17.6%），召回率从 38.3 微降至 37.4，但全程保留人工把关，且导管原位癌（DCIS）从 0.8 升至 1.4，浸润癌只从 4.8 升至 5.2，过度诊断争议远未结束。Hinton 在 2025 年 5 月的《纽约时报》采访中终于改口，承认当年说得过宽、时间猜错，把预期修正为「AI 加放射科医生」的组合。</p>
-<p>LeCun 在 2018 年 3 月那场演讲里留下了一组清醒的基准线。他用「蛋糕」作比，称强化学习的反馈信号太少，就像樱桃；自监督预测学习才是蛋糕本体。</p>
+<p>他当时补了句「也许十年」，可十年后的临床人力却逆行。<a href="https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/radiologist-shortage-work-force-update">ACR 2026 报告</a>显示，2014 至 2023 年美国放射科医生反增 17.3%，诊所合并减少 14.7%，年流失率从 1.1% 升至 2.5%，HRSA 预计 2038 年供给充足率仍仅 90%。NRMP 2026 年数据显示诊断名额升至 1,241 个（2022 年 1,132 个，匹配率 97.6%），介入从 168 扩至 238 个；申请者从 2023 年峰值 2,014 人回落至 1,741 人，仍明显高于名额。</p>
+<p>AI 真正铺开在工具端。<a href="https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices">FDA 清单</a>截至 2026 年 9 月底收录 1,709 款获批设备，放射科独占 1,295 款（约 76%），96% 走 510(k) 辅助审批。德国 463,094 人 <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/">PRAIM 研究</a>显示，AI 辅助双人读片将检出率从 5.7 提至 6.7/1000（+17.6%），召回率微降至 37.4，全程人工把关；导管原位癌（DCIS）从 0.8 升至 1.4，浸润癌仅从 4.8 升至 5.2，过度诊断争议远未结束。2025 年 6 月 DOAC 谈侄女用 AI 回卫生部门投诉信（25 分钟压至 5 分钟，意味少用五分之四人手）时，Hinton 自认医疗属弹性需求，效率翻五倍便能消费五倍。前一个月他向《纽约时报》承认当年说宽、猜错时间，改口为「AI 加放射科医生」。</p>
+<p>LeCun 在 2018 年 3 月 NYU 演讲里立起另一条基准线。他借「蛋糕」比喻强调强化学习反馈太稀疏，只是樱桃，自监督预测才是蛋糕本体。</p>
 <blockquote><span class="en">Clearly the next revolution in AI will be unsupervised.</span><span class="zh">很显然，人工智能的下一场革命将会是无监督学习。</span><cite>— Yann LeCun · Obstacles to AI，2018 <a class="ts" href="https://www.youtube.com/watch?v=rAQ-0wTavfM&amp;t=2920s">[00:48:40]</a></cite></blockquote>
-<p>他押中了大方向。今天 LLM 的预训练以及视觉领域的 DINO、MAE，本质上都是自监督预测学习。同年他还准确质疑 Hinton 的胶囊网络只在 MNIST 手写数字上有效，尚未在 ImageNet 等大数据集上证明扩规模能力。不过他在同场演讲里把「家猫级智能」设为标杆 <a class="ts" href="https://www.youtube.com/watch?v=rAQ-0wTavfM&amp;t=2662s">[00:44:22]</a>，并押注 GAN 做像素级视频预测，这两条到 2026 年底仍旧大幅落后。</p>
-<p>Bengio 则走向另一端。他 2003 年的<a href="https://www.jmlr.org/papers/v3/bengio03a.html">神经语言模型论文</a>提前十四年押中分布式词向量与下一个词预测，破解维度灾难。然而等到语言理解的拐点临近时，他却低估了速度。</p>
+<p>这条押注精准命中。LLM 预训练与视觉 DINO、MAE 都属自监督预测；同场他准确点破胶囊网络仅在 MNIST 手写数字奏效，尚未在 ImageNet 等大数据集证明扩规模。但他引婴儿发育实验（两月懂物体恒常、五月懂支撑、八月懂重力），将「家猫级智能」设为标杆 <a class="ts" href="https://www.youtube.com/watch?v=rAQ-0wTavfM&amp;t=2662s">[00:44:22]</a>，并押注 GAN 像素级视频预测，至今仍大幅落后。</p>
+<p>Bengio 则偏在时钟另一端。他 2003 年的<a href="https://www.jmlr.org/papers/v3/bengio03a.html">神经语言模型论文</a>提前十四年押中词向量与下一词预测，破解维度灾难。可语言拐点逼近时，他却大幅低估速度。TED 里他回忆 2023 年 1 月，孙子 Clarence 玩着旧玩具，自己对着初代 ChatGPT 第一次意识到「发生得比我想的快」。</p>
 <blockquote><span class="en">Before ChatGPT, most of my colleagues and myself felt it would take many more decades before we would have machines that actually understand language.</span><span class="zh">在 ChatGPT 出现之前，我和大多数同行都觉得，距离机器真正理解语言还要再等好几十年。</span><cite>— Yoshua Bengio · DOAC，2025 <a class="ts" href="https://www.youtube.com/watch?v=zQ1POHiR8m8&amp;t=227s">[00:03:47]</a></cite></blockquote>
-<p>他同时补了一句，图灵当年以为懂语言就等于完蛋，其实今天机器在规划等维度仍明显落后。回看 2016 至 2022 年，Hinton 高估了单点感知对完整职业的冲击速度，Bengio 则低估了语言扩展律的拐点速度。</p>
-<h3 data-tts="095491f22b315bb0">架构路线：谁修正了 2017 年的判断</h3>
-<p>2017 年 9 月，Hinton 对 Axios 坦言对反向传播「深度怀疑」，称大脑显然不是这么工作的，甚至主张「全部推倒重来」，次月便发表<a href="https://arxiv.org/abs/1710.09829">胶囊网络论文</a>。但九年过去，反向传播叠加 Transformer 反而统治了前沿大模型工程。Hinton 在 2024 年 12 月的诺贝尔演讲里依旧坚持生物学层面的怀疑，认为未来人类弄懂大脑学习时，大概率会发现睡眠承担了避开反向路径的「去学习」功能，却不再要求工程界抛弃反传，等于把生物拟真与工程算力拆成了两笔账。</p>
-<p>LeCun 在 2026 年 11 月南洋理工讲座上，也对着听众做了次少见的二十年复盘。</p>
+<p>他紧接着补了句，图灵当年以为懂语言就追平人类智能，其实今天机器在规划上仍明显落后。2016 至 2022 年，Hinton 高估单点感知摧毁职业的速度，Bengio 低估了语言扩展律拐点。</p>
+
+<h3>架构路线：谁修正了 2017 年的判断</h3>
+<p>2017 年 9 月，Hinton 对 Axios 坦言对反向传播「深度怀疑」，称大脑显然不是这么学的，主张「全部推倒重来」，次月发表<a href="https://arxiv.org/abs/1710.09829">胶囊网络论文</a>。九年过去，反传叠加 Transformer 统领大模型。2024 年诺贝尔演讲里，他自嘲早年以为靠玻尔兹曼机拿生理学奖，却拿了物理学奖，并把堆叠受限玻尔兹曼机称为「历史酶」。他仍坚持睡眠「去学习」更近生物机制，却不再劝工程界弃用反传，把生物拟真与算力工程拆成两账。</p>
+<p>LeCun 在 2026 年 11 月南洋理工讲座做了次少见的二十年自审。</p>
 <blockquote><span class="en">I've been working on trying to get systems to learn to predict videos for the better part of the last 20 years and largely failing for the first 15 of those 20 years because I was using a generative model.</span><span class="zh">过去二十年的大半时间里，我都在试图让系统学会预测视频，前十五年基本都在失败，原因是一直在用生成式模型。</span><cite>— Yann LeCun · NTU IAS，2026 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=2297s">[00:38:17]</a></cite></blockquote>
-<p>转向潜空间联合嵌入预测后，<a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> 用逾 100 万小时网络视频与不到 62 小时无标注 Droid 机械臂数据，在 Something-Something v2 拿到 77.3% top-1，并在两座陌生实验室的 Franka 机械臂上实现零样本抓取。但同期 <a href="https://arxiv.org/abs/2506.09849">IntPhys 2</a> 基准考察物体恒常性、不可变性、时空连续性与实体性，前沿模型得分仍徘徊在随机线（50%）附近。这支撑了他对大模型天花板的坚持。</p>
+<p>现实视频充斥树叶抖动等随机细节，生成模型算不过来，转向潜空间联合嵌入才见起色。<a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> 凭逾百万小时视频与不到 62 小时无标注机械臂数据，在 Something-Something v2 获 77.3% top-1，并在两座陌生实验室完成 Franka 零样本抓取。但 <a href="https://arxiv.org/abs/2506.09849">IntPhys 2</a> 测物体恒常与时空连续性，前沿模型仍在 50% 随机线附近，支撑了他的天花板判断。</p>
 <blockquote><span class="en">We are not going to get to human-level AI by just scaling up LLMs. This is just not going to happen.</span><span class="zh">只靠扩大语言模型的规模，我们永远到不了人类级别的 AI。</span><cite>— Yann LeCun · Big Technology，2025 <a class="ts" href="https://www.youtube.com/watch?v=qvNCVYkHKfg&amp;t=1068s">[00:17:48]</a></cite></blockquote>
-<p>有趣的是，LeCun 的修正不止于此。他在 2025 年 Big Technology 里承认，两年前拿去考 ChatGPT 翻车的「左手松开一张纸会怎样」物理题，新模型已经答对了；到 2026 年底讲座里，他又明确肯定 LLM 在数学与编程两块跑通了递归自我改进，因为计算机能自动验证正误 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=7239s">[02:00:39]</a>。同一场问答中，他主动引用经济学里的杰文斯悖论，论证编程代理降本反而会推高软件工程师需求，顺手给 Hinton 的放射科失手补上了注脚。至于他筹建 AMI Labs 押注的可扩展世界模型，只能等 2028 至 2030 年开奖。</p>
-<h3 data-tts="71ea0048bdfe9993">能力曲线：2023 到 2026 的时间表</h3>
-<p>读 2023 年后的时间表必须核对首播日期。YouTube 上 2025 年 5 月发布的《60 Minutes》合集，里面 Hinton 的核心访谈其实首播于 <a href="https://www.cbsnews.com/news/artificial-intelligence-risks-dangers-geoffrey-hinton-60-minutes/">2023 年 10 月 8 日</a>。同一段节目里他回忆自己研究神经网络等了五十年才真正奏效，紧接着把推理倒计时拨到了五年。</p>
+<p>但他也在修正边界。2025 年 Big Technology 重测两年前答错的「左手松开一张纸会怎样」，新版 ChatGPT 已答对重力偏转；LeCun 承认答对了，但提醒后训练补丁填不满无穷长尾。2026 年底 NTU 问答中，他肯定 LLM 在数学与编程跑通自动验算的递归自我改进 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=7239s">[02:00:39]</a>，也松口 AI 研发本身可走代码闭环，只是纯搜索新架构代价高昂。同场他还引杰文斯悖论与 1950 年代编译器历史，称「基础编码已死，计算机科学更活了」，补上放射科失手的经济学注脚。</p>
+
+<h3>能力曲线：2023 到 2026 的时间表</h3>
+<p>核对时间表须看首播日。YouTube 2025 年 5 月发布的《60 Minutes》合集，Hinton 片段实为 <a href="https://www.cbsnews.com/news/artificial-intelligence-risks-dangers-geoffrey-hinton-60-minutes/">2023 年 10 月 8 日</a>首播。他回忆神经网络熬了五十年才奏效，现场敲进「蓝墙、白墙与一年后褪白的黄墙」难题，GPT-4 一秒提醒别刷黄墙以免色差，他直说自己都没料到，随即拨出五年倒计时。</p>
 <blockquote><span class="en">I think in 5 years time it may well be able to reason better than us.</span><span class="zh">我觉得五年之内，它的推理能力很可能就会超过我们。</span><cite>— Geoffrey Hinton · 60 Minutes（2023 首播）<a class="ts" href="https://www.youtube.com/watch?v=z8VPf7qmp4I&amp;t=580s">[00:09:40]</a></cite></blockquote>
-<p>按首播起算，这条期限落在 2028 年 10 月。到 2025 年 6 月 DOAC 访谈，他把全面超级智能放在更远区间。</p>
+<p>按首播起算，节点落在 2028 年 10 月。2025 年 6 月 DOAC 访谈中，他把全面超级智能推得更远。</p>
 <blockquote><span class="en">My guess is between 10 and 20 years we'll have superintelligence.</span><span class="zh">我猜大概十到二十年后，我们就会拥有超级智能。</span><cite>— Geoffrey Hinton · DOAC，2025 <a class="ts" href="https://www.youtube.com/watch?v=giT0ytynSqg&amp;t=2897s">[00:48:17]</a></cite></blockquote>
-<p>这指向 2035 至 2045 年。至于 2024 年 12 月 BBC 节目与 DOAC 上反复提到的 10% 至 20% 灭绝概率 <a class="ts" href="https://www.youtube.com/watch?v=giT0ytynSqg&amp;t=496s">[00:08:16]</a>，窗口长达三十年（至 2054），他直说是直觉粗估。2025 年 10 月上 Jon Stewart 节目时，他又判断常规脑力劳动会被替代，目前在初级编程与文档里已现苗头，但全经济总量远未结算。</p>
-<p>Bengio 则紧扣经验曲线。2025 年 5 月 TED 演讲里，他引用评估机构 METR <a href="https://arxiv.org/abs/2503.14499">当年 3 月论文</a>中软件任务 50% 成功率时长每七个月翻番的曲线做外推。</p>
+<p>这跨至 2035 至 2045 年。BBC 与 DOAC 里反复出现的 10% 至 20% 灭绝概率 <a class="ts" href="https://www.youtube.com/watch?v=giT0ytynSqg&amp;t=496s">[00:08:16]</a> 延至 2054 年，他明说是直觉粗估。2025 年 7 月皇家研究院演讲开场便是「今晚若睡得香，大概没听懂」，并引 Apollo 实验中模型自复制并盘算含糊转移视线的思维链。10 月上 Jon Stewart 节目，他称常规脑力劳动替代的时间窗会被急剧压缩。</p>
+<p>Bengio 则紧扣经验曲线。2023 年 3 月与三万余人联署暂停六个月公开信却无人停手，他在 2025 年 TED 坦言「没人暂停」，打趣「三明治的监管都比 AI 多」，并引 METR <a href="https://arxiv.org/abs/2503.14499">当年 3 月论文</a>每七个月翻番的斜率做外推。</p>
 <blockquote><span class="en">If you look at the curve that I showed, it would take about 5 years to reach human level.</span><span class="zh">顺着我刚才展示的那条曲线往外推，大约五年就能达到人类水平。</span><cite>— Yoshua Bengio · TED，2025 <a class="ts" href="https://www.youtube.com/watch?v=qe9QSCF-d88&amp;t=802s">[00:13:22]</a></cite></blockquote>
-<p>同年 6 月巴黎辩论里他补充说，数小时任务进步极快，「整天」级别还没到位，而在说服、黑客和生物武器阈值上已逐步逼近。此外 2025 年 12 月 DOAC 标题耸动地写着「只剩两年」，正文里他从未说过两年内出现 AGI，只谈「几年或一二十年」，主持人转述的 FT Live 说法也是约五年覆盖许多认知工作，实际锚点仍在 2030 年。转折落在 2026 年 11 月 20 日。METR <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">第四季度更新</a>报告称，在 TH1.1 与 TH2 合并套件上，倍增周期已缩至 3.61 个月（110 天），可验证子集摸到 27 小时；在 Al Zimmermann 优化竞赛里前沿模型中位排到人类第 96 至 98 百分位，但在中位数竞赛里仍有约四名顶尖人类领先，Budget NanoGPT 上代理拿到 15.7% 提速，仍逊于人工加 AI 协同刷出的 41%。同一份报告还发现，把任务改造成 RL 环境的生命周期成本每翻倍，有效时长约减半，慢反馈判断任务依然落后专家，模型裁判也会高估更强模型的产出。</p>
-<p>LeCun 依旧押得最慢。2024 年 3 月在 Lex #416 里，他把世界模型、记忆、推理与分层规划整合推到「至少十年甚至更久」<a class="ts" href="https://www.youtube.com/watch?v=5t1vTLU7s40&amp;t=7485s">[02:04:45]</a>。2025 年 3 月他又划出两条节点，两年内（2027 年 3 月前）绝不会出现靠扩规模达成的「数据中心里的天才国家」或人类级 LLM，可扩展世界模型则要三到五年。到 2026 年底第一个节点剩三个月，通用人类级 AI 确实未至；Bengio 在 2025 年 2 月发布的 <a href="https://arxiv.org/abs/2502.15657">Scientist AI</a> 非智能体安全路线同样刚起步。</p>
-<h3 data-tts="d9124677df1774a6">开放的尾端：没到期的押注怎么记账</h3>
-<p>三条泳道叠在一起，失手几乎同构，都是把子系统的局部斜率外推成全局落地日期。经受住时间考验的，反而是最贴近机制的窄断言，比如 2003 年神经语言模型、2018 年自监督范式与胶囊网络瓶颈。对于 2028 年推理超人类、2030 年岗位冲击、2034+ 完整 AMI 和 2054 年尾端风险，严谨的做法不是在 2026 年底宣判谁错，而是拆解成可测里程碑，盯住规培名额、FDA 自主而非辅助审批占比、IntPhys 2 直觉物理分以及高生命周期成本任务时长，随新数据滚动更新概率。</p>
-<h2 data-tts="339fe268b2f188c3">分歧从哪一步叉开</h2>
-<p>三人读着同一批 arXiv 论文，时间表却差出量级，分叉点就在第一步，他们手里的温度计不是同一把。Hinton 和 Bengio 测量的是高杠杆能力阈值与不可逆尾端。一旦模型在推理、代码、攻防上跨线且能原样复制权重，哪怕出事概率只有 10% 至 20%，理性选择也是立刻呼吁监管并推进 Scientist AI，而不是干等十年事后对账。LeCun 测量的则是物理样本效率与跨分布泛化，只要机器在 IntPhys 2 里还贴着随机线徘徊，再厉害的编程代理也只能算偏科生。METR 2026 年 11 月报告恰恰把两把尺子的读数印在同一页，可验证优化每 3.6 个月翻番，慢反馈判断却步履维艰。</p>
-<h2 data-tts="f6447e4ee4ca7f43">边界</h2>
+<p>同年巴黎辩论中他补充，数小时任务进步神速，「整天」级别尚未到位，但说服、黑客与生物武器阈值已逼近。2025 年 12 月 DOAC 标题耸动地写「只剩两年」，正文里他只说「几年或一二十年」，将现状形容为「锯齿状智能」——能过博士考，规划却像六岁小孩；主持人转述的 FT Live 亦是约五年覆盖许多认知工作，锚点仍在 2030 年。</p>
+<p>转折落在 2026 年 11 月 20 日。METR <a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">第四季度更新</a>报告称，合并套件倍增周期缩至 3.61 个月（110 天），可验证子集达 27 小时；Al Zimmermann 优化竞赛前沿模型中位达 96 至 98 百分位，但中位数场次仍约有四名人类领先，Budget NanoGPT 代理提速 15.7%，仍逊于人机协同的 41%。报告亦指 RL 环境生命周期成本每翻倍有效时长约减半，慢反馈落后专家，裁判高估强者。</p>
+<p>LeCun 依旧押得最慢。2024 年 Lex #416 把整合世界模型与分层规划推到「至少十年甚至更久」<a class="ts" href="https://www.youtube.com/watch?v=5t1vTLU7s40&amp;t=7485s">[02:04:45]</a>。2025 年 3 月他赌两年内绝无「天才国家」式人类级 LLM（2027 年 3 月到期，至 2026 年底仍成立），可扩展世界模型则需三至五年。Bengio 2025 年 2 月提出的 <a href="https://arxiv.org/abs/2502.15657">Scientist AI</a> 及 6 月创立的非营利组织 LawZero 同样刚起跑。</p>
+
+<h3>开放的尾端：没到期的押注怎么记账</h3>
+<p>三条泳道叠在一起看，早年失手几乎同构，都是把局部斜率外推成全局落地日期；经住时间的反而是贴近机制的窄断言，如神经语言模型、自监督范式与胶囊网络瓶颈。对 2027 年后的开放窗口，不妨拆成三张可证伪的里程碑卡，按期核账。</p>
+<p>2027 至 2028 年先结两笔。LeCun 的「两年内无人类级 LLM」（2027 年 3 月）与 Hinton 的「五年推理超人类」（2028 年 10 月），不能再看单道智力题，而要盯高生命周期成本任务的独立时长是否追平人类专家，以及模型能否走出自动验算域实现泛化。</p>
+<p>2030 年迎来三方交汇，同时覆盖 Bengio 的五年曲线外推、FT Live 岗位判断与 LeCun 的可扩展世界模型窗口。届时核心观测有三张硬表，即美国诊断放射科规培名额是否跌破千席、FDA 获批器械里自主决策而非辅助审批占比是否跃升，以及 IntPhys 2 能否远超 50% 随机线。</p>
+<p>最远窗口延至 2034+ 与 2054 年，涵盖完整 AMI、超级智能区间与三十年灭绝直觉。这类命题难凭单一年度指标裁决，只能追踪前置工程信号，包括非智能体 Scientist AI 能否落地成实用护栏，以及长程自主代理在沙箱外的真实失控频率。</p>
+
+<h2>分歧从哪一步叉开</h2>
+<p>三人读着同一批 arXiv 论文，时间表却相差整整一个量级。大众叙事常把这归结为乐观与悲观的性格之争，其实分叉发生在第一步，他们手里的温度计根本不是同一把。</p>
+<p>Hinton 和 Bengio 测量的是高杠杆能力阈值与不可逆尾端。在 Hinton 眼里，数字克隆能靠权重复制在几秒内同步数万亿比特经验，远超人类每句约一百比特的语言蒸馏。一旦系统在推理、代码与攻防上越线，哪怕出事概率只有直觉里的 10% 至 20%，乃至 Bengio 说的 0.1%，理性选择也是立刻推动监管与 LawZero 路线，而不是等十年后再来给 Brier 分数结账。对他们而言，「会不会失控」的优先级远高于「平均哪年普及」。</p>
+<p>LeCun 测量的则是物理世界的样本效率与跨分布泛化。在他算的带宽账里，四岁小孩醒着一万六千小时，经视神经吸收约 10 的 14 次方字节感官流，量级几乎等同当今最大 LLM 读完的文本，却自然学会重力、惯性与物体恒常；而 LLM 读完需人类四十万年才能看完的文字，遇上 IntPhys 2 却仍贴着随机线徘徊。从这把尺子看，数学与编程再强也只是偏科生。</p>
+<p>Bengio 提出的「锯齿状智能」和 METR 2026 年 11 月报告，恰好把两把温度计的读数并排印在同一页上。可验证优化每 3.61 个月翻倍，慢反馈判断却停滞不前。正因能力前沿呈锯齿状，每派都能在自己那半边握着硬证据，外推结论也就南辕北辙。若不事先写死共享验收标准，光靠时间推移并不会自动逼出共识；哪怕再过五年，每当旧基准被刷满，双方都能合法地把球门再往后挪十米。</p>
+
+<h2>边界</h2>
 <div class="claim">
 <p class="said">「人们现在就应该停招放射科医生了。五年之内，深度学习显然会超过人类医生。」—— Hinton，CDL，2016</p>
 <p class="verdict">与证据相反</p>
-<p>2014 至 2023 年美国放射科医生增 17.3%，HRSA 预计 2038 年充足率仍仅 90%；2026 年 NRMP 诊断放射科名额升至 1,241 个、匹配率 97.6%。FDA 1,295 款放射科 AI 中 96% 为辅助器械，PRAIM 亦全程保留人工双读片，Hinton 2025 年亦改口为「AI 加医生」。</p>
+<p>临床人力与培训曲线全线走高。ACR 2026 年报告显示 2014 至 2023 年美国放射科医生增 17.3%，诊所合并降 14.7%，年流失率由 1.1% 升至 2.5%，HRSA 预计 2038 年充足率仍仅 90%。NRMP 2026 年诊断规培名额达 1,241 个（匹配率 97.6%），介入扩至 238 个，申请者 1,741 人仍高于名额。FDA 清单 1,295 款放射科器械中 96% 为 510(k) 辅助工具，PRAIM 463,094 人筛查亦全程保留人工双读片，Hinton 2025 年 5 月亦改口为「AI 加放射科医生」。</p>
 </div>
 <div class="claim">
 <p class="said">「顺着我刚才展示的那条曲线往外推，大约五年就能达到人类水平。」—— Bengio，TED，2025</p>
 <p class="verdict">有据，但说宽了</p>
-<p>指数增长有硬证据，METR 2026 年 11 月将合并任务时长倍增缩至 3.61 个月、可验证子集达 27 小时。但外推为「人类水平」丢掉了限制条件，生命周期成本翻倍使有效时长约减半，开放判断仍落后专家，整体复合能力指数也未见强加速。</p>
+<p>指数增长本身有硬数据支撑。METR 2026 年 11 月把 TH1.1 与 TH2 合并套件的倍增周期从 7 个月缩至 3.61 个月（110 天），可验证子集摸到 27 小时，优化竞赛达人类 96 至 98 百分位。但直线外推至「人类水平」抹平了关键前提，Budget NanoGPT 单代理提速 15.7% 仍逊于人机协同的 41%，RL 环境生命周期成本每翻倍有效时长约减半，慢反馈判断落后专家，模型裁判高估强模型，整体复合能力指数亦未见强加速。</p>
 </div>
-<h2 data-tts="4bcd023ac635815c">越界 · 跨学科的联想</h2>
+
+<h2>越界 · 跨学科的联想</h2>
 <div class="crossx"><ul>
-<li><b>预测学 · Tetlock 与 Brier 分数</b>：Tetlock 的良好判断项目给预测打分，前提是事先写死截止日期与裁判规则。「停招放射科」能查 NRMP 名额直接结账，而「超级智能」或「人类级推理」连验收标准都没统一，注定有一半账本没法计分。</li>
-<li><b>经济史 · Paul David 电气化时滞</b>：Paul David 1990 年指出，工厂从蒸汽动力换到电动机花了约四十年，因为厂房、流程与组织架构须全部重写。放射科那 1,295 款器械没变成裁员潮，正是卡在 PACS 集成、法律责任与医保支付这些慢变量上。</li>
-<li><b>风险理论 · Taleb 破产边界</b>：Nassim Taleb 反复强调，一旦单次失败会触及不可逆的破产边界，靠长期平均频率校准就彻底失效。这解释了为何 Hinton 和 Bengio 愿凭 10% 至 20% 的直觉概率就公开推进安全护栏，而不是等 2035 年看结果。</li>
-<li><b>测量理论 · Goodhart 定律</b>：当测量指标变成优化目标，它就不再可靠。METR 2026 年 11 月坦承，廉价可容器化的强化学习训练环境与外部评测高度重叠，很容易高估模型在真实开放工程任务中的泛化水平。</li>
+<li><b>预测学 · Tetlock 与 Brier 分数</b>：Tetlock 的良好判断项目能给专家打分，前提是事先写死截止日期与客观裁判源。「停招放射科」对着 NRMP 表格一查便知对错，连改口日期都清清楚楚；而「超级智能」「人类级推理」缺少统一判据，只要概念仍能随技术进展重新定义，这半本账单在方法论上就永远无法结清，甚至难区分修正与挪球门。</li>
+<li><b>经济史 · Paul David 电气化时滞</b>：Paul David 在 1990 年指出，工厂从蒸汽轴换到电动机耗去约四十年，因为厂房动线、分工与计薪须整套重写。放射科那 1,295 款 FDA 器械没触发裁员潮，恰恰卡在 PACS 集成、医疗责任归属与医保按项付费这些慢变量上，算法速度永远跑不过制度重构。</li>
+<li><b>风险理论 · Taleb 破产边界与涡轮机隐喻</b>：Nassim Taleb 强调，一旦单次失败会触及不可逆的破产边界，靠长期平均频率校准就彻底失灵，这解释了 Hinton 与 Bengio 为何愿凭直觉概率推进预防原则。反过来，LeCun 在 Lex #416 里拿喷气涡轮机安全反驳「一错即亡」，认为复杂工程本就是靠数十年迭代试错磨出来的。</li>
+<li><b>测量理论 · Goodhart 定律</b>：当指标变成优化目标，它就会迅速丧失测量价值。METR 2026 年 11 月坦言，便宜可容器化的强化学习训练环境与外部评测高度重叠，极易在榜单上制造繁荣假象，却掩盖模型面对真实开放工程时泛化乏力的短板。</li>
 </ul></div>
-<h2 data-tts="55fc93ea1bcfe6bd">十条要点</h2>
+
+<h2>十条要点</h2>
 <ol class="takeaways">
 <li>Hinton 在 2016 年建议停招放射科医生，称五年内深度学习将全面超过人类影像医生。</li>
 <li>十年后美国放射科医生反增 17.3%，2026 年诊断规培名额升至 1,241 个且匹配率达 97.6%。</li>
-<li>截至 2026 年 9 月 FDA 收录 1,709 款医疗 AI，约 76% 属放射科且大多走 510(k) 辅助审批。</li>
-<li>德国 PRAIM 研究中 AI 辅助双人读片提高乳腺癌检出率，但全程保留了放射科医生把关。</li>
-<li>Hinton 在 2017 年主张弃用反传并推胶囊网络，后续九年却由反传叠加 Transformer 主导。</li>
-<li>LeCun 2018 年押中自监督学习与胶囊网络瓶颈，却承认像素视频预测路线走偏十五年。</li>
-<li>LeCun 把完整 AMI 推到 2034 年后，并承认 LLM 在可自动验证的数学和编程领先。</li>
-<li>Bengio 2003 年押中神经语言模型，却在 ChatGPT 前误判机器理解语言还需数十年。</li>
-<li>METR 2026 年测得可验证任务时长倍增缩至 3.6 个月，同时证实开放判断任务仍落后专家。</li>
-<li>分歧源于尺子不同，Hinton 与 Bengio 紧盯尾端风险，LeCun 紧盯物理样本效率与泛化。</li>
+<li>截至 2026 年 9 月 FDA 收录 1,709 款医疗 AI，约 76% 属放射科且 96% 走辅助审批。</li>
+<li>德国 PRAIM 研究中 AI 辅助双人读片提高检出率，但全程保留人工把关且过度诊断未定论。</li>
+<li>Hinton 在 2017 年主张弃用反传押注胶囊网络，九年后却把生物拟真与工程算力拆账。</li>
+<li>LeCun 2018 年押中自监督学习与胶囊网络瓶颈，2026 年坦承像素视频预测走偏十五年。</li>
+<li>LeCun 把完整 AMI 推至 2034 年后，但承认 LLM 在可自动验算的数学和编程领先。</li>
+<li>Bengio 2003 年押中神经语言模型，却在 ChatGPT 前误判理解语言仍需数十年。</li>
+<li>METR 2026 年测得可验证时长倍增缩至 3.61 个月，同时证实开放判断仍落后专家。</li>
+<li>三人分叉源自温度计不同，两派紧盯不可逆尾端，一派紧盯物理样本效率与泛化。</li>
 </ol>
-<h2 data-tts="694b5701f6a75641">出处</h2>
+
+<h2>出处</h2>
 <ul class="reads">
 <li><span class="t"><a href="https://www.youtube.com/watch?v=2HMPRXstSvQ">CDL：Geoff Hinton on Radiology（2016）</a></span><span class="d">停招放射科医生与五年期限的原始公开录像。</span></li>
-<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7330174/">Grossberg 2020</a> · <a href="https://arxiv.org/abs/1710.09829">Capsules（arXiv:1710.09829）</a></span><span class="d">逐字引述 Hinton 2017 年 Axios 采访反传原话，并附胶囊网络原论文。</span></li>
-<li><span class="t"><a href="https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/radiologist-shortage-work-force-update">ACR Bulletin 2026</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/">PRAIM（Nature Medicine 2025）</a></span><span class="d">美国放射科人力增长 17.3% 及德国 46 万人乳腺筛查数据。</span></li>
-<li><span class="t"><a href="https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices">FDA AI 器械清单</a> · <a href="https://socket.health/data/fda-ai-medical-devices/">Socket Health 拆解</a></span><span class="d">截至 2026 年 9 月底 1,709 款获批设备、放射科占比与 510(k) 统计。</span></li>
-<li><span class="t"><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR 2026 Q4 能力更新</a> · <a href="https://arxiv.org/abs/2503.14499">METR 2025 论文</a></span><span class="d">7 个月与 3.61 个月倍增曲线、专家对比及生命周期成本惩罚依据。</span></li>
-<li><span class="t"><a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> · <a href="https://arxiv.org/abs/2506.09849">IntPhys 2</a> · <a href="https://arxiv.org/abs/2502.15657">Scientist AI</a></span><span class="d">支撑潜空间抓取、直觉物理 50% 瓶颈与非智能体安全路线的核心论文。</span></li>
+<li><span class="t"><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC7330174/">Grossberg 2020</a> · <a href="https://arxiv.org/abs/1710.09829">Capsules（arXiv:1710.09829）</a></span><span class="d">逐字引述 Hinton 2017 年 Axios 反传原话与胶囊论文。</span></li>
+<li><span class="t"><a href="https://www.acr.org/Clinical-Resources/Publications-and-Research/ACR-Bulletin/2026/radiologist-shortage-work-force-update">ACR Bulletin 2026</a> · <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC11922743/">PRAIM（Nature Medicine 2025）</a></span><span class="d">美国放射科人力增长 17.3% 及德国 46 万人筛查数据。</span></li>
+<li><span class="t"><a href="https://www.fda.gov/medical-devices/super-intelligence-enabled-medical-devices/list-super-intelligence-enabled-medical-devices">FDA AI 器械清单</a> · <a href="https://socket.health/data/fda-ai-medical-devices/">Socket Health 拆解</a></span><span class="d">1,709 款获批设备、放射科占比与 510(k) 统计。</span></li>
+<li><span class="t"><a href="https://metr.org/blog/2026-11-20-q4-2026-capability-update/">METR 2026 Q4 能力更新</a> · <a href="https://arxiv.org/abs/2503.14499">METR 2025 论文</a></span><span class="d">7 个月与 3.61 个月倍增曲线、专家对比与成本惩罚。</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2506.09985">V-JEPA 2</a> · <a href="https://arxiv.org/abs/2506.09849">IntPhys 2</a> · <a href="https://arxiv.org/abs/2502.15657">Scientist AI</a></span><span class="d">潜空间抓取、直觉物理 50% 瓶颈与非智能体安全路线。</span></li>
 </ul>
+
 <footer>AI 教父们的分歧专题 · 对照读 Hinton、LeCun 与 Bengio · 写于 2026-12-27</footer>
 </div>
-<script src="https://hub.cissychen.com/comments.js" defer></script>
-<script src="https://hub.cissychen.com/search.js" defer></script>
-<script src="https://hub.cissychen.com/index-button.js" defer></script>
-<script src="https://hub.cissychen.com/i18n-tts.js" defer></script>
-<script src="https://hub.cissychen.com/lightbox.js" defer></script>
 </body></html>
