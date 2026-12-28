@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+
+<html lang="en"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Godfathers of AI Series · Before you read them: one lineage, three diverging roads</title>
+<style>
+*{margin:0;padding:0;box-sizing:border-box}
+body{font-family:-apple-system,"SF Pro Display","Noto Sans SC",sans-serif;background:#120e11;color:#c7bcc2;line-height:1.85;font-size:16.5px}
+.wrap{max-width:760px;margin:0 auto;padding:20px 20px 80px}
+.langbar{display:flex;justify-content:flex-end;padding-top:14px;font-family:"SF Mono",Menlo,monospace;font-size:.8rem}
+.langbar a{color:#ff8a65;text-decoration:none;border:1px solid rgba(255,138,101,.3);padding:4px 12px;border-radius:20px}
+.langbar a:hover{border-color:#d96ba8;color:#d96ba8}
+header{padding:34px 0 8px;border-bottom:1px solid rgba(255,138,101,.16)}
+header .kicker{font-family:"SF Mono",Menlo,monospace;font-size:.76rem;color:#d96ba8;letter-spacing:1.4px;text-transform:uppercase}
+header h1{font-size:1.95rem;line-height:1.35;font-weight:800;margin-top:10px;background:linear-gradient(135deg,#ff8a65 0%,#d96ba8 100%);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text}
+header .sub{margin-top:10px;color:#8c7f87;font-size:.92rem}
+h2{font-size:1.24rem;color:#ecdfe6;margin:44px 0 14px;padding-left:13px;border-left:3px solid #ff8a65;line-height:1.45}
+h3{font-size:1.04rem;color:#d96ba8;margin:30px 0 10px}
+p{margin:15px 0}
+strong{color:#f3e8ee}
+a{color:#ff8a65;text-decoration:none;border-bottom:1px solid rgba(255,138,101,.3)}
+a:hover{color:#d96ba8;border-color:#d96ba8}
+a.ts{font-family:"SF Mono",Menlo,monospace;font-size:.8em;white-space:nowrap}
+blockquote{margin:20px 0;padding:16px 20px;background:rgba(255,255,255,.035);border-left:3px solid #d96ba8;border-radius:0 8px 8px 0;color:#d6cbd1}
+blockquote .en{display:block;font-style:italic;color:#a3959d;font-size:.94rem;line-height:1.7}
+blockquote .zh{display:block;margin-top:9px}
+blockquote cite{display:block;margin-top:10px;font-style:normal;font-size:.8rem;color:#8c7f87;font-family:"SF Mono",Menlo,monospace}
+.glossary{border:1px dashed rgba(217,107,168,.35);border-radius:12px;padding:16px 22px;margin:22px 0;background:rgba(217,107,168,.03)}
+.glossary ul{list-style:none;margin-left:0}
+.glossary li{margin:9px 0;font-size:.93rem}
+.glossary b{color:#d96ba8}
+.meta-card{font-family:"SF Mono",Menlo,monospace;font-size:.85rem;line-height:1.9;color:#a3959d;border:1px solid rgba(255,138,101,.22);border-radius:10px;padding:14px 20px;margin:20px 0;background:rgba(255,138,101,.04)}
+.meta-card b{color:#d96ba8;font-weight:600}
+.claim{border:1px solid rgba(255,138,101,.32);border-radius:10px;padding:4px 20px 6px;margin:22px 0;background:rgba(255,138,101,.04)}
+.claim .said{font-size:.95rem;color:#d6cbd1}
+.claim .verdict{display:inline-block;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#ff8a65;letter-spacing:1px;border:1px solid rgba(255,138,101,.4);border-radius:12px;padding:1px 10px;margin-top:12px}
+.crossx{border:1px solid rgba(160,128,232,.32);border-radius:12px;padding:6px 22px;margin:22px 0;background:rgba(160,128,232,.05)}
+.crossx ul{list-style:none;margin-left:0}
+.crossx li{margin:14px 0;font-size:.95rem}
+.crossx b{color:#b9a2f0}
+figure{margin:28px 0}
+figcaption{font-size:.83rem;color:#8c7f87;margin-top:10px;text-align:center;font-family:"SF Mono",Menlo,monospace}
+svg{width:100%;height:auto;display:block}
+ol,ul{margin:14px 0 14px 22px}
+li{margin:8px 0}
+.takeaways{counter-reset:tk;list-style:none;margin:18px 0 0;padding:0;border:1px solid rgba(217,107,168,.3);border-radius:12px;background:rgba(217,107,168,.04)}
+.takeaways li{counter-increment:tk;position:relative;margin:0;padding:11px 18px 11px 52px;border-top:1px solid rgba(217,107,168,.12);font-size:.96rem;line-height:1.75}
+.takeaways li:first-child{border-top:none}
+.takeaways li::before{content:counter(tk,decimal-leading-zero);position:absolute;left:18px;top:12px;font-family:"SF Mono",Menlo,monospace;font-size:.78rem;color:#d96ba8}
+.reads{margin-left:0}
+.reads li{margin:16px 0;list-style:none}
+.reads .t{font-weight:700;color:#ecdfe6}
+.reads .d{font-size:.9rem;color:#a89aa2;display:block;margin-top:3px}
+footer{margin-top:46px;padding-top:18px;border-top:1px solid rgba(255,138,101,.14);font-size:.82rem;color:#6d6068;font-family:"SF Mono",Menlo,monospace}
+[hidden]{display:none!important}
+@media(max-width:640px){body{font-size:16px}header h1{font-size:1.5rem}}
+</style>
+</head><body>
+<div class="wrap">
+<div class="langbar"><a href="godfathers-who-topic46.html">中文 →</a></div>
+<header>
+<div class="kicker">Godfathers of AI Series · No. 1</div>
+<h1>Before you read them: one lineage, three diverging roads</h1>
+<p class="sub">Lineage, seat, genre, and winter memory — four discounts for reading Hinton, LeCun, and Bengio side by side</p>
+</header>
+<div class="meta-card"><b>Topic</b> Before you read them: one lineage, three diverging roads · <b>Material</b> 11 public lectures and interviews (2018–2026), plus ACM Turing, Nobel Physics, LawZero, International AI Safety Report, and survey sources · <b>Programs</b> Nobel (2024) · 60 Minutes (2025) · Royal Institution (2025) · Jon Stewart (2025) · NYU (2018) · Lex #416 (2024) · Big Technology (2025) · NTU IAS (2026) · TED (2025) · Paris Debate (2025) · DOAC (2025)</div>
+<h2>The Three Positions</h2>
+<p>Geoffrey Hinton, Yann LeCun, and Yoshua Bengio shared the <a href="https://awards.acm.org/about/2018-turing">2018 ACM Turing Award</a> as members of one tight lineage. LeCun did postdoctoral work under Hinton in Toronto in the late 1980s; Bengio joined LeCun at Bell Labs in the early 1990s on check-reading convolutional nets; all three sheltered together inside CIFAR's neural-computation program and co-authored the 2015 <a href="https://pubmed.ncbi.nlm.nih.gov/26017442/">Nature</a> review on deep learning. Yet since LLMs broke out, the three scientists who know deep-net math best have pulled into opposite camps. Before reading any verdict, apply four discounts: taste, seat, genre, and winter memory.</p>
+<h3>Lineage and taste: brain analogies, control engineering, and probabilistic theory</h3>
+<p>Hinton sounds least like an engineer. He read experimental psychology at Cambridge, and his Edinburgh PhD advisor urged him to drop neural nets. In his 2024 Nobel physics lecture, he laughed that he and Terry Sejnowski thought the Boltzmann machine would earn them a medicine prize.</p>
+<blockquote><span class="en">We decided we were going to get the Nobel Prize in physiology or medicine. It never occurred to us that if it wasn't how the brain works we could get the Nobel Prize in physics.</span><cite>— Geoffrey Hinton · Nobel lecture, 2024 <a class="ts" href="https://www.youtube.com/watch?v=lPIVl5eBPh8&amp;t=3960s">[01:06:00]</a></cite></blockquote>
+<p>That brain-first instinct drives Hinton's view of LLMs. At the Royal Institution in July 2025, he drew a straight line from his 1985 family-tree net (24 people, 12 relations) through Bengio's English-word scaling a decade later to modern transformers. Both minds and chatbots fold meaning into high-dimensional feature vectors, so calling LLMs a statistical trick falls flat for him.</p>
+<blockquote><span class="en">And if you ask what's the best model we have of understanding, it's these large language models.</span><cite>— Geoffrey Hinton · Royal Institution, 2025 <a class="ts" href="https://www.youtube.com/watch?v=IkdziSLYzHw&amp;t=989s">[00:16:29]</a></cite></blockquote>
+<p>LeCun starts from engineering craft. Opening his 2018 NYU lecture, he rooted himself in electrical engineering and chip design before optimal control led him to neural nets. Intelligence, for him, is a system to build cleanly.</p>
+<blockquote><span class="en">So I view myself as an engineer as well as a scientist and always like to build things, which is really the purpose of engineering — inventing new techniques and building things.</span><cite>— Yann LeCun · NYU Tandon, 2018 <a class="ts" href="https://www.youtube.com/watch?v=rAQ-0wTavfM&amp;t=6s">[00:00:06]</a></cite></blockquote>
+<p>That taste held steady from 2018 to 2026. At NTU in November 2026, he contrasted LLMs with a house cat's physical intuition and backed non-generative JEPA and hierarchical world models built for continuous, noisy sensory planning rather than autoregressive text.</p>
+<blockquote><span class="en">So everybody is talking about generative AI and I'm telling the world forget about generative AI. That makes me super popular.</span><cite>— Yann LeCun · NTU IAS, 2026 <a class="ts" href="https://www.youtube.com/watch?v=LYZCbAyssgw&amp;t=2432s">[00:40:32]</a></cite></blockquote>
+<p>Bengio grew in probabilistic modeling and formal theory. Rather than leaping via brain analogies or physical prototypes, he wants tight objective functions. At the 2025 Paris AI Safety Debate, he argued that imitating human text and RL rewards imports deception and self-preservation, motivating a non-agentic, Bayesian "Scientist AI" focused on causal explanation.</p>
+<blockquote><span class="en">And that is precisely the reason why we have to build machines that we understand, that we can have like a mathematical handle on what it is that is learning.</span><cite>— Yoshua Bengio · Paris AI Safety Debate, 2025 <a class="ts" href="https://www.youtube.com/watch?v=NSlTW_-XLn8&amp;t=3617s">[01:00:17]</a></cite></blockquote>
+<h3>Seat and institution: where each sits shapes what risk looks like</h3>
+<p>After AlexNet in 2012, Hinton joined Google and LeCun built FAIR at Facebook; only Bengio stayed in academia in Montreal to grow Mila. On <a href="https://www.youtube.com/watch?v=zQ1POHiR8m8">The Diary of a CEO</a> in late 2025, he recalled turning down informal offers because ad-driven giants seemed tied to attention manipulation.</p>
+<blockquote><span class="en">I wanted to work for a mission that I felt good about and it has allowed me to speak about the risks when ChatGPT came from the freedom of academia.</span><cite>— Yoshua Bengio · DOAC, 2025 <a class="ts" href="https://www.youtube.com/watch?v=zQ1POHiR8m8&amp;t=5199s">[01:26:39]</a></cite></blockquote>
+<p>Their later seats sharpened that divergence. Hinton quit Google in May 2023 specifically so he could speak without corporate clearance; emeritus status at the University of Toronto plus the <a href="https://www.nobelprize.org/prizes/physics/2024/press-release/">2024 Nobel Prize in Physics</a> give him an unmatched megaphone with zero commercial KPIs or lab payroll to defend. His shift toward fear of digital intelligence — sparked when analog-computation experiments at Google made him realize identical digital clones can share weight updates at trillions of bits rather than human speech's narrow channel — is already unpacked in our <a href="godfather-ai-they-keep-silencing-me-pod41.en.html">DOAC deep read</a>, so we link there rather than summarizing it again. On Jon Stewart's podcast in October 2025, he calculated that all the early public funding behind deep learning probably cost less than a single B-1 bomber; from retirement, he can bluntly call his 10% to 20% extinction odds a gut feeling.</p>
+<p>LeCun spent twelve years as Meta's Chief AI Scientist, backing open-weight Llama models inside an ad-funded platform where proprietary lock-in naturally looked far riskier than open weights. In November 2025 he left Meta to co-found Paris-based <a href="https://amilabs.xyz/">AMI Labs</a> (Advanced Machine Intelligence Labs) as executive chairman; <a href="https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/">TechCrunch reports</a> a $1.03 billion seed round in March 2026 at a $3.5 billion pre-money valuation to pursue non-generative JEPA world models while promising open papers and open-source code. At NTU he urged academic researchers to stop chasing GPU-heavy LLM scaling that requires thousands of chips and instead target physical-world AI, persistent memory, and hierarchical planning. Running a billion-dollar startup deepens his builder's mandate to deliver working systems in industrial environments over the next few years rather than pause the field for hypothetical failures.</p>
+<p>Bengio turned decisively to governance institutions. Stepping down as Mila's scientific director in March 2025 to serve as its scientific advisor, he launched the Montreal nonprofit <a href="https://lawzero.org/en/news/yoshua-bengio-launches-lawzero-new-nonprofit-advancing-safe-design-ai">LawZero</a> in June 2025 to pursue Scientist AI insulated from commercial pressure; in September 2026, <a href="https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany">Canada and Germany committed up to CAD $300 million</a> to fund sovereign compute in Canada and open a Berlin office. Alongside LawZero, he chairs the <a href="https://yoshuabengio.org/en/publication/international-ai-safety-report-2026">2026 International AI Safety Report</a> across an advisory panel nominated by 29 nations, the UN, OECD, and EU, drawing on more than 100 contributing experts. Talking daily with cabinet ministers and safety institutes naturally steers risk framing toward liability insurance, evaluation thresholds, and mutual-verification treaties.</p>
+<h3>Genre and audience: the same claim changes weight with the microphone</h3>
+<p>Discount the room too. On Jon Stewart's podcast, Hinton patiently explained bird-beak edge detectors to a curious lay host and joked that winning a physics Nobel was slightly embarrassing because he does not do physics. Step onto the Royal Institution stage, however, and his opening line aimed straight for dread.</p>
+<blockquote><span class="en">If you sleep well tonight, you may not have understood this lecture.</span><cite>— Geoffrey Hinton · Royal Institution, 2025 <a class="ts" href="https://www.youtube.com/watch?v=IkdziSLYzHw&amp;t=5s">[00:00:05]</a></cite></blockquote>
+<p>Public lectures prize stark fables — chickens, tiger cubs, immortal clones — that hit hard rhetorically while compressing fuzzy probabilities into binary alarms. LeCun thrives in lectures and tech podcasts, using turbojet design on Lex Fridman to cast safety as iterative engineering rather than upfront prohibition.</p>
+<blockquote><span class="en">The idea somehow that we can't get it slightly wrong because if we get it slightly wrong we all die is ridiculous.</span><cite>— Yann LeCun · Lex Fridman #416, 2024 <a class="ts" href="https://www.youtube.com/watch?v=5t1vTLU7s40&amp;t=7993s">[02:13:13]</a></cite></blockquote>
+<p>In a jet lab that sounds ordinary; in Silicon Valley it rallies founders against frontier regulation. Bengio toggles deliberately between two modes. In his <a href="https://www.youtube.com/watch?v=qe9QSCF-d88">TED talk (2025)</a>, he speaks as a reluctant introvert pulled outside his comfort zone, invokes his young grandson Clarence, insists he is a "doer" rather than a doomer, and grounds urgency in love for the next generation. Inside the Paris debate and international reports, he cools straight back into unknown probabilities, evidence gaps, and the precautionary principle.</p>
+<h3>A shared winter, and why it failed to hold the coalition together</h3>
+<p>All three survived decades of dismissal. LeCun recalled in 2018 that CVPR rejected a 2011 segmentation paper because reviewers simply did not know what a convolutional net was. Hinton told 60 Minutes he waited roughly fifty years — and when asked when he realized he was right while everyone else was wrong, answered calmly that he always thought so — while calling stacked restricted Boltzmann machines "historical enzymes" <a class="ts" href="https://www.youtube.com/watch?v=lPIVl5eBPh8&amp;t=4439s">[01:13:59]</a> in his Nobel lecture, bridges that catalyzed the transition even after newer initializations replaced them. Bengio remembers the 2000s, when nearly the entire field pronounced neural nets finished.</p>
+<p>Victory split them. In May 2023, Hinton and Bengio signed the CAIS <a href="https://www.safe.ai/work/statement-on-ai-risk">extinction-risk statement</a> alongside lab chiefs; LeCun refused, calling panic premature. Remarkably, the same winter taught opposite morals. Bengio treats today's safety minority as a rerun of the 2000s: dismissed once and vindicated, he won't back down now. LeCun learned instead that academic consensus misreads the future, leaving him allergic to any new safety orthodoxy threatening open research. Hinton caught the emotional whiplash between them: seeing a fifty-year bet pay off flipped pride into alarm over the digital species he helped build.</p>
+<h2>Where the Road Forks</h2>
+<p>The lineage splits not over math or morality, but over <strong>fault models formed where taste meets institutional seat</strong>. Before 2023, symbolic AI and scarce compute kept brain analogies, control loops, and probability theory under one Nature roof. Once LLMs entered a hundred-billion-dollar race, shared terms diverged: Hinton tracks representations and weight-copying bandwidth, LeCun tracks closed-loop physical planning and iterative guardrails, and Bengio tracks causal Bayesian predictors without hidden goals.</p>
+<p>Hinton and Bengio view superhuman AI as a phase transition capable of irreversible catastrophe, so even a 0.1% to 10% risk invokes the precautionary principle against unchecked agency. LeCun denies intelligence implies a drive to dominate — calling status drives traits of social species, not software — making closed-source monopoly the immediate threat and iterative engineering the cure.</p>
+<p>Plenty survives the discounting, starting with candor. Hinton admits he does not do physics and missed digital replication early on; Bengio admits he "looked the other way" before ChatGPT to feel good about his career; LeCun notes fifteen failed years of generative video prediction. Subsequent pieces in this series tackle each fault line across LLM limits, digital versus biological minds, extinction scenarios, open source versus Scientist AI, and a ten-year bet scorecard.</p>
+<h2>Boundaries</h2>
+<div class="claim">
+<p class="said">"In many polls, for example of machine learning researchers — the people who are building these things — the numbers are much higher, like we're talking more like 10% or something of that order." — Yoshua Bengio, DOAC 2025 <a class="ts" href="https://www.youtube.com/watch?v=zQ1POHiR8m8&amp;t=557s">[00:09:17]</a></p>
+<p class="verdict">Supported</p>
+<p>The largest survey of its kind, <a href="https://arxiv.org/abs/2401.02843">Grace et al. (JAIR 2025)</a>, polled 2,778 top-venue AI authors. Depending on wording, 38% to 51% assigned at least a 10% chance to outcomes as bad as human extinction. Bengio's ballpark holds, with one caveat: 68.3% still rated net good outcomes more likely than bad, and these figures reflect subjective beliefs, not objective frequencies.</p>
+</div>
+<div class="claim">
+<p class="said">"We are not going to get to human level AI by just scaling up LLMs. This is just not going to happen," and AGI-around-the-corner claims echo 70 years of delusion. — Yann LeCun, Big Technology 2025 <a class="ts" href="https://www.youtube.com/watch?v=qvNCVYkHKfg&amp;t=1068s">[00:17:48]</a> &amp; NTU 2026</p>
+<p class="verdict">This is opinion, not fact</p>
+<p>That is an architectural bet paired with historical induction, not a proven theorem. In his 2026 NTU Q&amp;A, LeCun conceded that verifiable domains like coding and math enable recursive self-improvement and noted teams exploring LLM-assisted AI research. The same 2,778-author survey gives an aggregate 50% chance of outperforming humans on every task by 2047 — showing deep disagreement, not consensus.</p>
+</div>
+<h2>Crossing Over · Interdisciplinary Links</h2>
+<div class="crossx"><ul>
+<li><b>History of science · Kuhn's victorious paradigm</b>: Thomas Kuhn showed marginal schools stay united against an entrenched orthodoxy, only to fracture along philosophical lines once it falls. The godfathers' split matches that cycle — except here the rivals fighting over the spoils are the very founders who won the last revolution.</li>
+<li><b>Distributed systems · Fault models dictate the stack</b>: Handed identical gradient-descent primitives, three architects wrote different fault assumptions on page one. Hinton and Bengio model an irreversible, Byzantine-like crash and trade velocity for hard safety invariants; LeCun models observable, recoverable bugs fixed via progressive rollout, fearing single-point proprietary monopoly instead. Teams that disagree on the fatal failure mode never converge on one protocol stack through extra fine-tuning alone.</li>
+<li><b>Evolutionary biology · Adaptive radiation</b>: Like Darwin's finches diverging into distinct beaks across islands, three scholars sharing one root moved after 2012 into separate niches as Nobel spokesperson, world-model founder, and safety-report chair. Each niche reinforces a different threat, though birds never accuse neighboring beaks of breaking physics.</li>
+<li><b>Economics · Knightian uncertainty</b>: Frank Knight split measurable "risk" from unmeasurable "uncertainty." Superhuman loss of control has zero base-rate data. Faced with an unknown distribution, Hinton and Bengio use the precautionary principle against catastrophic tails; LeCun weights observable openness and monopoly problems over unprovable tail risks.</li>
+</ul></div>
+<h2>Ten Takeaways</h2>
+<ol class="takeaways">
+<li>Geoffrey Hinton, Yann LeCun, and Yoshua Bengio shared the 2018 Turing Award through Toronto, Bell Labs, and CIFAR ties.</li>
+<li>Hinton comes from experimental psychology and brain analogies, having once expected a medicine Nobel for the Boltzmann machine.</li>
+<li>LeCun trained in electrical engineering and chip design, pursuing JEPA world models through an optimal-control builder's lens.</li>
+<li>Bengio works from probabilistic theory, seeking a mathematical handle on learning via non-agentic, Bayesian Scientist AI.</li>
+<li>Bengio stayed in academia after 2012, launching LawZero in 2025 with up to CAD $300 million committed by Canada and Germany.</li>
+<li>Hinton exited Google in 2023 to speak freely; LeCun left Meta in late 2025 to launch AMI Labs with a $1.03 billion seed round.</li>
+<li>Genres distort emphasis: public lectures favor stark fables, tech podcasts favor jet-engine analogies, and reports return to probabilities.</li>
+<li>The same AI winter taught opposite lessons: Bengio keeps warning as a minority; LeCun distrusts new safety orthodoxies.</li>
+<li>All three admit blind spots: Hinton calls his odds gut feeling, Bengio looked away early on, and LeCun notes fifteen failed video years.</li>
+<li>Their decisive fork is competing fault models ranking either irreversible loss of control or closed-source monopoly first.</li>
+</ol>
+<h2>Sources</h2>
+<ul class="reads">
+<li><span class="t"><a href="https://awards.acm.org/about/2018-turing">ACM 2018 Turing Award</a> · <a href="https://www.nobelprize.org/prizes/physics/2024/press-release/">2024 Nobel Physics Press Release</a></span><span class="d">Confirms shared Toronto, Bell Labs, and CIFAR lineage and Hinton's citation.</span></li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=lPIVl5eBPh8">Nobel Physics Lectures (2024)</a> · <a href="https://www.youtube.com/watch?v=IkdziSLYzHw">Royal Institution (2025)</a> · <a href="godfather-ai-they-keep-silencing-me-pod41.en.html">Hinton DOAC Deep Read</a></span><span class="d">Hinton's brain-first roots, "historical enzymes," and LLM understanding thesis.</span></li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=rAQ-0wTavfM">LeCun NYU (2018)</a> · <a href="https://www.youtube.com/watch?v=LYZCbAyssgw">NTU World Models (2026)</a> · <a href="https://techcrunch.com/2026/03/09/yann-lecuns-ami-labs-raises-1-03-billion-to-build-world-models/">TechCrunch on AMI Labs</a></span><span class="d">LeCun's engineering background, Meta exit, JEPA bets, and second Boundary source.</span></li>
+<li><span class="t"><a href="https://www.youtube.com/watch?v=zQ1POHiR8m8">Bengio DOAC (2025)</a> · <a href="https://www.youtube.com/watch?v=NSlTW_-XLn8">Paris Safety Debate (2025)</a></span><span class="d">Bengio's academic choice, Scientist AI, and first Boundary source.</span></li>
+<li><span class="t"><a href="https://lawzero.org/en/news/lawzero-receives-commitment-300m-joint-funding-canada-and-germany">LawZero Funding</a> · <a href="https://yoshuabengio.org/en/publication/international-ai-safety-report-2026">2026 AI Safety Report</a> · <a href="https://www.safe.ai/work/statement-on-ai-risk">CAIS Statement</a></span><span class="d">Verifies Bengio's institutional roles and the 2023 joint statement.</span></li>
+<li><span class="t"><a href="https://arxiv.org/abs/2401.02843">Grace et al. (arXiv / JAIR 2025)</a></span><span class="d">2,778-author AI survey grounding both Boundary assessments.</span></li>
+</ul>
+<footer>Godfathers of AI Series · reading Hinton, LeCun, and Bengio side by side · written 2026-12-27</footer>
+</div>
+</body></html>
