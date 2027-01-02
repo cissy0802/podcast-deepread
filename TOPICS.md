@@ -17,7 +17,7 @@ Making Sense 另加主题过滤：它的意识与哲学存货大半在付费墙�
 > - **本清单不写内容钩子**：钩子只能从标题猜，而猜出来的钩子会变成引擎的先入之见。
 >   引擎读到什么写什么。
 
-共 223 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
+共 228 期。播放量为抓取当日数值（原清单 2026-09-19，Peterman Pod 与 Google I/II 2026-10-12，The Joe Rogan Experience 2026-11-08）。
 
 The Peterman Pod 不按播放量取，按嘉宾级别人工挑：图灵奖得主、编程语言与基础系统的创造者、业界最高职级（VP / Distinguished / IC9 / CTO / 总监）；
 职业发展类以高职级的人为主，另有 BigCat 逐期勾回的几期（IC7/IC8、M2 等）。
@@ -35,6 +35,8 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
 2026-12-14 卫生清理：删去 4 期违背 L31 筛选红线或跨节目重复嘉宾的未写条目（DOAC × Andrew Huberman、DOAC × Donald Hoffman、JRE #965 × Robert Sapolsky、JRE #1349 × David Sinclair，226 → 222 期），并修正 8 处未写条目的明显分类错标。
 
 2026-12-27 人工加更 1 期：Lex Fridman Podcast #507 × Boris Cherny & Katelyn Lesse（222 → 223 期），插队写于 pod84。
+
+2027-01-02 加入 5 期（BigCat 要求）：Robert Greene 4 期（Diary of a CEO、How I Write、Modern Wisdom、Johnathan Bi；加上清单里原有的 Huberman 一期，超出同一嘉宾 3 期的上限，BigCat 点名要加）、The Diary of a CEO × Tina Seelig 1 期。插在未写队列最前。
 
 ---
 
@@ -505,6 +507,36 @@ Ethan Evans 的三期 Peterman 访谈（2026-10-15 起）归入「Ethan Evans �
   - source: <https://www.youtube.com/watch?v=8JDMKyTpXWc>
   - transcript: `transcripts/pete-buttigieg-crank-realignment.txt`
   - slug: `pete-buttigieg-crank-realignment`
+
+- **The Diary of a CEO** — The Manipulation Expert: You're Being Manipulated! Use Jealousy To Manipulate People! Robert Greene
+  - 2024 · 121 分钟 · 10,021,980 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=yrwSOMFZvHY>
+  - transcript: `transcripts/manipulation-expert-being-manipulated-robert-greene.txt`
+  - slug: `manipulation-expert-being-manipulated-robert-greene`
+
+- **How I Write (David Perell)** — Robert Greene Teaches the Art of Writing
+  - 2026 · 97 分钟 · 308,834 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=nBPUOiv7M0U>
+  - transcript: `transcripts/robert-greene-teaches-art-of-writing.txt`
+  - slug: `robert-greene-teaches-art-of-writing`
+
+- **The Diary of a CEO** — Neuroscientist Who Studies Luck: These Small Habits Are Deciding Your Future! | Dr Tina Seelig
+  - 2026 · 109 分钟 · 4,068,200 播放 · 神经科学 / 心理
+  - source: <https://www.youtube.com/watch?v=9UfsMYCzwuQ>
+  - transcript: `transcripts/neuroscientist-who-studies-luck-tina-seelig.txt`
+  - slug: `neuroscientist-who-studies-luck-tina-seelig`
+
+- **Modern Wisdom (Chris Williamson)** — The Rare Feeling of Being Truly Alive - Robert Greene
+  - 2026 · 141 分钟 · 630,179 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=TQHgk-qft-8>
+  - transcript: `transcripts/rare-feeling-being-truly-alive-robert-greene.txt`
+  - slug: `rare-feeling-being-truly-alive-robert-greene`
+
+- **Johnathan Bi** — Robert Greene: Why I am No Longer a Machiavellian
+  - 2026 · 94 分钟 · 120,845 播放 · 思想 / 访谈
+  - source: <https://www.youtube.com/watch?v=isKv6tRv-BY>
+  - transcript: `transcripts/why-no-longer-machiavellian-robert-greene.txt`
+  - slug: `why-no-longer-machiavellian-robert-greene`
 
 - **Dwarkesh Podcast** — AIs might overthrow the government within a year – Paul Christiano
   - 2026 · 99 分钟 · 694,395 播放 · AI / 科技
